@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Blossoms Breeze - Floral Design</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Work+Sans:wght@300;400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@100..900&amp;family=Work+Sans:wght@100..900&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-highest": "#e3e3db",
+              "on-error-container": "#93000a",
+              "on-secondary-fixed-variant": "#474746",
+              "inverse-surface": "#30312c",
+              "on-secondary": "#ffffff",
+              "tertiary-container": "#efd2b3",
+              "primary-fixed": "#f1e0cc",
+              "error-container": "#ffdad6",
+              "on-error": "#ffffff",
+              "primary-fixed-dim": "#d4c4b1",
+              tertiary: "#705b42",
+              "secondary-container": "#e2dfde",
+              "secondary-fixed-dim": "#c8c6c5",
+              secondary: "#5f5e5e",
+              "on-primary-fixed": "#231a0e",
+              "on-tertiary-container": "#6f5941",
+              "on-tertiary": "#ffffff",
+              outline: "#7e766d",
+              "surface-container-high": "#e9e8e1",
+              "surface-bright": "#fbfaf2",
+              "on-primary": "#ffffff",
+              "on-background": "#1b1c18",
+              "on-secondary-container": "#636262",
+              "primary-container": "#e5d4c1",
+              "inverse-primary": "#d4c4b1",
+              "surface-variant": "#e3e3db",
+              "on-primary-container": "#675b4c",
+              background: "#fbfaf2",
+              "on-secondary-fixed": "#1c1b1b",
+              "on-tertiary-fixed-variant": "#57432c",
+              "secondary-fixed": "#e5e2e1",
+              "on-primary-fixed-variant": "#504537",
+              error: "#ba1a1a",
+              surface: "#fbfaf2",
+              "outline-variant": "#cfc5bb",
+              "on-surface-variant": "#4c463e",
+              "on-surface": "#1b1c18",
+              "surface-tint": "#695c4d",
+              "tertiary-fixed": "#fbdebe",
+              "surface-container-low": "#f5f4ec",
+              "on-tertiary-fixed": "#271906",
+              "surface-container": "#efeee6",
+              "tertiary-fixed-dim": "#dec2a4",
+              primary: "#695c4d",
+              "surface-container-lowest": "#ffffff",
+              "surface-dim": "#dbdad3",
+              "inverse-on-surface": "#f2f1e9",
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+            spacing: {
+              unit: "8px",
+              "margin-desktop": "80px",
+              "margin-mobile": "24px",
+              "editorial-gap": "72px",
+              gutter: "32px",
+            },
+            fontFamily: {
+              "body-lg": ["Work Sans"],
+              "body-md": ["Work Sans"],
+              "headline-sm": ["Libre Caslon Text"],
+              "display-lg": ["Libre Caslon Text"],
+              "headline-md": ["Libre Caslon Text"],
+              "headline-lg": ["Libre Caslon Text"],
+              "display-lg-mobile": ["Libre Caslon Text"],
+              "label-caps": ["Work Sans"],
+            },
+            fontSize: {
+              "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+              "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+              "headline-sm": [
+                "24px",
+                { lineHeight: "32px", fontWeight: "400" },
+              ],
+              "display-lg": [
+                "84px",
+                {
+                  lineHeight: "92px",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "400",
+                },
+              ],
+              "headline-md": [
+                "32px",
+                { lineHeight: "40px", fontWeight: "400" },
+              ],
+              "headline-lg": [
+                "48px",
+                { lineHeight: "56px", fontWeight: "400" },
+              ],
+              "display-lg-mobile": [
+                "48px",
+                { lineHeight: "52px", fontWeight: "400" },
+              ],
+              "label-caps": [
+                "12px",
+                {
+                  lineHeight: "16px",
+                  letterSpacing: "0.15em",
+                  fontWeight: "600",
+                },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      /* Custom Styles for Entry Animation */
+      #intro-overlay {
+        transition:
+          opacity 1.5s ease-in-out,
+          visibility 1.5s;
+      }
+      .fade-out {
+        opacity: 0;
+        visibility: hidden;
+      }
+
+      /* Typography overrides for specific editorial look if needed */
+      .italic-script {
+        font-family: "Libre Caslon Text", serif;
+        font-style: italic;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-surface text-on-surface antialiased overflow-x-hidden overflow-hidden"
+  >
+    <!-- Cinematic Intro Overlay -->
+    <div
+      class="fixed inset-0 z-50 bg-[#1A1A1A] flex flex-col items-center justify-center"
+      id="intro-overlay"
+    >
+      <h1
+        class="font-display-lg text-display-lg text-[#FFFEF6] tracking-widest text-center transition-opacity duration-1000 ease-in"
+        id="intro-title"
+        style="letter-spacing: 0.1em"
+      >
+        BLOSSOMS BREEZE
+      </h1>
+      <button
+        class="mt-8 font-headline-sm text-headline-sm italic-script text-[#FFFEF6] transition-opacity duration-1000 delay-500 hover:text-primary-container focus:outline-none"
+        id="enter-btn"
+      >
+        enter
+      </button>
+    </div>
+    <!-- Main Content (Hidden Initially, Revealed after Intro) -->
+    <div
+      class="opacity-0 transition-opacity duration-1000 h-screen overflow-y-auto"
+      id="main-content"
+    >
+      <!-- TopNavBar (Shared Component) -->
+      <nav
+        class="sticky top-0 z-40 bg-surface border-b border-outline-variant w-full flex justify-between items-center gap-6 px-margin-desktop py-4 max-w-[1440px] mx-auto duration-300 ease-in-out"
+      >
+        <div
+          class="font-headline-lg text-headline-sm min-[1440px]:text-headline-lg whitespace-nowrap tracking-widest text-primary"
+        >
+          BLOSSOMS BREEZE
+        </div>
+        <div class="hidden md:flex gap-8 items-center">
+          <a
+            class="font-label-caps text-label-caps text-primary border-b border-primary pb-1 hover:text-primary-fixed-variant transition-all"
+            href="index.html"
+            >Home</a
+          >
+          <a
+            class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors"
+            href="portfolio.html"
+            >Portfolio</a
+          ><a
+            class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors"
+            href="services.html"
+            >Services</a
+          >
+          <a
+            class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors"
+            href="inquiries.html"
+            >Inquiries</a
+          >
+          <a
+            class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors"
+            href="faqs.html"
+            >FAQs</a
+          >
+          <a
+            class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors"
+            href="blog.html"
+            >Blog</a
+          >
+          <a
+            class="font-label-caps text-label-caps text-primary border border-primary px-4 py-2 hover:bg-primary hover:text-on-primary transition-colors ml-4"
+            href="inquiries.html"
+            >Contact</a
+          >
+        </div>
+        <button class="md:hidden text-primary">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </nav>
+      <!-- Hero Section -->
+      <header
+        class="relative w-full h-[819px] bg-surface-container-low flex items-center justify-center overflow-hidden"
+      >
+        <!-- Abstract Floral Background or Dark overlay as in Mulberry & Moss reference -->
+        <div class="absolute inset-0 bg-[#1A1A1A] z-0">
+          <!-- Optional: A very subtle background image or shader could go here, but keeping it minimalist dark for now -->
+        </div>
+        <div
+          class="relative z-10 text-center px-margin-mobile md:px-margin-desktop max-w-4xl mx-auto flex flex-col items-center"
+        >
+          <p
+            class="font-label-caps text-label-caps text-primary-container mb-6 tracking-widest"
+          >
+            LUXURY FLORAL DESIGNER &amp; EDUCATOR
+          </p>
+          <div class="w-12 h-px bg-primary-container mb-8"></div>
+          <h2 class="font-display-lg text-display-lg text-[#FFFEF6] mb-4">
+            EVENT FLORAL DESIGN
+          </h2>
+          <h2
+            class="font-display-lg text-display-lg text-[#FFFEF6] flex items-center justify-center gap-4"
+          >
+            THAT LEADS WITH A
+            <span class="italic-script text-primary-container text-6xl"
+              >feeling.</span
+            >
+          </h2>
+          <div class="mt-8 flex gap-6">
+            <a
+              class="bg-primary-container text-on-primary-container font-label-caps text-label-caps px-8 py-4 hover:bg-[#c5a787] transition-colors flex items-center gap-2"
+              href="services.html"
+            >
+              WEDDING DESIGN
+              <span class="material-symbols-outlined text-sm"
+                >arrow_right_alt</span
+              >
+            </a>
+            <a
+              class="bg-primary-container text-on-primary-container font-label-caps text-label-caps px-8 py-4 hover:bg-[#c5a787] transition-colors flex items-center gap-2"
+              href="blog.html"
+            >
+              RESOURCES + EDUCATION
+              <span class="material-symbols-outlined text-sm"
+                >arrow_right_alt</span
+              >
+            </a>
+          </div>
+        </div>
+        <!-- Scroll Indicator -->
+        <div
+          class="absolute right-margin-desktop bottom-24 hidden md:flex flex-col items-center gap-4 z-10"
+        >
+          <p
+            class="font-label-caps text-label-caps text-[#FFFEF6] rotate-90 transform origin-right whitespace-nowrap"
+          >
+            SCROLL TO BEGIN
+          </p>
+          <div class="w-px h-16 bg-[#FFFEF6] mt-8"></div>
+        </div>
+      </header>
+      <!-- Intro Text Section -->
+      <section
+        class="py-editorial-gap px-margin-mobile md:px-margin-desktop max-w-3xl mx-auto text-center"
+      >
+        <h3
+          class="font-headline-lg text-headline-sm min-[1440px]:text-headline-lg whitespace-nowrap text-primary mb-8"
+        >
+          WEDDING FLORALS THAT SPEAK IN ENERGY, NOT VOLUME.
+        </h3>
+        <p class="font-body-md text-body-md text-on-surface-variant mb-8">
+          The kind that grounds the couple, moves the guests, and sets the tone
+          of the day without needing to shout. We don't follow formulas—we
+          follow feeling. Every design choice is intentional, intuitive, and
+          rooted in atmosphere. We work best with planners and clients who trust
+          our vision to shape a mood, create a memory, and hold space for the
+          moments that matter. It's less about trends—more about presence.
+          Energy is everything.
+        </p>
+        <a
+          class="inline-block bg-surface-container-high text-primary font-label-caps text-label-caps px-8 py-4 hover:bg-primary-container transition-colors"
+          href="services.html"
+        >
+          EXPLORE OFFERINGS
+        </a>
+      </section>
+      <!-- Portfolio Grid (Asymmetric Editorial Layout) -->
+      <section
+        class="py-editorial-gap px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto"
+      >
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+          <!-- Image 1: Left aligned, spanning 4 cols -->
+          <div class="md:col-span-4 flex flex-col gap-4">
+            <img
+              class="w-full h-[500px] object-cover"
+              data-alt="A lush, untamed floral arrangement on a textured linen table runner outdoors. The color palette features muted greens, soft buttery yellows, and touches of dusty pink. The lighting is natural, soft, and slightly moody, typical of a late afternoon garden party. The style is organic and sophisticated."
+              src="assets/img-c51fc434baf0.jpg"
+            />
+          </div>
+          <!-- Image 2: Center aligned, spanning 4 cols, slightly offset vertically -->
+          <div class="md:col-span-4 mt-10">
+            <img
+              class="w-full h-[600px] object-cover"
+              data-alt="A beautifully set long dining table in a rustic indoor setting. Warm, ambient lighting from woven pendant lamps highlights the rich burgundy and dusty rose floral centerpieces. The mood is intimate, warm, and luxurious. Wooden chairs and natural textures dominate."
+              src="assets/img-95c24b213506.jpg"
+            />
+          </div>
+          <!-- Image 3: Right aligned, spanning 4 cols, offset -->
+          <div class="md:col-span-4 mt-8">
+            <img
+              class="w-full h-[550px] object-cover"
+              data-alt="A bride from behind, walking down a stone path in a lush garden setting. Her veil trails elegantly. The surroundings are abundant with natural, unmanicured greenery and subtle white floral accents. The lighting is bright yet soft, creating a serene and romantic atmosphere."
+              src="assets/img-1b6608102b9b.jpg"
+            />
+          </div>
+        </div>
+        <div
+          class="flex justify-between items-center gap-6 mt-8 border-t border-outline-variant pt-4"
+        >
+          <button
+            class="font-label-caps text-label-caps text-secondary flex items-center gap-2 hover:text-primary transition-colors"
+          >
+            <span class="material-symbols-outlined text-sm"
+              >arrow_left_alt</span
+            >
+            PREVIOUS
+          </button>
+          <button
+            class="font-label-caps text-label-caps text-secondary flex items-center gap-2 hover:text-primary transition-colors"
+          >
+            NEXT
+            <span class="material-symbols-outlined text-sm"
+              >arrow_right_alt</span
+            >
+          </button>
+        </div>
+      </section>
+      <!-- About Section (Layered Editorial) -->
+      <section
+        class="py-editorial-gap px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto relative"
+      >
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+          <!-- Background decorative block -->
+          <div
+            class="hidden md:block absolute left-0 top-1/4 w-1/3 h-1/2 bg-surface-container-low -z-10"
+          ></div>
+          <div class="md:col-span-6 md:col-start-2 relative z-10">
+            <img
+              class="w-full max-w-md mx-auto object-cover h-[700px]"
+              data-alt="A portrait of a female floral designer in a minimalist, light-filled studio. She is sitting casually on a modern stool, wearing simple, elegant dark clothing. The background is mostly clean white space with subtle architectural details. The mood is professional, confident, and approachable."
+              src="assets/img-93ae89cf5c88.jpg"
+            />
+          </div>
+          <div
+            class="md:col-span-4 bg-surface p-12 -ml-0 md:-ml-24 mt-8 md:mt-0 relative z-20 shadow-none border border-outline-variant"
+          >
+            <p
+              class="font-label-caps text-label-caps text-primary-container text-center mb-4"
+            >
+              MEET THE DESIGNER
+            </p>
+            <h3
+              class="font-headline-lg text-headline-sm min-[1440px]:text-headline-lg whitespace-nowrap text-primary text-center mb-6"
+            >
+              SARAH WAHHAB
+            </h3>
+            <p
+              class="font-body-md text-body-md text-on-surface-variant text-center mb-8"
+            >
+              With over 15 years in the industry, Sarah brings a quietly
+              confident presence to every celebration she touches. Known for her
+              calm energy and intuitive creative process, she leads Mulberry
+              &amp; Moss in crafting floral experiences that feel like golden
+              hour in a garden—soft jazz playing, candles flickering, and that
+              quiet pause when beauty takes over the room. Backed by a skilled
+              team, she transforms spaces across Southern California with
+              florals that shift the mood and stay with you long after the last
+              toast.
+            </p>
+            <div class="text-center">
+              <a
+                class="inline-block bg-primary-container text-on-primary-container font-label-caps text-label-caps px-8 py-3 hover:bg-[#c5a787] transition-colors"
+                href="services.html"
+              >
+                LEARN MORE
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const introOverlay = document.getElementById("intro-overlay");
+        const introTitle = document.getElementById("intro-title");
+        const enterBtn = document.getElementById("enter-btn");
+        const mainContent = document.getElementById("main-content");
+
+        // Fade in intro text
+        setTimeout(() => {
+          introTitle.classList.remove("opacity-0");
+          enterBtn.classList.remove("opacity-0");
+        }, 300);
+
+        // Handle enter click
+        enterBtn.addEventListener("click", () => {
+          introOverlay.classList.add("fade-out");
+
+          setTimeout(() => {
+            introOverlay.style.display = "none";
+            mainContent.classList.remove("opacity-0");
+            document.body.classList.remove("overflow-hidden");
+          }, 1500); // Wait for fade out
+        });
+
+        // Initial state
+        document.body.classList.add("overflow-hidden");
+      });
+    </script>
+  </body>
+</html>

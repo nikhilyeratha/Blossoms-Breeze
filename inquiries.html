@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Inquiries - BLOSSOMS BREEZE</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Work+Sans:wght@300;400;600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-highest": "#e3e3db",
+              "on-error-container": "#93000a",
+              "on-secondary-fixed-variant": "#474746",
+              "inverse-surface": "#30312c",
+              "on-secondary": "#ffffff",
+              "tertiary-container": "#efd2b3",
+              "primary-fixed": "#f1e0cc",
+              "error-container": "#ffdad6",
+              "on-error": "#ffffff",
+              "primary-fixed-dim": "#d4c4b1",
+              tertiary: "#705b42",
+              "secondary-container": "#e2dfde",
+              "secondary-fixed-dim": "#c8c6c5",
+              secondary: "#5f5e5e",
+              "on-primary-fixed": "#231a0e",
+              "on-tertiary-container": "#6f5941",
+              "on-tertiary": "#ffffff",
+              outline: "#7e766d",
+              "surface-container-high": "#e9e8e1",
+              "surface-bright": "#fbfaf2",
+              "on-primary": "#ffffff",
+              "on-background": "#1b1c18",
+              "on-secondary-container": "#636262",
+              "primary-container": "#e5d4c1",
+              "inverse-primary": "#d4c4b1",
+              "surface-variant": "#e3e3db",
+              "on-primary-container": "#675b4c",
+              background: "#fbfaf2",
+              "on-secondary-fixed": "#1c1b1b",
+              "on-tertiary-fixed-variant": "#57432c",
+              "secondary-fixed": "#e5e2e1",
+              "on-primary-fixed-variant": "#504537",
+              error: "#ba1a1a",
+              surface: "#fbfaf2",
+              "outline-variant": "#cfc5bb",
+              "on-surface-variant": "#4c463e",
+              "on-surface": "#1b1c18",
+              "surface-tint": "#695c4d",
+              "tertiary-fixed": "#fbdebe",
+              "surface-container-low": "#f5f4ec",
+              "on-tertiary-fixed": "#271906",
+              "surface-container": "#efeee6",
+              "tertiary-fixed-dim": "#dec2a4",
+              primary: "#695c4d",
+              "surface-container-lowest": "#ffffff",
+              "surface-dim": "#dbdad3",
+              "inverse-on-surface": "#f2f1e9",
+            },
+            borderRadius: {
+              DEFAULT: "0px",
+              lg: "0px",
+              xl: "0px",
+              full: "0px",
+            },
+            spacing: {
+              unit: "8px",
+              "margin-desktop": "80px",
+              "margin-mobile": "24px",
+              "editorial-gap": "72px",
+              gutter: "32px",
+            },
+            fontFamily: {
+              "body-lg": ["Work Sans"],
+              "body-md": ["Work Sans"],
+              "headline-sm": ["Libre Caslon Text"],
+              "display-lg": ["Libre Caslon Text"],
+              "headline-md": ["Libre Caslon Text"],
+              "headline-lg": ["Libre Caslon Text"],
+              "display-lg-mobile": ["Libre Caslon Text"],
+              "label-caps": ["Work Sans"],
+            },
+            fontSize: {
+              "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+              "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+              "headline-sm": [
+                "24px",
+                { lineHeight: "32px", fontWeight: "400" },
+              ],
+              "display-lg": [
+                "84px",
+                {
+                  lineHeight: "92px",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "400",
+                },
+              ],
+              "headline-md": [
+                "32px",
+                { lineHeight: "40px", fontWeight: "400" },
+              ],
+              "headline-lg": [
+                "48px",
+                { lineHeight: "56px", fontWeight: "400" },
+              ],
+              "display-lg-mobile": [
+                "48px",
+                { lineHeight: "52px", fontWeight: "400" },
+              ],
+              "label-caps": [
+                "12px",
+                {
+                  lineHeight: "16px",
+                  letterSpacing: "0.15em",
+                  fontWeight: "600",
+                },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        background-color: #fbfaf2; /* surface */
+        color: #1b1c18; /* on-surface */
+        -webkit-font-smoothing: antialiased;
+      }
+
+      /* Custom styles for sharp form elements */
+      input[type="text"],
+      input[type="email"],
+      input[type="tel"],
+      input[type="date"],
+      textarea,
+      select {
+        border-radius: 0 !important;
+        border: 1px solid #cfc5bb; /* outline-variant */
+        background-color: #ffffff; /* surface-container-lowest */
+      }
+
+      input[type="checkbox"],
+      input[type="radio"] {
+        border-radius: 0 !important;
+        border: 1px solid #cfc5bb;
+      }
+
+      input:focus,
+      textarea:focus,
+      select:focus {
+        outline: none;
+        border-color: #695c4d !important; /* primary */
+        box-shadow: none !important;
+      }
+
+      .form-section-header {
+        border-bottom: 1px solid #e5d4c1; /* primary-container */
+      }
+    </style>
+  </head>
+  <body class="min-h-screen flex flex-col">
+    <!-- TopNavBar -->
+    <nav
+      class="bg-surface dark:bg-surface border-b border-outline-variant w-full docked full-width top-0 z-50"
+    >
+      <div
+        class="flex justify-between items-center gap-6 w-full px-margin-mobile md:px-margin-desktop py-4 max-w-[1440px] mx-auto"
+      >
+        <!-- Brand Logo -->
+        <a
+          class="font-headline-lg text-headline-sm min-[1440px]:text-headline-lg whitespace-nowrap tracking-widest text-primary"
+          href="index.html"
+        >
+          BLOSSOMS BREEZE
+        </a>
+        <!-- Desktop Navigation Links -->
+        <div class="hidden md:flex items-center space-x-8">
+          <a
+            class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors duration-300 ease-in-out hover:text-primary-fixed-variant transition-all"
+            href="index.html"
+            >Home</a
+          >
+          <a
+            class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors duration-300 ease-in-out hover:text-primary-fixed-variant transition-all"
+            href="portfolio.html"
+            >Portfolio</a
+          ><a
+            class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors duration-300 ease-in-out hover:text-primary-fixed-variant transition-all"
+            href="services.html"
+            >Services</a
+          >
+          <a
+            class="font-label-caps text-label-caps text-primary border-b border-primary pb-1 duration-300 ease-in-out hover:text-primary-fixed-variant transition-all"
+            href="inquiries.html"
+            >Inquiries</a
+          >
+          <a
+            class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors duration-300 ease-in-out hover:text-primary-fixed-variant transition-all"
+            href="faqs.html"
+            >FAQs</a
+          >
+          <a
+            class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors duration-300 ease-in-out hover:text-primary-fixed-variant transition-all"
+            href="blog.html"
+            >Blog</a
+          >
+        </div>
+        <!-- Trailing Action -->
+        <div class="hidden md:block">
+          <a
+            class="font-label-caps text-label-caps text-on-primary bg-primary px-6 py-3 hover:bg-surface-tint transition-colors duration-300"
+            href="inquiries.html"
+          >
+            Contact
+          </a>
+        </div>
+        <!-- Mobile Menu Toggle -->
+        <button class="md:hidden text-primary">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+    </nav>
+    <!-- Main Content Canvas -->
+    <main
+      class="flex-grow w-full max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop py-editorial-gap"
+    >
+      <!-- Header Section -->
+      <div class="max-w-3xl mx-auto text-center mb-8">
+        <h1
+          class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-6"
+        >
+          Inquiries
+        </h1>
+        <p
+          class="font-body-lg text-body-lg text-on-surface-variant max-w-xl mx-auto"
+        >
+          Tell us about your gathering and we'll be in touch soon with our
+          services guide and next steps.
+        </p>
+      </div>
+      <!-- Form Container -->
+      <div
+        class="max-w-4xl mx-auto bg-primary-container p-8 md:p-16 shadow-none"
+      >
+        <form
+          onsubmit="return false;"
+          action="#"
+          class="space-y-8"
+          method="POST"
+        >
+          <!-- Personal Details Section -->
+          <div class="space-y-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+              <div>
+                <label
+                  class="block font-label-caps text-label-caps text-on-primary-container mb-2"
+                  for="firstName"
+                  >First Name *</label
+                >
+                <input
+                  class="w-full p-3 font-body-md text-body-md text-on-surface bg-surface-container-lowest"
+                  id="firstName"
+                  name="firstName"
+                  required=""
+                  type="text"
+                />
+              </div>
+              <div>
+                <label
+                  class="block font-label-caps text-label-caps text-on-primary-container mb-2"
+                  for="lastName"
+                  >Last Name *</label
+                >
+                <input
+                  class="w-full p-3 font-body-md text-body-md text-on-surface bg-surface-container-lowest"
+                  id="lastName"
+                  name="lastName"
+                  required=""
+                  type="text"
+                />
+              </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+              <div>
+                <label
+                  class="block font-label-caps text-label-caps text-on-primary-container mb-2"
+                  for="email"
+                  >Email Address *</label
+                >
+                <input
+                  class="w-full p-3 font-body-md text-body-md text-on-surface bg-surface-container-lowest"
+                  id="email"
+                  name="email"
+                  required=""
+                  type="email"
+                />
+              </div>
+              <div>
+                <label
+                  class="block font-label-caps text-label-caps text-on-primary-container mb-2"
+                  for="phone"
+                  >Phone Number</label
+                >
+                <input
+                  class="w-full p-3 font-body-md text-body-md text-on-surface bg-surface-container-lowest"
+                  id="phone"
+                  name="phone"
+                  type="tel"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="w-full h-px bg-outline-variant my-8"></div>
+          <!-- Event Details Section -->
+          <div class="space-y-8">
+            <h3
+              class="font-headline-md text-headline-md text-primary form-section-header pb-4 mb-8"
+            >
+              Event Details
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+              <div>
+                <label
+                  class="block font-label-caps text-label-caps text-on-primary-container mb-2"
+                  for="eventType"
+                  >Event Type *</label
+                >
+                <select
+                  class="w-full p-3 font-body-md text-body-md text-on-surface bg-surface-container-lowest appearance-none"
+                  id="eventType"
+                  name="eventType"
+                  required=""
+                >
+                  <option disabled="" selected="" value="">
+                    Please Select
+                  </option>
+                  <option value="wedding">Wedding</option>
+                  <option value="dinner_party">Dinner Party</option>
+                  <option value="corporate">Corporate Event</option>
+                  <option value="other">Other Celebration</option>
+                </select>
+              </div>
+              <div>
+                <label
+                  class="block font-label-caps text-label-caps text-on-primary-container mb-2"
+                  for="eventDate"
+                  >Event Date *</label
+                >
+                <input
+                  class="w-full p-3 font-body-md text-body-md text-on-surface bg-surface-container-lowest"
+                  id="eventDate"
+                  name="eventDate"
+                  required=""
+                  type="date"
+                />
+              </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+              <div>
+                <label
+                  class="block font-label-caps text-label-caps text-on-primary-container mb-2"
+                  for="guestCount"
+                  >Approximate Guest Count</label
+                >
+                <input
+                  class="w-full p-3 font-body-md text-body-md text-on-surface bg-surface-container-lowest"
+                  id="guestCount"
+                  name="guestCount"
+                  type="text"
+                />
+              </div>
+              <div>
+                <label
+                  class="block font-label-caps text-label-caps text-on-primary-container mb-2"
+                  for="location"
+                  >Event Location / Venue</label
+                >
+                <input
+                  class="w-full p-3 font-body-md text-body-md text-on-surface bg-surface-container-lowest"
+                  id="location"
+                  name="location"
+                  type="text"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="w-full h-px bg-outline-variant my-8"></div>
+          <!-- Vision & Budget Section -->
+          <div class="space-y-8">
+            <h3
+              class="font-headline-md text-headline-md text-primary form-section-header pb-4 mb-8"
+            >
+              Vision
+            </h3>
+            <div>
+              <label
+                class="block font-label-caps text-label-caps text-on-primary-container mb-2"
+                for="vision"
+                >How do you want the space to feel?</label
+              >
+              <p
+                class="font-body-md text-body-md text-on-surface-variant mb-4 text-sm opacity-70"
+              >
+                e.g. Warm and lush, like a late summer garden. Soft greens,
+                cream, terracotta. Relaxed but beautiful, nothing stiff.
+              </p>
+              <textarea
+                class="w-full p-3 font-body-md text-body-md text-on-surface bg-surface-container-lowest"
+                id="vision"
+                name="vision"
+                rows="4"
+              ></textarea>
+            </div>
+            <div>
+              <label
+                class="block font-label-caps text-label-caps text-on-primary-container mb-4"
+                >What floral elements are you thinking about?</label
+              >
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <label class="flex items-center space-x-3 cursor-pointer group">
+                  <input
+                    class="w-5 h-5 text-primary focus:ring-primary"
+                    name="elements"
+                    type="checkbox"
+                    value="centerpieces"
+                  />
+                  <span
+                    class="font-body-md text-body-md text-on-surface group-hover:text-primary transition-colors"
+                    >Dining table centerpieces</span
+                  >
+                </label>
+                <label class="flex items-center space-x-3 cursor-pointer group">
+                  <input
+                    class="w-5 h-5 text-primary focus:ring-primary"
+                    name="elements"
+                    type="checkbox"
+                    value="entrance"
+                  />
+                  <span
+                    class="font-body-md text-body-md text-on-surface group-hover:text-primary transition-colors"
+                    >Welcome or entrance arrangement</span
+                  >
+                </label>
+                <label class="flex items-center space-x-3 cursor-pointer group">
+                  <input
+                    class="w-5 h-5 text-primary focus:ring-primary"
+                    name="elements"
+                    type="checkbox"
+                    value="bud_vases"
+                  />
+                  <span
+                    class="font-body-md text-body-md text-on-surface group-hover:text-primary transition-colors"
+                    >Bud vases or smaller accents</span
+                  >
+                </label>
+                <label class="flex items-center space-x-3 cursor-pointer group">
+                  <input
+                    class="w-5 h-5 text-primary focus:ring-primary"
+                    name="elements"
+                    type="checkbox"
+                    value="statement"
+                  />
+                  <span
+                    class="font-body-md text-body-md text-on-surface group-hover:text-primary transition-colors"
+                    >A statement focal arrangement</span
+                  >
+                </label>
+              </div>
+            </div>
+            <div>
+              <label
+                class="block font-label-caps text-label-caps text-on-primary-container mb-4"
+                >Do you have a budget range in mind?</label
+              >
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <label class="flex items-center space-x-3 cursor-pointer group">
+                  <input
+                    class="w-5 h-5 text-primary focus:ring-primary"
+                    name="budget"
+                    type="radio"
+                    value="under_5k"
+                  />
+                  <span
+                    class="font-body-md text-body-md text-on-surface group-hover:text-primary transition-colors"
+                    >Under $5,000</span
+                  >
+                </label>
+                <label class="flex items-center space-x-3 cursor-pointer group">
+                  <input
+                    class="w-5 h-5 text-primary focus:ring-primary"
+                    name="budget"
+                    type="radio"
+                    value="5k_10k"
+                  />
+                  <span
+                    class="font-body-md text-body-md text-on-surface group-hover:text-primary transition-colors"
+                    >$5,000 - $10,000</span
+                  >
+                </label>
+                <label class="flex items-center space-x-3 cursor-pointer group">
+                  <input
+                    class="w-5 h-5 text-primary focus:ring-primary"
+                    name="budget"
+                    type="radio"
+                    value="10k_plus"
+                  />
+                  <span
+                    class="font-body-md text-body-md text-on-surface group-hover:text-primary transition-colors"
+                    >$10,000+</span
+                  >
+                </label>
+                <label class="flex items-center space-x-3 cursor-pointer group">
+                  <input
+                    class="w-5 h-5 text-primary focus:ring-primary"
+                    name="budget"
+                    type="radio"
+                    value="unsure"
+                  />
+                  <span
+                    class="font-body-md text-body-md text-on-surface group-hover:text-primary transition-colors"
+                    >Not sure yet. I am open to guidance.</span
+                  >
+                </label>
+              </div>
+            </div>
+          </div>
+          <div class="pt-8">
+            <button
+              class="w-full md:w-auto px-12 py-4 bg-[#1A1A1A] text-[#FFFEF6] font-label-caps text-label-caps hover:bg-[#C5A787] transition-colors duration-300"
+              type="submit"
+            >
+              Submit Inquiry
+            </button>
+            <p
+              class="font-body-md text-body-md text-on-surface-variant mt-4 text-xs opacity-60 text-center md:text-left"
+            >
+              By submitting this form you agree to be contacted about your
+              event. Your information is never shared.
+            </p>
+          </div>
+        </form>
+      </div>
+    </main>
+    <!-- Footer -->
+    <footer
+      class="bg-surface-container-low dark:bg-surface-container-low border-t border-outline-variant full-width w-full grid grid-cols-12 gap-gutter px-margin-mobile md:px-margin-desktop py-editorial-gap fade-in on scroll"
+    >
+      <div class="col-span-12 md:col-span-4 mb-8 md:mb-0">
+        <h2 class="font-headline-sm text-headline-sm text-primary mb-4">
+          BLOSSOMS BREEZE
+        </h2>
+      </div>
+      <div
+        class="col-span-12 md:col-span-8 flex flex-col md:flex-row justify-end md:space-x-12 space-y-4 md:space-y-0"
+      >
+        <a
+          class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors"
+          href="#"
+          >Instagram</a
+        >
+        <a
+          class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors"
+          href="#"
+          >Pinterest</a
+        >
+        <a
+          class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors"
+          href="#"
+          >Terms</a
+        >
+        <a
+          class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors"
+          href="#"
+          >Privacy</a
+        >
+      </div>
+    </footer>
+  </body>
+</html>

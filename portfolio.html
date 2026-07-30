@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Portfolio - BLOSSOMS BREEZE</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Work+Sans:wght@400;600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-highest": "#e3e3db",
+              "on-error-container": "#93000a",
+              "on-secondary-fixed-variant": "#474746",
+              "inverse-surface": "#30312c",
+              "on-secondary": "#ffffff",
+              "tertiary-container": "#efd2b3",
+              "primary-fixed": "#f1e0cc",
+              "error-container": "#ffdad6",
+              "on-error": "#ffffff",
+              "primary-fixed-dim": "#d4c4b1",
+              tertiary: "#705b42",
+              "secondary-container": "#e2dfde",
+              "secondary-fixed-dim": "#c8c6c5",
+              secondary: "#5f5e5e",
+              "on-primary-fixed": "#231a0e",
+              "on-tertiary-container": "#6f5941",
+              "on-tertiary": "#ffffff",
+              outline: "#7e766d",
+              "surface-container-high": "#e9e8e1",
+              "surface-bright": "#fbfaf2",
+              "on-primary": "#ffffff",
+              "on-background": "#1b1c18",
+              "on-secondary-container": "#636262",
+              "primary-container": "#e5d4c1",
+              "inverse-primary": "#d4c4b1",
+              "surface-variant": "#e3e3db",
+              "on-primary-container": "#675b4c",
+              background: "#fbfaf2",
+              "on-secondary-fixed": "#1c1b1b",
+              "on-tertiary-fixed-variant": "#57432c",
+              "secondary-fixed": "#e5e2e1",
+              "on-primary-fixed-variant": "#504537",
+              error: "#ba1a1a",
+              surface: "#fbfaf2",
+              "outline-variant": "#cfc5bb",
+              "on-surface-variant": "#4c463e",
+              "on-surface": "#1b1c18",
+              "surface-tint": "#695c4d",
+              "tertiary-fixed": "#fbdebe",
+              "surface-container-low": "#f5f4ec",
+              "on-tertiary-fixed": "#271906",
+              "surface-container": "#efeee6",
+              "tertiary-fixed-dim": "#dec2a4",
+              primary: "#695c4d",
+              "surface-container-lowest": "#ffffff",
+              "surface-dim": "#dbdad3",
+              "inverse-on-surface": "#f2f1e9",
+            },
+            borderRadius: {
+              DEFAULT: "0rem",
+              lg: "0rem",
+              xl: "0rem",
+              full: "0rem",
+            },
+            spacing: {
+              unit: "8px",
+              "margin-desktop": "80px",
+              "margin-mobile": "24px",
+              "editorial-gap": "72px",
+              gutter: "32px",
+            },
+            fontFamily: {
+              "body-lg": ["Work Sans"],
+              "body-md": ["Work Sans"],
+              "headline-sm": ["Libre Caslon Text"],
+              "display-lg": ["Libre Caslon Text"],
+              "headline-md": ["Libre Caslon Text"],
+              "headline-lg": ["Libre Caslon Text"],
+              "display-lg-mobile": ["Libre Caslon Text"],
+              "label-caps": ["Work Sans"],
+            },
+            fontSize: {
+              "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+              "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+              "headline-sm": [
+                "24px",
+                { lineHeight: "32px", fontWeight: "400" },
+              ],
+              "display-lg": [
+                "84px",
+                {
+                  lineHeight: "92px",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "400",
+                },
+              ],
+              "headline-md": [
+                "32px",
+                { lineHeight: "40px", fontWeight: "400" },
+              ],
+              "headline-lg": [
+                "48px",
+                { lineHeight: "56px", fontWeight: "400" },
+              ],
+              "display-lg-mobile": [
+                "48px",
+                { lineHeight: "52px", fontWeight: "400" },
+              ],
+              "label-caps": [
+                "12px",
+                {
+                  lineHeight: "16px",
+                  letterSpacing: "0.15em",
+                  fontWeight: "600",
+                },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 300,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+      .organic-stagger {
+        display: flex;
+        flex-direction: column;
+      }
+      .editorial-text {
+        max-width: 32rem;
+        line-height: 1.8;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-surface text-on-surface font-body-md min-h-screen flex flex-col selection:bg-primary-container selection:text-on-primary-container"
+  >
+    <!-- TopNavBar -->
+    <header
+      class="bg-surface text-primary docked full-width top-0 border-b border-outline-variant flat no shadows duration-300 ease-in-out z-50 sticky"
+    >
+      <div
+        class="flex justify-between items-center gap-6 w-full px-margin-mobile md:px-margin-desktop py-4 max-w-[1440px] mx-auto"
+      >
+        <button class="md:hidden text-primary focus:outline-none">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+        <a
+          class="font-headline-lg text-headline-sm min-[1440px]:text-headline-lg whitespace-nowrap tracking-widest text-primary flex-1 text-center md:text-left"
+          href="index.html"
+        >
+          BLOSSOMS BREEZE
+        </a>
+        <nav
+          class="hidden md:flex items-center gap-4 lg:gap-6 min-[1440px]:gap-8"
+        >
+          <a
+            class="text-secondary hover:text-primary transition-colors font-label-caps text-label-caps"
+            href="index.html"
+            >Home</a
+          >
+          <a
+            aria-current="page"
+            class="text-primary border-b border-primary pb-1 font-label-caps text-label-caps"
+            href="portfolio.html"
+            >Portfolio</a
+          ><a
+            class="text-secondary hover:text-primary transition-colors font-label-caps text-label-caps"
+            href="services.html"
+            >Services</a
+          >
+          <a
+            class="text-secondary hover:text-primary transition-colors font-label-caps text-label-caps"
+            href="inquiries.html"
+            >Inquiries</a
+          >
+          <a
+            class="text-secondary hover:text-primary transition-colors font-label-caps text-label-caps"
+            href="faqs.html"
+            >FAQs</a
+          >
+          <a
+            class="text-secondary hover:text-primary transition-colors font-label-caps text-label-caps"
+            href="blog.html"
+            >Blog</a
+          >
+        </nav>
+        <div class="hidden md:flex flex-1 justify-end">
+          <a
+            class="font-label-caps text-label-caps text-primary hover:text-primary-fixed-variant transition-all flex items-center gap-2 group"
+            href="inquiries.html"
+          >
+            <span class="">Contact</span>
+            <span
+              class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform"
+              >arrow_right_alt</span
+            >
+          </a>
+        </div>
+        <div class="md:hidden w-6"></div>
+      </div>
+    </header>
+    <main class="flex-grow">
+      <!-- Organic Gallery Section -->
+      <section
+        class="px-margin-mobile md:px-margin-desktop py-8 md:py-10 max-w-[1440px] mx-auto overflow-hidden"
+      >
+        <!-- Row 1: Large Left, Small Right Stagger -->
+        <div
+          class="flex flex-col md:flex-row items-start gap-8 md:gap-10 mb-12"
+        >
+          <div class="w-full md:w-3/5 group">
+            <div class="bg-primary-container aspect-[4/3] overflow-hidden mb-4">
+              <img
+                alt=""
+                class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-1000"
+                src="assets/img-05b1d3971990.jpg"
+              />
+            </div>
+            <p
+              class="font-label-caps text-[10px] uppercase tracking-[0.2em] text-secondary"
+            >
+              The Estate Garden — Montecito, California
+            </p>
+          </div>
+          <div class="w-full md:w-1/4 mt-8 md:mt-16 group">
+            <div class="bg-primary-container aspect-[3/4] overflow-hidden mb-4">
+              <img
+                alt=""
+                class="w-full h-full object-cover"
+                src="assets/img-4e83887a03a6.jpg"
+              />
+            </div>
+            <p
+              class="font-label-caps text-[10px] uppercase tracking-[0.2em] text-secondary"
+            >
+              Coastal Modern — Malibu
+            </p>
+          </div>
+        </div>
+        <!-- Narrative Interlude 1 -->
+        <div class="flex justify-end mb-12 px-4">
+          <div
+            class="editorial-text font-headline-sm italic text-primary md:mr-24"
+          >
+            "We believe in the quiet conversation between architecture and
+            bloom. Every stem is chosen not just for its beauty, but for how it
+            occupies the negative space around it."
+          </div>
+        </div>
+        <!-- Row 2: Centered Medium, Staggered Text -->
+        <div
+          class="flex flex-col md:flex-row justify-center items-end gap-8 mb-12"
+        >
+          <div class="w-full md:w-2/5 group order-2 md:order-1">
+            <div
+              class="bg-primary-container aspect-square overflow-hidden mb-4"
+            >
+              <img
+                alt=""
+                class="w-full h-full object-cover"
+                src="assets/img-9081848f1d33.jpg"
+              />
+            </div>
+            <p
+              class="font-label-caps text-[10px] uppercase tracking-[0.2em] text-secondary"
+            >
+              Industrial Romance — Los Angeles
+            </p>
+          </div>
+          <div class="w-full md:w-1/3 mb-8 order-1 md:order-2">
+            <p class="font-body-lg text-primary leading-relaxed opacity-80">
+              In the heart of Los Angeles, we stripped back the traditional to
+              reveal something more raw. Peonies met polished concrete, a
+              juxtaposition of soft fragility and urban strength that defined
+              our Industrial Romance project.
+            </p>
+          </div>
+        </div>
+        <!-- Row 3: Wide Panorama -->
+        <div class="w-full mb-12 px-4 md:px-32 group">
+          <div class="bg-primary-container aspect-[21/9] overflow-hidden mb-4">
+            <img
+              alt=""
+              class="w-full h-full object-cover"
+              src="assets/img-8b4f307bb281.jpg"
+            />
+          </div>
+          <div class="flex justify-between items-start">
+            <p
+              class="font-label-caps text-[10px] uppercase tracking-[0.2em] text-secondary"
+            >
+              Desert Bloom — Joshua Tree
+            </p>
+            <span class="font-label-caps text-[9px] text-outline italic"
+              >Curated Spring 2023</span
+            >
+          </div>
+        </div>
+        <!-- Narrative Interlude 2 + Final Small Image -->
+        <div
+          class="flex flex-col md:flex-row items-center gap-8 md:gap-12 mb-8"
+        >
+          <div class="w-full md:w-1/2">
+            <p
+              class="font-body-lg text-primary/70 italic text-center md:text-left editorial-text"
+            >
+              The desert teaches us about endurance. Using dried elements found
+              on-site mixed with fresh imported orchids, we created a palette
+              that felt birthed from the sands themselves.
+            </p>
+          </div>
+          <div class="w-2/3 md:w-1/5 group">
+            <div class="bg-primary-container aspect-[2/3] overflow-hidden mb-4">
+              <img
+                alt=""
+                class="w-full h-full object-cover"
+                src="assets/img-4e83887a03a6.jpg"
+              />
+            </div>
+            <p
+              class="font-label-caps text-[10px] uppercase tracking-[0.2em] text-secondary"
+            >
+              Ethereal Whites — Santa Barbara
+            </p>
+          </div>
+        </div>
+      </section>
+      <!-- Call to Action -->
+      <section
+        class="bg-primary-container px-margin-mobile md:px-margin-desktop py-10 text-center"
+      >
+        <h2
+          class="font-headline-lg text-on-primary-container mb-8 max-w-3xl mx-auto"
+        >
+          Ready to design florals they'll remember?
+        </h2>
+        <a
+          class="inline-flex items-center gap-3 bg-on-background text-on-secondary px-8 py-4 font-label-caps hover:bg-tertiary transition-colors"
+          href="inquiries.html"
+        >
+          <span class="">Inquire Now</span>
+          <span class="material-symbols-outlined text-sm">arrow_right_alt</span>
+        </a>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer
+      class="bg-surface-container-low text-secondary full-width border-t border-outline-variant flat no shadows transition-all duration-300"
+    >
+      <div
+        class="grid grid-cols-1 md:grid-cols-12 gap-gutter px-margin-mobile md:px-margin-desktop py-editorial-gap w-full max-w-[1440px] mx-auto"
+      >
+        <!-- Brand -->
+        <div class="md:col-span-4 mb-8 md:mb-0">
+          <a
+            class="font-headline-sm text-headline-sm text-primary block mb-6"
+            href="index.html"
+            >BLOSSOMS BREEZE</a
+          >
+          <p class="font-body-md text-body-md max-w-xs">
+            Southern California Floral Designer and Educator.
+          </p>
+        </div>
+        <!-- Navigation Links -->
+        <div
+          class="md:col-span-4 md:col-start-9 flex flex-col md:items-end space-y-4"
+        >
+          <a
+            class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors"
+            href="#"
+            >Instagram</a
+          >
+          <a
+            class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors"
+            href="#"
+            >Pinterest</a
+          >
+          <a
+            class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors"
+            href="#"
+            >Terms</a
+          >
+          <a
+            class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors"
+            href="#"
+            >Privacy</a
+          >
+        </div>
+        <!-- Copyright -->
+        <div
+          class="col-span-1 md:col-span-12 mt-8 md:mt-10 pt-8 border-t border-outline-variant/30 flex flex-col md:flex-row justify-between items-center text-sm"
+        >
+          <div
+            class="mt-4 md:mt-0 font-label-caps text-label-caps text-secondary"
+          >
+            Designed with intention
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

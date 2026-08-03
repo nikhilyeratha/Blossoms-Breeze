@@ -1,424 +1,426 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <title>Portfolio - BLOSSOMS BREEZE</title>
-    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-    <link
-      href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Work+Sans:wght@400;600&amp;display=swap"
-      rel="stylesheet"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
-      rel="stylesheet"
-    />
-    <script id="tailwind-config">
-      tailwind.config = {
-        darkMode: "class",
-        theme: {
-          extend: {
-            colors: {
-              "surface-container-highest": "#e3e3db",
-              "on-error-container": "#93000a",
-              "on-secondary-fixed-variant": "#474746",
-              "inverse-surface": "#30312c",
-              "on-secondary": "#ffffff",
-              "tertiary-container": "#efd2b3",
-              "primary-fixed": "#f1e0cc",
-              "error-container": "#ffdad6",
-              "on-error": "#ffffff",
-              "primary-fixed-dim": "#d4c4b1",
-              tertiary: "#705b42",
-              "secondary-container": "#e2dfde",
-              "secondary-fixed-dim": "#c8c6c5",
-              secondary: "#5f5e5e",
-              "on-primary-fixed": "#231a0e",
-              "on-tertiary-container": "#6f5941",
-              "on-tertiary": "#ffffff",
-              outline: "#7e766d",
-              "surface-container-high": "#e9e8e1",
-              "surface-bright": "#fbfaf2",
-              "on-primary": "#ffffff",
-              "on-background": "#1b1c18",
-              "on-secondary-container": "#636262",
-              "primary-container": "#e5d4c1",
-              "inverse-primary": "#d4c4b1",
-              "surface-variant": "#e3e3db",
-              "on-primary-container": "#675b4c",
-              background: "#fbfaf2",
-              "on-secondary-fixed": "#1c1b1b",
-              "on-tertiary-fixed-variant": "#57432c",
-              "secondary-fixed": "#e5e2e1",
-              "on-primary-fixed-variant": "#504537",
-              error: "#ba1a1a",
-              surface: "#fbfaf2",
-              "outline-variant": "#cfc5bb",
-              "on-surface-variant": "#4c463e",
-              "on-surface": "#1b1c18",
-              "surface-tint": "#695c4d",
-              "tertiary-fixed": "#fbdebe",
-              "surface-container-low": "#f5f4ec",
-              "on-tertiary-fixed": "#271906",
-              "surface-container": "#efeee6",
-              "tertiary-fixed-dim": "#dec2a4",
-              primary: "#695c4d",
-              "surface-container-lowest": "#ffffff",
-              "surface-dim": "#dbdad3",
-              "inverse-on-surface": "#f2f1e9",
-            },
-            borderRadius: {
-              DEFAULT: "0rem",
-              lg: "0rem",
-              xl: "0rem",
-              full: "0rem",
-            },
-            spacing: {
-              unit: "8px",
-              "margin-desktop": "80px",
-              "margin-mobile": "24px",
-              "editorial-gap": "72px",
-              gutter: "32px",
-            },
-            fontFamily: {
-              "body-lg": ["Work Sans"],
-              "body-md": ["Work Sans"],
-              "headline-sm": ["Libre Caslon Text"],
-              "display-lg": ["Libre Caslon Text"],
-              "headline-md": ["Libre Caslon Text"],
-              "headline-lg": ["Libre Caslon Text"],
-              "display-lg-mobile": ["Libre Caslon Text"],
-              "label-caps": ["Work Sans"],
-            },
-            fontSize: {
-              "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
-              "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
-              "headline-sm": [
-                "24px",
-                { lineHeight: "32px", fontWeight: "400" },
-              ],
-              "display-lg": [
-                "84px",
-                {
-                  lineHeight: "92px",
-                  letterSpacing: "-0.02em",
-                  fontWeight: "400",
-                },
-              ],
-              "headline-md": [
-                "32px",
-                { lineHeight: "40px", fontWeight: "400" },
-              ],
-              "headline-lg": [
-                "48px",
-                { lineHeight: "56px", fontWeight: "400" },
-              ],
-              "display-lg-mobile": [
-                "48px",
-                { lineHeight: "52px", fontWeight: "400" },
-              ],
-              "label-caps": [
-                "12px",
-                {
-                  lineHeight: "16px",
-                  letterSpacing: "0.15em",
-                  fontWeight: "600",
-                },
-              ],
-            },
-          },
-        },
-      };
-    </script>
-    <style>
-      .material-symbols-outlined {
-        font-variation-settings:
-          "FILL" 0,
-          "wght" 300,
-          "GRAD" 0,
-          "opsz" 24;
-      }
-      .organic-stagger {
-        display: flex;
-        flex-direction: column;
-      }
-      .editorial-text {
-        max-width: 32rem;
-        line-height: 1.8;
-      }
-    </style>
-  </head>
-  <body
-    class="bg-surface text-on-surface font-body-md min-h-screen flex flex-col selection:bg-primary-container selection:text-on-primary-container"
-  >
-    <!-- TopNavBar -->
-    <header
-      class="bg-surface text-primary docked full-width top-0 border-b border-outline-variant flat no shadows duration-300 ease-in-out z-50 sticky"
-    >
-      <div
-        class="flex justify-between items-center gap-6 w-full px-margin-mobile md:px-margin-desktop py-4 max-w-[1440px] mx-auto"
-      >
-        <button class="md:hidden text-primary focus:outline-none">
-          <span class="material-symbols-outlined">menu</span>
-        </button>
-        <a
-          class="font-headline-lg text-headline-sm min-[1440px]:text-headline-lg whitespace-nowrap tracking-widest text-primary flex-1 text-center md:text-left"
-          href="index.html"
-        >
-          BLOSSOMS BREEZE
-        </a>
-        <nav
-          class="hidden md:flex items-center gap-4 lg:gap-6 min-[1440px]:gap-8"
-        >
-          <a
-            class="text-secondary hover:text-primary transition-colors font-label-caps text-label-caps"
-            href="index.html"
-            >Home</a
-          >
-          <a
-            class="text-secondary hover:text-primary transition-colors font-label-caps text-label-caps"
-            href="about.html"
-            >About</a
-          >
-          <a
-            aria-current="page"
-            class="text-primary border-b border-primary pb-1 font-label-caps text-label-caps"
-            href="portfolio.html"
-            >Portfolio</a
-          ><a
-            class="text-secondary hover:text-primary transition-colors font-label-caps text-label-caps"
-            href="services.html"
-            >Services</a
-          >
-          <a
-            class="text-secondary hover:text-primary transition-colors font-label-caps text-label-caps"
-            href="inquiries.html"
-            >Inquiries</a
-          >
-          <a
-            class="text-secondary hover:text-primary transition-colors font-label-caps text-label-caps"
-            href="faqs.html"
-            >FAQs</a
-          >
-          <a
-            class="text-secondary hover:text-primary transition-colors font-label-caps text-label-caps"
-            href="blog.html"
-            >Blog</a
-          >
-        </nav>
-        <div class="hidden md:flex flex-1 justify-end">
-          <a
-            class="font-label-caps text-label-caps text-primary hover:text-primary-fixed-variant transition-all flex items-center gap-2 group"
-            href="inquiries.html"
-          >
-            <span class="">Contact</span>
-            <span
-              class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform"
-              >arrow_right_alt</span
-            >
-          </a>
-        </div>
-        <div class="md:hidden w-6"></div>
-      </div>
-    </header>
-    <main class="flex-grow">
-      <!-- Organic Gallery Section -->
-      <section
-        class="px-margin-mobile md:px-margin-desktop py-editorial-gap max-w-[1440px] mx-auto overflow-hidden"
-      >
-        <!-- Row 1: Large Left, Small Right Stagger -->
-        <div
-          class="flex flex-col md:flex-row items-start gap-8 md:gap-10 mb-12"
-        >
-          <div class="w-full md:w-3/5 group">
-            <div class="bg-primary-container aspect-[4/3] overflow-hidden mb-4">
-              <img
-                alt=""
-                class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-1000"
-                src="assets/img-05b1d3971990.jpg"
-              />
-            </div>
-            <p
-              class="font-label-caps text-[10px] uppercase tracking-[0.2em] text-secondary"
-            >
-              The Estate Garden — Montecito, California
-            </p>
-          </div>
-          <div class="w-full md:w-1/4 mt-8 md:mt-16 group">
-            <div class="bg-primary-container aspect-[3/4] overflow-hidden mb-4">
-              <img
-                alt=""
-                class="w-full h-full object-cover"
-                src="assets/img-4e83887a03a6.jpg"
-              />
-            </div>
-            <p
-              class="font-label-caps text-[10px] uppercase tracking-[0.2em] text-secondary"
-            >
-              Coastal Modern — Malibu
-            </p>
-          </div>
-        </div>
-        <!-- Narrative Interlude 1 -->
-        <div class="flex justify-end mb-12 px-4">
-          <div
-            class="editorial-text font-headline-sm italic text-primary md:mr-24"
-          >
-            "We believe in the quiet conversation between architecture and
-            bloom. Every stem is chosen not just for its beauty, but for how it
-            occupies the negative space around it."
-          </div>
-        </div>
-        <!-- Row 2: Centered Medium, Staggered Text -->
-        <div
-          class="flex flex-col md:flex-row justify-center items-end gap-8 mb-12"
-        >
-          <div class="w-full md:w-2/5 group order-2 md:order-1">
-            <div
-              class="bg-primary-container aspect-square overflow-hidden mb-4"
-            >
-              <img
-                alt=""
-                class="w-full h-full object-cover"
-                src="assets/img-9081848f1d33.jpg"
-              />
-            </div>
-            <p
-              class="font-label-caps text-[10px] uppercase tracking-[0.2em] text-secondary"
-            >
-              Industrial Romance — Los Angeles
-            </p>
-          </div>
-          <div class="w-full md:w-1/3 mb-8 order-1 md:order-2">
-            <p class="font-body-lg text-primary leading-relaxed opacity-80">
-              In the heart of Los Angeles, we stripped back the traditional to
-              reveal something more raw. Peonies met polished concrete, a
-              juxtaposition of soft fragility and urban strength that defined
-              our Industrial Romance project.
-            </p>
-          </div>
-        </div>
-        <!-- Row 3: Wide Panorama -->
-        <div class="w-full mb-12 px-4 md:px-32 group">
-          <div class="bg-primary-container aspect-[21/9] overflow-hidden mb-4">
-            <img
-              alt=""
-              class="w-full h-full object-cover"
-              src="assets/img-8b4f307bb281.jpg"
-            />
-          </div>
-          <div class="flex justify-between items-start">
-            <p
-              class="font-label-caps text-[10px] uppercase tracking-[0.2em] text-secondary"
-            >
-              Desert Bloom — Joshua Tree
-            </p>
-            <span class="font-label-caps text-[9px] text-outline italic"
-              >Curated Spring 2023</span
-            >
-          </div>
-        </div>
-        <!-- Narrative Interlude 2 + Final Small Image -->
-        <div
-          class="flex flex-col md:flex-row items-center gap-8 md:gap-12 mb-8"
-        >
-          <div class="w-full md:w-1/2">
-            <p
-              class="font-body-lg text-primary/70 italic text-center md:text-left editorial-text"
-            >
-              The desert teaches us about endurance. Using dried elements found
-              on-site mixed with fresh imported orchids, we created a palette
-              that felt birthed from the sands themselves.
-            </p>
-          </div>
-          <div class="w-2/3 md:w-1/5 group">
-            <div class="bg-primary-container aspect-[2/3] overflow-hidden mb-4">
-              <img
-                alt=""
-                class="w-full h-full object-cover"
-                src="assets/img-4e83887a03a6.jpg"
-              />
-            </div>
-            <p
-              class="font-label-caps text-[10px] uppercase tracking-[0.2em] text-secondary"
-            >
-              Ethereal Whites — Santa Barbara
-            </p>
-          </div>
-        </div>
-      </section>
-      <!-- Call to Action -->
-      <section
-        class="bg-primary-container px-margin-mobile md:px-margin-desktop py-10 text-center"
-      >
-        <h2
-          class="font-headline-lg text-on-primary-container mb-8 max-w-3xl mx-auto"
-        >
-          Ready to design florals they'll remember?
-        </h2>
-        <a
-          class="inline-flex items-center gap-3 bg-on-background text-on-secondary px-8 py-4 font-label-caps hover:bg-tertiary transition-colors"
-          href="inquiries.html"
-        >
-          <span class="">Inquire Now</span>
-          <span class="material-symbols-outlined text-sm">arrow_right_alt</span>
-        </a>
-      </section>
-    </main>
-    <!-- Footer -->
-    <footer
-      class="bg-surface-container-low text-secondary full-width border-t border-outline-variant flat no shadows transition-all duration-300"
-    >
-      <div
-        class="grid grid-cols-1 md:grid-cols-12 gap-gutter px-margin-mobile md:px-margin-desktop py-editorial-gap w-full max-w-[1440px] mx-auto"
-      >
-        <!-- Brand -->
-        <div class="md:col-span-4 mb-8 md:mb-0">
-          <a
-            class="font-headline-sm text-headline-sm text-primary block mb-6"
-            href="index.html"
-            >BLOSSOMS BREEZE</a
-          >
-          <p class="font-body-md text-body-md max-w-xs">
-            Southern California Floral Designer and Educator.
-          </p>
-        </div>
-        <!-- Navigation Links -->
-        <div
-          class="md:col-span-4 md:col-start-9 flex flex-col md:items-end space-y-4"
-        >
-          <a
-            class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors"
-            href="#"
-            >Instagram</a
-          >
-          <a
-            class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors"
-            href="#"
-            >Pinterest</a
-          >
-          <a
-            class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors"
-            href="#"
-            >Terms</a
-          >
-          <a
-            class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors"
-            href="#"
-            >Privacy</a
-          >
-        </div>
-        <!-- Copyright -->
-        <div
-          class="col-span-1 md:col-span-12 mt-8 md:mt-10 pt-8 border-t border-outline-variant/30 flex flex-col md:flex-row justify-between items-center text-sm"
-        >
-          <div
-            class="mt-4 md:mt-0 font-label-caps text-label-caps text-secondary"
-          >
-            Designed with intention
-          </div>
-        </div>
-      </div>
-    </footer>
-  </body>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio | Blossoms Breeze</title>
+<meta name="description" content="Real gatherings and real tables — foam-free floral and table design by Blossoms Breeze, Northern Virginia.">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap');
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --cream:      #F7F4EE;
+    --bg:         #FDFBF7;
+    --sage:       #7A8C72;
+    --sage-light: #B8C4B1;
+    --warm-dark:  #2E2C28;
+    --warm-mid:   #6B6560;
+    --warm-light: #9E9890;
+    --dusty:      #C4A98A;
+    --dusty-deep: #A9835F;
+    --rule:       #D6CFC4;
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--warm-dark);
+    font-family: 'Jost', sans-serif;
+    font-weight: 300;
+    line-height: 1.7;
+  }
+
+  a { color: inherit; }
+
+  /* ---------- Site header ---------- */
+
+  .site-header {
+    background: var(--bg);
+    border-bottom: 1px solid var(--rule);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+  }
+
+  .site-header-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 1.1rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    position: relative;
+  }
+
+  .brand {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-weight: 500;
+    font-size: 19px;
+    letter-spacing: 0.02em;
+    color: var(--warm-dark);
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .site-nav {
+    display: flex;
+    align-items: center;
+    gap: 1.75rem;
+    flex: 1;
+    justify-content: center;
+  }
+
+  .site-nav a {
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--warm-mid);
+    text-decoration: none;
+    padding-bottom: 3px;
+    border-bottom: 1px solid transparent;
+    transition: color 0.2s ease, border-color 0.2s ease;
+    white-space: nowrap;
+  }
+
+  .site-nav a:hover { color: var(--sage); }
+  .site-nav a.active { color: var(--warm-dark); border-color: var(--dusty-deep); }
+
+  .nav-contact {
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--bg);
+    background: var(--warm-dark);
+    padding: 10px 20px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background 0.2s ease;
+  }
+
+  .nav-contact:hover { background: var(--sage); }
+
+  .nav-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 20px;
+    color: var(--warm-dark);
+    cursor: pointer;
+    line-height: 1;
+  }
+
+  @media (max-width: 860px) {
+    .site-nav {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background: var(--bg);
+      border-bottom: 1px solid var(--rule);
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0;
+      padding: 0.5rem 1.5rem 1.25rem;
+    }
+    .site-nav.open { display: flex; }
+    .site-nav a { padding: 0.6rem 0; width: 100%; border-bottom: none; }
+    .nav-contact { display: none; }
+    .nav-toggle { display: block; }
+  }
+
+  /* ---------- Site footer ---------- */
+
+  .site-footer {
+    border-top: 1px solid var(--rule);
+    margin-top: 4rem;
+    padding: 3rem 1.5rem;
+  }
+
+  .site-footer-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2.5rem;
+    justify-content: space-between;
+  }
+
+  .footer-brand { max-width: 320px; }
+
+  .footer-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 17px;
+    color: var(--warm-dark);
+    margin-bottom: 0.75rem;
+  }
+
+  .footer-brand p {
+    font-size: 12.5px;
+    color: var(--warm-mid);
+    line-height: 1.75;
+  }
+
+  .footer-label {
+    font-size: 9.5px;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--warm-light);
+    margin-bottom: 0.9rem;
+  }
+
+  .footer-links { display: flex; flex-direction: column; gap: 0.65rem; }
+
+  .footer-links a {
+    font-size: 12.5px;
+    color: var(--warm-mid);
+    text-decoration: none;
+    transition: color 0.2s ease;
+  }
+
+  .footer-links a:hover { color: var(--sage); }
+
+  /* ---------- Page header ---------- */
+
+  .page-header {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 3.5rem 1.5rem 2.5rem;
+  }
+
+  .eyebrow {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--sage);
+    margin-bottom: 1rem;
+  }
+
+  .page-headline {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: clamp(28px, 6vw, 38px);
+    line-height: 1.35;
+    color: var(--warm-dark);
+    max-width: 17ch;
+    margin-bottom: 1.25rem;
+  }
+
+  .page-sub {
+    font-size: 14.5px;
+    color: var(--warm-mid);
+    max-width: 46ch;
+    line-height: 1.85;
+  }
+
+  .rule-sage {
+    width: 44px;
+    height: 1px;
+    background: var(--sage);
+    margin: 1.75rem 0 0;
+  }
+
+  /* ---------- Gallery ---------- */
+
+  .gallery-wrap {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 1.5rem 5rem;
+  }
+
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.6rem;
+  }
+
+  @media (max-width: 700px) {
+    .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  .gallery-grid a {
+    display: block;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    background: var(--cream);
+  }
+
+  .gallery-grid img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.7s ease;
+  }
+
+  .gallery-grid a:hover img { transform: scale(1.05); }
+
+  /* ---------- Close / CTA ---------- */
+
+  .close-wrap {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 0 1.5rem 5rem;
+  }
+
+  .close p {
+    font-size: 14.5px;
+    color: var(--warm-mid);
+    max-width: 44ch;
+    margin-bottom: 1.6rem;
+  }
+
+  .cta-link {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--bg);
+    background: var(--warm-dark);
+    padding: 13px 26px;
+    text-decoration: none;
+    transition: background 0.2s ease;
+  }
+
+  .cta-link:hover { background: var(--sage); }
+
+  .sig {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 13px;
+    color: var(--sage);
+    margin-top: 2rem;
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="brand" href="index.html">Blossoms Breeze</a>
+    <nav class="site-nav" id="site-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a class="active" href="portfolio.html">Portfolio</a>
+      <a href="services.html">Services</a>
+      <a href="inquiries.html">Inquiries</a>
+      <a href="faqs.html">FAQs</a>
+      <a href="blog.html">Blog</a>
+    </nav>
+    <a class="nav-contact" href="inquiries.html">Contact</a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+  </div>
+</header>
+
+<div class="page-header">
+  <div class="eyebrow">Portfolio</div>
+  <h1 class="page-headline">Real gatherings, real tables.</h1>
+  <p class="page-sub">
+    Foam-free, seasonal florals and full table styling for dinner parties, milestones, and
+    intimate gatherings across Northern Virginia. The portfolio is still growing, one season
+    at a time.
+  </p>
+  <div class="rule-sage"></div>
+</div>
+
+<div class="gallery-wrap">
+  <div class="gallery-grid">
+    <a href="assets/portfolio/bloom-01.jpg" target="_blank"><img src="assets/portfolio/bloom-01.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-19.jpg" target="_blank"><img src="assets/portfolio/bloom-19.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-06.jpg" target="_blank"><img src="assets/portfolio/bloom-06.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-24.jpg" target="_blank"><img src="assets/portfolio/bloom-24.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-10.jpg" target="_blank"><img src="assets/portfolio/bloom-10.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-16.jpg" target="_blank"><img src="assets/portfolio/bloom-16.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-40.jpg" target="_blank"><img src="assets/portfolio/bloom-40.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-09.jpg" target="_blank"><img src="assets/portfolio/bloom-09.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-30.jpg" target="_blank"><img src="assets/portfolio/bloom-30.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-38.jpg" target="_blank"><img src="assets/portfolio/bloom-38.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-17.jpg" target="_blank"><img src="assets/portfolio/bloom-17.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-22.jpg" target="_blank"><img src="assets/portfolio/bloom-22.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-35.jpg" target="_blank"><img src="assets/portfolio/bloom-35.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-41.jpg" target="_blank"><img src="assets/portfolio/bloom-41.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-03.jpg" target="_blank"><img src="assets/portfolio/bloom-03.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-14.jpg" target="_blank"><img src="assets/portfolio/bloom-14.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-32.jpg" target="_blank"><img src="assets/portfolio/bloom-32.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-37.jpg" target="_blank"><img src="assets/portfolio/bloom-37.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-21.jpg" target="_blank"><img src="assets/portfolio/bloom-21.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-08.jpg" target="_blank"><img src="assets/portfolio/bloom-08.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-43.jpg" target="_blank"><img src="assets/portfolio/bloom-43.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-12.jpg" target="_blank"><img src="assets/portfolio/bloom-12.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-28.jpg" target="_blank"><img src="assets/portfolio/bloom-28.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-02.jpg" target="_blank"><img src="assets/portfolio/bloom-02.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-42.jpg" target="_blank"><img src="assets/portfolio/bloom-42.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-11.jpg" target="_blank"><img src="assets/portfolio/bloom-11.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-29.jpg" target="_blank"><img src="assets/portfolio/bloom-29.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-36.jpg" target="_blank"><img src="assets/portfolio/bloom-36.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-23.jpg" target="_blank"><img src="assets/portfolio/bloom-23.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-07.jpg" target="_blank"><img src="assets/portfolio/bloom-07.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-33.jpg" target="_blank"><img src="assets/portfolio/bloom-33.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-18.jpg" target="_blank"><img src="assets/portfolio/bloom-18.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-45.jpg" target="_blank"><img src="assets/portfolio/bloom-45.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-25.jpg" target="_blank"><img src="assets/portfolio/bloom-25.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-04.jpg" target="_blank"><img src="assets/portfolio/bloom-04.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-39.jpg" target="_blank"><img src="assets/portfolio/bloom-39.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-20.jpg" target="_blank"><img src="assets/portfolio/bloom-20.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-13.jpg" target="_blank"><img src="assets/portfolio/bloom-13.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-34.jpg" target="_blank"><img src="assets/portfolio/bloom-34.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-05.jpg" target="_blank"><img src="assets/portfolio/bloom-05.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-44.jpg" target="_blank"><img src="assets/portfolio/bloom-44.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-15.jpg" target="_blank"><img src="assets/portfolio/bloom-15.jpg" alt="" loading="lazy"></a>
+    <a href="assets/portfolio/bloom-26.jpg" target="_blank"><img src="assets/portfolio/bloom-26.jpg" alt="" loading="lazy"></a>
+  </div>
+</div>
+
+<div class="close-wrap">
+  <div class="close">
+    <p>
+      If you're planning something, big or small, a dinner for six or a party for eighty,
+      I'd love to hear about it.
+    </p>
+    <a class="cta-link" href="inquiries.html">Tell me about your event</a>
+    <div class="sig">Blossoms Breeze</div>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <div class="footer-brand">
+      <div class="footer-name">Blossoms Breeze</div>
+      <p>Foam-free floral and table design for intimate gatherings. Based in Aldie, serving Northern Virginia and beyond.</p>
+    </div>
+    <div class="footer-links">
+      <div class="footer-label">Connect</div>
+      <a href="#">Instagram</a>
+      <a href="#">Pinterest</a>
+    </div>
+    <div class="footer-links">
+      <div class="footer-label">Legal</div>
+      <a href="#">Terms</a>
+      <a href="#">Privacy</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const navToggle = document.getElementById('nav-toggle');
+  const siteNav = document.getElementById('site-nav');
+  navToggle.addEventListener('click', () => {
+    const isOpen = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', isOpen);
+  });
+</script>
+
+</body>
 </html>

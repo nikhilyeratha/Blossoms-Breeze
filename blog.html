@@ -1,342 +1,348 @@
-<!doctype html>
-<html class="light" lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <title>BLOSSOMS BREEZE - Blog Coming Soon</title>
-    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-    <link
-      href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Work+Sans:wght@400;600&amp;display=swap"
-      rel="stylesheet"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
-      rel="stylesheet"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
-      rel="stylesheet"
-    />
-    <script id="tailwind-config">
-      tailwind.config = {
-        darkMode: "class",
-        theme: {
-          extend: {
-            colors: {
-              "surface-container-highest": "#e3e3db",
-              "on-error-container": "#93000a",
-              "on-secondary-fixed-variant": "#474746",
-              "inverse-surface": "#30312c",
-              "on-secondary": "#ffffff",
-              "tertiary-container": "#efd2b3",
-              "primary-fixed": "#f1e0cc",
-              "error-container": "#ffdad6",
-              "on-error": "#ffffff",
-              "primary-fixed-dim": "#d4c4b1",
-              tertiary: "#705b42",
-              "secondary-container": "#e2dfde",
-              "secondary-fixed-dim": "#c8c6c5",
-              secondary: "#5f5e5e",
-              "on-primary-fixed": "#231a0e",
-              "on-tertiary-container": "#6f5941",
-              "on-tertiary": "#ffffff",
-              outline: "#7e766d",
-              "surface-container-high": "#e9e8e1",
-              "surface-bright": "#fbfaf2",
-              "on-primary": "#ffffff",
-              "on-background": "#1b1c18",
-              "on-secondary-container": "#636262",
-              "primary-container": "#e5d4c1",
-              "inverse-primary": "#d4c4b1",
-              "surface-variant": "#e3e3db",
-              "on-primary-container": "#675b4c",
-              background: "#fbfaf2",
-              "on-secondary-fixed": "#1c1b1b",
-              "on-tertiary-fixed-variant": "#57432c",
-              "secondary-fixed": "#e5e2e1",
-              "on-primary-fixed-variant": "#504537",
-              error: "#ba1a1a",
-              surface: "#fbfaf2",
-              "outline-variant": "#cfc5bb",
-              "on-surface-variant": "#4c463e",
-              "on-surface": "#1b1c18",
-              "surface-tint": "#695c4d",
-              "tertiary-fixed": "#fbdebe",
-              "surface-container-low": "#f5f4ec",
-              "on-tertiary-fixed": "#271906",
-              "surface-container": "#efeee6",
-              "tertiary-fixed-dim": "#dec2a4",
-              primary: "#695c4d",
-              "surface-container-lowest": "#ffffff",
-              "surface-dim": "#dbdad3",
-              "inverse-on-surface": "#f2f1e9",
-            },
-            borderRadius: {
-              DEFAULT: "0", // Forced sharp edges per design system
-              lg: "0",
-              xl: "0",
-              full: "0",
-            },
-            spacing: {
-              unit: "8px",
-              "margin-desktop": "80px",
-              "margin-mobile": "24px",
-              "editorial-gap": "72px",
-              gutter: "32px",
-            },
-            fontFamily: {
-              "body-lg": ["Work Sans"],
-              "body-md": ["Work Sans"],
-              "headline-sm": ["Libre Caslon Text"],
-              "display-lg": ["Libre Caslon Text"],
-              "headline-md": ["Libre Caslon Text"],
-              "headline-lg": ["Libre Caslon Text"],
-              "display-lg-mobile": ["Libre Caslon Text"],
-              "label-caps": ["Work Sans"],
-            },
-            fontSize: {
-              "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
-              "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
-              "headline-sm": [
-                "24px",
-                { lineHeight: "32px", fontWeight: "400" },
-              ],
-              "display-lg": [
-                "84px",
-                {
-                  lineHeight: "92px",
-                  letterSpacing: "-0.02em",
-                  fontWeight: "400",
-                },
-              ],
-              "headline-md": [
-                "32px",
-                { lineHeight: "40px", fontWeight: "400" },
-              ],
-              "headline-lg": [
-                "48px",
-                { lineHeight: "56px", fontWeight: "400" },
-              ],
-              "display-lg-mobile": [
-                "48px",
-                { lineHeight: "52px", fontWeight: "400" },
-              ],
-              "label-caps": [
-                "12px",
-                {
-                  lineHeight: "16px",
-                  letterSpacing: "0.15em",
-                  fontWeight: "600",
-                },
-              ],
-            },
-          },
-        },
-      };
-    </script>
-    <style>
-      /* Minimalist transitions */
-      .fade-in {
-        animation: fadeIn 1.5s ease-in-out forwards;
-        opacity: 0;
-      }
-      @keyframes fadeIn {
-        from {
-          opacity: 0;
-          transform: translateY(10px);
-        }
-        to {
-          opacity: 1;
-          transform: translateY(0);
-        }
-      }
-      .delay-1 {
-        animation-delay: 0.3s;
-      }
-      .delay-2 {
-        animation-delay: 0.6s;
-      }
-    </style>
-  </head>
-  <body
-    class="bg-surface text-on-surface antialiased min-h-screen flex flex-col"
-  >
-    <!-- TopNavBar -->
-    <header
-      class="bg-surface dark:bg-surface text-primary dark:text-primary docked full-width top-0 border-b border-outline-variant flat no shadows duration-300 ease-in-out z-50 sticky"
-    >
-      <div
-        class="flex justify-between items-center gap-6 w-full px-margin-desktop py-4 max-w-[1440px] mx-auto md:px-margin-desktop px-margin-mobile"
-      >
-        <!-- Brand Logo -->
-        <a
-          class="font-headline-lg text-headline-sm min-[1440px]:text-headline-lg whitespace-nowrap text-headline-lg-mobile tracking-widest text-primary hover:text-primary-fixed-variant transition-all"
-          href="index.html"
-        >
-          BLOSSOMS BREEZE
-        </a>
-        <!-- Navigation Links (Desktop) -->
-        <nav
-          class="hidden md:flex items-center gap-4 lg:gap-6 min-[1440px]:gap-8 font-label-caps text-label-caps"
-        >
-          <a
-            class="text-secondary hover:text-primary hover:text-primary-fixed-variant transition-all"
-            href="index.html"
-            >Home</a
-          >
-          <a
-            class="text-secondary hover:text-primary hover:text-primary-fixed-variant transition-all"
-            href="about.html"
-            >About</a
-          >
-          <a
-            class="text-secondary hover:text-primary hover:text-primary-fixed-variant transition-all"
-            href="portfolio.html"
-            >Portfolio</a
-          ><a
-            class="text-secondary hover:text-primary hover:text-primary-fixed-variant transition-all"
-            href="services.html"
-            >Services</a
-          >
-          <a
-            class="text-secondary hover:text-primary hover:text-primary-fixed-variant transition-all"
-            href="inquiries.html"
-            >Inquiries</a
-          >
-          <!-- Active State for Blog -->
-          <a
-            class="text-primary border-b border-primary pb-1 hover:text-primary-fixed-variant transition-all"
-            href="faqs.html"
-            >FAQs</a
-          >
-          <a
-            class="text-primary border-b border-primary pb-1 hover:text-primary-fixed-variant transition-all"
-            href="blog.html"
-            >Blog</a
-          >
-        </nav>
-        <!-- Trailing Action -->
-        <div class="hidden md:block">
-          <a
-            class="font-label-caps text-label-caps text-primary border-b border-primary pb-1 hover:text-primary-fixed-variant transition-all uppercase tracking-widest"
-            href="inquiries.html"
-          >
-            Contact
-          </a>
-        </div>
-        <!-- Mobile Menu Toggle (Visual only for this layout) -->
-        <button
-          class="md:hidden flex items-center justify-center p-2 text-primary"
-        >
-          <span
-            class="material-symbols-outlined"
-            style="font-variation-settings: &quot;FILL&quot; 0"
-            >menu</span
-          >
-        </button>
-      </div>
-    </header>
-    <!-- Main Content: Coming Soon Section -->
-    <main
-      class="flex-grow flex flex-col items-center justify-center relative w-full px-margin-desktop md:px-margin-desktop px-margin-mobile py-editorial-gap bg-primary-container"
-    >
-      <!-- Large Background/Hero Image Placeholder -->
-      <div class="absolute inset-0 w-full h-full z-0 overflow-hidden">
-        <div
-          class="w-full h-full bg-cover bg-center opacity-40 mix-blend-multiply"
-          data-alt="A deeply atmospheric, minimalist macro photograph of a single fading ranunculus flower against a stark, high-key backdrop. The delicate petals are captured in sharp precision, contrasting with an expansive negative space that creates a sense of luxury and quiet anticipation. The color palette emphasizes warm, muted tones of dusty beige (#E5D4C1) and pristine ivory (#FFFEF6), perfectly aligning with a sophisticated, high-end editorial aesthetic. The lighting is cinematic, casting subtle, structural shadows without relying on heavy contrast."
-          style="background-image: url(&quot;assets/img-54fcf187989f.jpg&quot;)"
-        ></div>
-      </div>
-      <!-- Content Overlay -->
-      <div
-        class="relative z-10 flex flex-col items-center text-center max-w-2xl mx-auto w-full"
-      >
-        <h1
-          class="font-display-lg text-display-lg md:text-display-lg text-display-lg-mobile text-on-primary-container mb-8 fade-in"
-        >
-          Musings &amp; Florals<br />
-          <span
-            class="italic font-headline-md text-headline-md block mt-4 text-primary"
-            >Coming Soon</span
-          >
-        </h1>
-        <p
-          class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-md mx-auto fade-in delay-1"
-        >
-          A curated collection of botanical inspiration, design processes, and
-          quiet moments from the studio.
-        </p>
-        <!-- Subscription Form -->
-        <form
-          onsubmit="return false;"
-          class="w-full max-w-md flex flex-col sm:flex-row gap-0 sm:gap-4 fade-in delay-2 items-end justify-center"
-        >
-          <div class="w-full mb-4 sm:mb-0 flex-grow">
-            <label class="sr-only" for="email">Email address</label>
-            <input
-              class="w-full bg-surface-bright border-b border-outline-variant text-on-surface focus:outline-none focus:border-primary font-label-caps text-label-caps py-4 px-2 placeholder:text-outline placeholder:tracking-widest transition-colors rounded-none appearance-none"
-              id="email"
-              name="email"
-              placeholder="ENTER YOUR EMAIL"
-              required=""
-              type="email"
-            />
-          </div>
-          <button
-            class="bg-on-background text-surface hover:bg-surface-tint hover:text-surface-bright transition-colors font-label-caps text-label-caps py-4 px-8 tracking-widest w-full sm:w-auto uppercase rounded-none border-none"
-            type="submit"
-          >
-            Subscribe
-          </button>
-        </form>
-        <div
-          class="mt-8 h-px w-24 bg-outline-variant mx-auto fade-in delay-2"
-        ></div>
-      </div>
-    </main>
-    <!-- Footer -->
-    <footer
-      class="bg-surface-container-low dark:bg-surface-container-low text-secondary dark:text-secondary full-width border-t border-outline-variant flat no shadows mt-auto"
-    >
-      <div
-        class="grid grid-cols-1 md:grid-cols-12 gap-gutter px-margin-desktop py-editorial-gap w-full max-w-[1440px] mx-auto md:px-margin-desktop px-margin-mobile"
-      >
-        <!-- Brand -->
-        <div
-          class="col-span-1 md:col-span-4 flex flex-col justify-center mb-8 md:mb-0"
-        >
-          <span class="font-headline-sm text-headline-sm text-primary mb-4"
-            >BLOSSOMS BREEZE</span
-          >
-          
-        </div>
-        <!-- Links -->
-        <div
-          class="col-span-1 md:col-span-8 flex flex-wrap gap-8 items-center md:justify-end font-label-caps text-label-caps"
-        >
-          <a
-            class="text-secondary hover:text-primary transition-colors"
-            href="#"
-            >Instagram</a
-          >
-          <a
-            class="text-secondary hover:text-primary transition-colors"
-            href="#"
-            >Pinterest</a
-          >
-          <a
-            class="text-secondary hover:text-primary transition-colors"
-            href="#"
-            >Terms</a
-          >
-          <a
-            class="text-secondary hover:text-primary transition-colors"
-            href="#"
-            >Privacy</a
-          >
-        </div>
-      </div>
-    </footer>
-  </body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog | Blossoms Breeze</title>
+<meta name="description" content="Botanical inspiration and notes from the studio — coming soon from Blossoms Breeze.">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap');
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --cream:      #F7F4EE;
+    --bg:         #FDFBF7;
+    --sage:       #7A8C72;
+    --sage-light: #B8C4B1;
+    --warm-dark:  #2E2C28;
+    --warm-mid:   #6B6560;
+    --warm-light: #9E9890;
+    --dusty:      #C4A98A;
+    --dusty-deep: #A9835F;
+    --rule:       #D6CFC4;
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--warm-dark);
+    font-family: 'Jost', sans-serif;
+    font-weight: 300;
+    line-height: 1.7;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  a { color: inherit; }
+
+  /* ---------- Site header ---------- */
+
+  .site-header {
+    background: var(--bg);
+    border-bottom: 1px solid var(--rule);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+  }
+
+  .site-header-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 1.1rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    position: relative;
+  }
+
+  .brand {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-weight: 500;
+    font-size: 19px;
+    letter-spacing: 0.02em;
+    color: var(--warm-dark);
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .site-nav {
+    display: flex;
+    align-items: center;
+    gap: 1.75rem;
+    flex: 1;
+    justify-content: center;
+  }
+
+  .site-nav a {
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--warm-mid);
+    text-decoration: none;
+    padding-bottom: 3px;
+    border-bottom: 1px solid transparent;
+    transition: color 0.2s ease, border-color 0.2s ease;
+    white-space: nowrap;
+  }
+
+  .site-nav a:hover { color: var(--sage); }
+  .site-nav a.active { color: var(--warm-dark); border-color: var(--dusty-deep); }
+
+  .nav-contact {
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--bg);
+    background: var(--warm-dark);
+    padding: 10px 20px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background 0.2s ease;
+  }
+
+  .nav-contact:hover { background: var(--sage); }
+
+  .nav-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 20px;
+    color: var(--warm-dark);
+    cursor: pointer;
+    line-height: 1;
+  }
+
+  @media (max-width: 860px) {
+    .site-nav {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background: var(--bg);
+      border-bottom: 1px solid var(--rule);
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0;
+      padding: 0.5rem 1.5rem 1.25rem;
+    }
+    .site-nav.open { display: flex; }
+    .site-nav a { padding: 0.6rem 0; width: 100%; border-bottom: none; }
+    .nav-contact { display: none; }
+    .nav-toggle { display: block; }
+  }
+
+  /* ---------- Site footer ---------- */
+
+  .site-footer {
+    border-top: 1px solid var(--rule);
+    padding: 3rem 1.5rem;
+  }
+
+  .site-footer-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2.5rem;
+    justify-content: space-between;
+  }
+
+  .footer-brand { max-width: 320px; }
+
+  .footer-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 17px;
+    color: var(--warm-dark);
+    margin-bottom: 0.75rem;
+  }
+
+  .footer-brand p {
+    font-size: 12.5px;
+    color: var(--warm-mid);
+    line-height: 1.75;
+  }
+
+  .footer-label {
+    font-size: 9.5px;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--warm-light);
+    margin-bottom: 0.9rem;
+  }
+
+  .footer-links { display: flex; flex-direction: column; gap: 0.65rem; }
+
+  .footer-links a {
+    font-size: 12.5px;
+    color: var(--warm-mid);
+    text-decoration: none;
+    transition: color 0.2s ease;
+  }
+
+  .footer-links a:hover { color: var(--sage); }
+
+  /* ---------- Coming soon ---------- */
+
+  main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4rem 1.5rem;
+  }
+
+  .coming-soon {
+    max-width: 480px;
+    text-align: center;
+  }
+
+  .eyebrow {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--sage);
+    margin-bottom: 1.1rem;
+  }
+
+  .coming-headline {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: clamp(28px, 6vw, 38px);
+    line-height: 1.35;
+    color: var(--warm-dark);
+    margin-bottom: 1.25rem;
+  }
+
+  .coming-sub {
+    font-size: 14.5px;
+    color: var(--warm-mid);
+    line-height: 1.85;
+    margin-bottom: 2.25rem;
+  }
+
+  .subscribe-form {
+    display: flex;
+    gap: 0;
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 2px;
+    margin-bottom: 0.75rem;
+    transition: border-color 0.2s ease;
+  }
+
+  .subscribe-form:focus-within { border-color: var(--sage); }
+
+  .subscribe-form input {
+    flex: 1;
+    font-family: 'Jost', sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.04em;
+    color: var(--warm-dark);
+    background: transparent;
+    border: none;
+    outline: none;
+    padding: 10px 4px;
+  }
+
+  .subscribe-form input::placeholder { color: var(--warm-light); }
+
+  .subscribe-form button {
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--warm-dark);
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 10px 4px;
+    transition: color 0.2s ease;
+  }
+
+  .subscribe-form button:hover { color: var(--sage); }
+
+  .subscribe-note {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 13px;
+    color: var(--warm-light);
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="brand" href="index.html">Blossoms Breeze</a>
+    <nav class="site-nav" id="site-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="services.html">Services</a>
+      <a href="inquiries.html">Inquiries</a>
+      <a href="faqs.html">FAQs</a>
+      <a class="active" href="blog.html">Blog</a>
+    </nav>
+    <a class="nav-contact" href="inquiries.html">Contact</a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+  </div>
+</header>
+
+<main>
+  <div class="coming-soon">
+    <div class="eyebrow">Musings &amp; Florals</div>
+    <h1 class="coming-headline">The blog is coming soon.</h1>
+    <p class="coming-sub">
+      A curated collection of botanical inspiration, design notes, and quiet moments from
+      the studio. Leave your email and I'll let you know when it's live.
+    </p>
+    <form class="subscribe-form" onsubmit="return false;">
+      <input type="email" placeholder="Enter your email" required>
+      <button type="submit">Subscribe</button>
+    </form>
+    <p class="subscribe-note">No spam, just flowers.</p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <div class="footer-brand">
+      <div class="footer-name">Blossoms Breeze</div>
+      <p>Foam-free floral and table design for intimate gatherings. Based in Aldie, serving Northern Virginia and beyond.</p>
+    </div>
+    <div class="footer-links">
+      <div class="footer-label">Connect</div>
+      <a href="#">Instagram</a>
+      <a href="#">Pinterest</a>
+    </div>
+    <div class="footer-links">
+      <div class="footer-label">Legal</div>
+      <a href="#">Terms</a>
+      <a href="#">Privacy</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const navToggle = document.getElementById('nav-toggle');
+  const siteNav = document.getElementById('site-nav');
+  navToggle.addEventListener('click', () => {
+    const isOpen = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', isOpen);
+  });
+</script>
+
+</body>
 </html>

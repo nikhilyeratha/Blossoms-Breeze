@@ -1,457 +1,805 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <title>Blossoms Breeze - Floral Design</title>
-    <link
-      href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Work+Sans:wght@300;400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
-      rel="stylesheet"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
-      rel="stylesheet"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@100..900&amp;family=Work+Sans:wght@100..900&amp;display=swap"
-      rel="stylesheet"
-    />
-    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-    <script id="tailwind-config">
-      tailwind.config = {
-        darkMode: "class",
-        theme: {
-          extend: {
-            colors: {
-              "surface-container-highest": "#e3e3db",
-              "on-error-container": "#93000a",
-              "on-secondary-fixed-variant": "#474746",
-              "inverse-surface": "#30312c",
-              "on-secondary": "#ffffff",
-              "tertiary-container": "#efd2b3",
-              "primary-fixed": "#f1e0cc",
-              "error-container": "#ffdad6",
-              "on-error": "#ffffff",
-              "primary-fixed-dim": "#d4c4b1",
-              tertiary: "#705b42",
-              "secondary-container": "#e2dfde",
-              "secondary-fixed-dim": "#c8c6c5",
-              secondary: "#5f5e5e",
-              "on-primary-fixed": "#231a0e",
-              "on-tertiary-container": "#6f5941",
-              "on-tertiary": "#ffffff",
-              outline: "#7e766d",
-              "surface-container-high": "#e9e8e1",
-              "surface-bright": "#fbfaf2",
-              "on-primary": "#ffffff",
-              "on-background": "#1b1c18",
-              "on-secondary-container": "#636262",
-              "primary-container": "#e5d4c1",
-              "inverse-primary": "#d4c4b1",
-              "surface-variant": "#e3e3db",
-              "on-primary-container": "#675b4c",
-              background: "#fbfaf2",
-              "on-secondary-fixed": "#1c1b1b",
-              "on-tertiary-fixed-variant": "#57432c",
-              "secondary-fixed": "#e5e2e1",
-              "on-primary-fixed-variant": "#504537",
-              error: "#ba1a1a",
-              surface: "#fbfaf2",
-              "outline-variant": "#cfc5bb",
-              "on-surface-variant": "#4c463e",
-              "on-surface": "#1b1c18",
-              "surface-tint": "#695c4d",
-              "tertiary-fixed": "#fbdebe",
-              "surface-container-low": "#f5f4ec",
-              "on-tertiary-fixed": "#271906",
-              "surface-container": "#efeee6",
-              "tertiary-fixed-dim": "#dec2a4",
-              primary: "#695c4d",
-              "surface-container-lowest": "#ffffff",
-              "surface-dim": "#dbdad3",
-              "inverse-on-surface": "#f2f1e9",
-            },
-            borderRadius: {
-              DEFAULT: "0.25rem",
-              lg: "0.5rem",
-              xl: "0.75rem",
-              full: "9999px",
-            },
-            spacing: {
-              unit: "8px",
-              "margin-desktop": "80px",
-              "margin-mobile": "24px",
-              "editorial-gap": "72px",
-              gutter: "32px",
-            },
-            fontFamily: {
-              "body-lg": ["Work Sans"],
-              "body-md": ["Work Sans"],
-              "headline-sm": ["Libre Caslon Text"],
-              "display-lg": ["Libre Caslon Text"],
-              "headline-md": ["Libre Caslon Text"],
-              "headline-lg": ["Libre Caslon Text"],
-              "display-lg-mobile": ["Libre Caslon Text"],
-              "label-caps": ["Work Sans"],
-            },
-            fontSize: {
-              "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
-              "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
-              "headline-sm": [
-                "24px",
-                { lineHeight: "32px", fontWeight: "400" },
-              ],
-              "display-lg": [
-                "84px",
-                {
-                  lineHeight: "92px",
-                  letterSpacing: "-0.02em",
-                  fontWeight: "400",
-                },
-              ],
-              "headline-md": [
-                "32px",
-                { lineHeight: "40px", fontWeight: "400" },
-              ],
-              "headline-lg": [
-                "48px",
-                { lineHeight: "56px", fontWeight: "400" },
-              ],
-              "display-lg-mobile": [
-                "48px",
-                { lineHeight: "52px", fontWeight: "400" },
-              ],
-              "label-caps": [
-                "12px",
-                {
-                  lineHeight: "16px",
-                  letterSpacing: "0.15em",
-                  fontWeight: "600",
-                },
-              ],
-            },
-          },
-        },
-      };
-    </script>
-    <style>
-      /* Custom Styles for Entry Animation */
-      #intro-overlay {
-        transition:
-          opacity 1.5s ease-in-out,
-          visibility 1.5s;
-      }
-      .fade-out {
-        opacity: 0;
-        visibility: hidden;
-      }
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blossoms Breeze · Floral &amp; Table Design, Northern Virginia</title>
+<meta name="description" content="Foam-free, seasonal floral and full table design for dinner parties, milestones, and intimate gatherings in Aldie and Northern Virginia.">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap');
 
-      /* Typography overrides for specific editorial look if needed */
-      .italic-script {
-        font-family: "Libre Caslon Text", serif;
-        font-style: italic;
-      }
-    </style>
-  </head>
-  <body
-    class="bg-surface text-on-surface antialiased overflow-x-hidden overflow-hidden"
-  >
-    <!-- Cinematic Intro Overlay -->
-    <div
-      class="fixed inset-0 z-50 bg-[#1A1A1A] flex flex-col items-center justify-center"
-      id="intro-overlay"
-    >
-      <h1
-        class="font-display-lg text-display-lg text-[#FFFEF6] tracking-widest text-center transition-opacity duration-1000 ease-in"
-        id="intro-title"
-        style="letter-spacing: 0.1em"
-      >
-        BLOSSOMS BREEZE
-      </h1>
-      <button
-        class="mt-8 font-headline-sm text-headline-sm italic-script text-[#FFFEF6] transition-opacity duration-1000 delay-500 hover:text-primary-container focus:outline-none"
-        id="enter-btn"
-      >
-        enter
-      </button>
-    </div>
-    <!-- Main Content (Hidden Initially, Revealed after Intro) -->
-    <div
-      class="opacity-0 transition-opacity duration-1000 h-screen overflow-y-auto"
-      id="main-content"
-    >
-      <!-- TopNavBar (Shared Component) -->
-      <nav
-        class="sticky top-0 z-40 bg-surface border-b border-outline-variant w-full flex justify-between items-center gap-6 px-margin-desktop py-4 max-w-[1440px] mx-auto duration-300 ease-in-out"
-      >
-        <div
-          class="font-headline-lg text-headline-sm min-[1440px]:text-headline-lg whitespace-nowrap tracking-widest text-primary"
-        >
-          BLOSSOMS BREEZE
-        </div>
-        <div class="hidden md:flex gap-8 items-center">
-          <a
-            class="font-label-caps text-label-caps text-primary border-b border-primary pb-1 hover:text-primary-fixed-variant transition-all"
-            href="index.html"
-            >Home</a
-          >
-          <a
-            class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors"
-            href="about.html"
-            >About</a
-          >
-          <a
-            class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors"
-            href="portfolio.html"
-            >Portfolio</a
-          ><a
-            class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors"
-            href="services.html"
-            >Services</a
-          >
-          <a
-            class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors"
-            href="inquiries.html"
-            >Inquiries</a
-          >
-          <a
-            class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors"
-            href="faqs.html"
-            >FAQs</a
-          >
-          <a
-            class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors"
-            href="blog.html"
-            >Blog</a
-          >
-          <a
-            class="font-label-caps text-label-caps text-primary border border-primary px-4 py-2 hover:bg-primary hover:text-on-primary transition-colors ml-4"
-            href="inquiries.html"
-            >Contact</a
-          >
-        </div>
-        <button class="md:hidden text-primary">
-          <span class="material-symbols-outlined">menu</span>
-        </button>
-      </nav>
-      <!-- Hero Section -->
-      <header
-        class="relative w-full h-[819px] bg-surface-container-low flex items-center justify-center overflow-hidden"
-      >
-        <!-- Abstract Floral Background or Dark overlay as in Mulberry & Moss reference -->
-        <div class="absolute inset-0 bg-[#1A1A1A] z-0">
-          <!-- Optional: A very subtle background image or shader could go here, but keeping it minimalist dark for now -->
-        </div>
-        <div
-          class="relative z-10 text-center px-margin-mobile md:px-margin-desktop max-w-4xl mx-auto flex flex-col items-center"
-        >
-          <p
-            class="font-label-caps text-label-caps text-primary-container mb-6 tracking-widest"
-          >
-            LUXURY FLORAL DESIGNER &amp; EDUCATOR
-          </p>
-          <div class="w-12 h-px bg-primary-container mb-8"></div>
-          <h2 class="font-display-lg text-display-lg text-[#FFFEF6] mb-4">
-            EVENT FLORAL DESIGN
-          </h2>
-          <h2
-            class="font-display-lg text-display-lg text-[#FFFEF6] flex items-center justify-center gap-4"
-          >
-            THAT LEADS WITH A
-            <span class="italic-script text-primary-container text-6xl"
-              >feeling.</span
-            >
-          </h2>
-          <div class="mt-8 flex gap-6">
-            <a
-              class="bg-primary-container text-on-primary-container font-label-caps text-label-caps px-8 py-4 hover:bg-[#c5a787] transition-colors flex items-center gap-2"
-              href="services.html"
-            >
-              WEDDING DESIGN
-              <span class="material-symbols-outlined text-sm"
-                >arrow_right_alt</span
-              >
-            </a>
-            <a
-              class="bg-primary-container text-on-primary-container font-label-caps text-label-caps px-8 py-4 hover:bg-[#c5a787] transition-colors flex items-center gap-2"
-              href="blog.html"
-            >
-              RESOURCES + EDUCATION
-              <span class="material-symbols-outlined text-sm"
-                >arrow_right_alt</span
-              >
-            </a>
-          </div>
-        </div>
-        <!-- Scroll Indicator -->
-        <div
-          class="absolute right-margin-desktop bottom-24 hidden md:flex flex-col items-center gap-4 z-10"
-        >
-          <p
-            class="font-label-caps text-label-caps text-[#FFFEF6] rotate-90 transform origin-right whitespace-nowrap"
-          >
-            SCROLL TO BEGIN
-          </p>
-          <div class="w-px h-16 bg-[#FFFEF6] mt-8"></div>
-        </div>
-      </header>
-      <!-- Intro Text Section -->
-      <section
-        class="py-editorial-gap px-margin-mobile md:px-margin-desktop max-w-3xl mx-auto text-center"
-      >
-        <h3
-          class="font-headline-lg text-headline-sm min-[1440px]:text-headline-lg whitespace-nowrap text-primary mb-8"
-        >
-          WEDDING FLORALS THAT SPEAK IN ENERGY, NOT VOLUME.
-        </h3>
-        <p class="font-body-md text-body-md text-on-surface-variant mb-8">
-          The kind that grounds the couple, moves the guests, and sets the tone
-          of the day without needing to shout. We don't follow formulas—we
-          follow feeling. Every design choice is intentional, intuitive, and
-          rooted in atmosphere. We work best with planners and clients who trust
-          our vision to shape a mood, create a memory, and hold space for the
-          moments that matter. It's less about trends—more about presence.
-          Energy is everything.
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --cream:      #F7F4EE;
+    --bg:         #FDFBF7;
+    --sage:       #7A8C72;
+    --sage-light: #B8C4B1;
+    --warm-dark:  #2E2C28;
+    --warm-mid:   #6B6560;
+    --warm-light: #9E9890;
+    --dusty:      #C4A98A;
+    --dusty-deep: #A9835F;
+    --rule:       #D6CFC4;
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--warm-dark);
+    font-family: 'Jost', sans-serif;
+    font-weight: 300;
+    line-height: 1.7;
+  }
+
+  a { color: inherit; }
+
+  /* ---------- Site header ---------- */
+
+  .site-header {
+    background: var(--bg);
+    border-bottom: 1px solid var(--rule);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+  }
+
+  .site-header-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 1.1rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    position: relative;
+  }
+
+  .brand {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-weight: 500;
+    font-size: 19px;
+    letter-spacing: 0.02em;
+    color: var(--warm-dark);
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .site-nav {
+    display: flex;
+    align-items: center;
+    gap: 1.75rem;
+    flex: 1;
+    justify-content: center;
+  }
+
+  .site-nav a {
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--warm-mid);
+    text-decoration: none;
+    padding-bottom: 3px;
+    border-bottom: 1px solid transparent;
+    transition: color 0.2s ease, border-color 0.2s ease;
+    white-space: nowrap;
+  }
+
+  .site-nav a:hover { color: var(--sage); }
+  .site-nav a.active { color: var(--warm-dark); border-color: var(--dusty-deep); }
+
+  .nav-contact {
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--bg);
+    background: var(--warm-dark);
+    padding: 10px 20px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background 0.2s ease;
+  }
+
+  .nav-contact:hover { background: var(--sage); }
+
+  .nav-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 20px;
+    color: var(--warm-dark);
+    cursor: pointer;
+    line-height: 1;
+  }
+
+  @media (max-width: 860px) {
+    .site-nav {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background: var(--bg);
+      border-bottom: 1px solid var(--rule);
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0;
+      padding: 0.5rem 1.5rem 1.25rem;
+    }
+    .site-nav.open { display: flex; }
+    .site-nav a { padding: 0.6rem 0; width: 100%; border-bottom: none; }
+    .nav-contact { display: none; }
+    .nav-toggle { display: block; }
+  }
+
+  /* ---------- Site footer ---------- */
+
+  .site-footer {
+    border-top: 1px solid var(--rule);
+    margin-top: 4rem;
+    padding: 3rem 1.5rem;
+  }
+
+  .site-footer-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2.5rem;
+    justify-content: space-between;
+  }
+
+  .footer-brand { max-width: 320px; }
+
+  .footer-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 17px;
+    color: var(--warm-dark);
+    margin-bottom: 0.75rem;
+  }
+
+  .footer-brand p {
+    font-size: 12.5px;
+    color: var(--warm-mid);
+    line-height: 1.75;
+  }
+
+  .footer-label {
+    font-size: 9.5px;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--warm-light);
+    margin-bottom: 0.9rem;
+  }
+
+  .footer-links { display: flex; flex-direction: column; gap: 0.65rem; }
+
+  .footer-links a {
+    font-size: 12.5px;
+    color: var(--warm-mid);
+    text-decoration: none;
+    transition: color 0.2s ease;
+  }
+
+  .footer-links a:hover { color: var(--sage); }
+
+  /* ---------- Page ---------- */
+
+  .page {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 3.5rem 1.5rem 5rem;
+  }
+
+  /* ---------- Hero ---------- */
+
+  .eyebrow {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--sage);
+    margin-bottom: 1rem;
+  }
+
+  .welcome-line {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 16px;
+    color: var(--warm-mid);
+    margin-bottom: 0.9rem;
+  }
+
+  .hero-headline {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: clamp(30px, 7vw, 42px);
+    line-height: 1.3;
+    color: var(--warm-dark);
+    max-width: 16ch;
+    margin-bottom: 1.4rem;
+  }
+
+  .hero-sub {
+    font-size: 14.5px;
+    color: var(--warm-mid);
+    max-width: 44ch;
+    line-height: 1.85;
+    margin-bottom: 2.25rem;
+  }
+
+  .rule-sage {
+    width: 44px;
+    height: 1px;
+    background: var(--sage);
+    margin: 1.75rem 0 2.5rem;
+  }
+
+  .divider {
+    height: 1px;
+    background: var(--rule);
+    margin: 3.25rem 0;
+  }
+
+  .hero-ctas {
+    display: flex;
+    align-items: center;
+    gap: 1.75rem;
+    flex-wrap: wrap;
+  }
+
+  .cta-link {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--bg);
+    background: var(--warm-dark);
+    padding: 13px 26px;
+    text-decoration: none;
+    transition: background 0.2s ease;
+  }
+
+  .cta-link:hover { background: var(--sage); }
+
+  .cta-ghost {
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--warm-mid);
+    text-decoration: none;
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 3px;
+    transition: color 0.2s ease, border-color 0.2s ease;
+  }
+
+  .cta-ghost:hover { color: var(--warm-dark); border-color: var(--warm-dark); }
+
+  /* ---------- Section shell ---------- */
+
+  .section-title {
+    font-size: 9.5px;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--warm-light);
+    margin-bottom: 1.5rem;
+  }
+
+  .intro-copy p {
+    font-size: 14.5px;
+    color: var(--warm-mid);
+    max-width: 46ch;
+  }
+
+  .intro-copy p + p { margin-top: 0.9rem; }
+
+  /* ---------- Two doors ---------- */
+
+  .doors-head {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 19px;
+    color: var(--warm-dark);
+    max-width: 30ch;
+    line-height: 1.5;
+    margin-bottom: 2rem;
+  }
+
+  .doors {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    border-top: 1px solid var(--rule);
+  }
+
+  .doors::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 0;
+    border-left: 1.5px dashed var(--dusty);
+  }
+
+  .door {
+    padding: 2rem 2rem 0.5rem 0;
+  }
+
+  .door + .door {
+    padding-left: 2rem;
+    padding-right: 0;
+  }
+
+  .door-label {
+    font-size: 9.5px;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--dusty-deep);
+    margin-bottom: 0.6rem;
+  }
+
+  .door h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 19px;
+    color: var(--warm-dark);
+    margin-bottom: 0.75rem;
+    line-height: 1.4;
+  }
+
+  .door p {
+    font-size: 13.5px;
+    color: var(--warm-mid);
+    line-height: 1.7;
+    margin-bottom: 1rem;
+  }
+
+  .doors-note {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 13.5px;
+    color: var(--warm-mid);
+    text-align: center;
+    margin-top: 2rem;
+    max-width: 40ch;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  @media (max-width: 480px) {
+    .doors { grid-template-columns: 1fr; }
+    .doors::before { display: none; }
+    .door { padding: 2rem 0 1rem; border-bottom: 1px solid var(--rule); }
+    .door + .door { padding-left: 0; padding-right: 0; border-bottom: none; }
+  }
+
+  /* ---------- Offering cards ---------- */
+
+  .offer-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+  }
+
+  .offer-card {
+    padding: 1.75rem;
+    background: var(--cream);
+  }
+
+  .offer-eyebrow {
+    font-size: 9.5px;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--sage);
+    margin-bottom: 0.5rem;
+  }
+
+  .offer-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 22px;
+    color: var(--warm-dark);
+    margin-bottom: 0.6rem;
+  }
+
+  .offer-card p {
+    font-size: 13.5px;
+    color: var(--warm-mid);
+    max-width: 44ch;
+    margin-bottom: 1rem;
+  }
+
+  .offer-price {
+    font-size: 12.5px;
+    color: var(--dusty-deep);
+    font-weight: 400;
+    margin-bottom: 1.1rem;
+  }
+
+  .offer-price span {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    font-size: 16px;
+    color: var(--warm-dark);
+  }
+
+  .offer-link {
+    font-size: 11.5px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--warm-dark);
+    text-decoration: none;
+    border-bottom: 1px solid var(--sage);
+    padding-bottom: 2px;
+  }
+
+  /* ---------- Highlights strip ---------- */
+
+  .highlights {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 0;
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .highlight {
+    padding: 1.5rem 1rem;
+    text-align: center;
+    border-left: 1px solid var(--rule);
+  }
+
+  .highlight:first-child { border-left: none; }
+
+  .highlight .h-head {
+    font-size: 13px;
+    color: var(--warm-dark);
+    margin-bottom: 0.5rem;
+  }
+
+  .highlight .h-body {
+    font-size: 12px;
+    color: var(--warm-mid);
+    line-height: 1.6;
+  }
+
+  @media (max-width: 480px) {
+    .highlights { grid-template-columns: 1fr; }
+    .highlight { border-left: none; border-top: 1px solid var(--rule); }
+    .highlight:first-child { border-top: none; }
+  }
+
+  /* ---------- Portfolio preview ---------- */
+
+  .portfolio-body {
+    font-size: 14.5px;
+    color: var(--warm-mid);
+    max-width: 46ch;
+    margin-bottom: 1.5rem;
+  }
+
+  .portfolio-strip {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.5rem;
+    margin-bottom: 1.75rem;
+  }
+
+  .portfolio-strip a {
+    display: block;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+  }
+
+  .portfolio-strip img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s ease;
+  }
+
+  .portfolio-strip a:hover img { transform: scale(1.05); }
+
+  .portfolio-ctas {
+    display: flex;
+    align-items: center;
+    gap: 1.75rem;
+    flex-wrap: wrap;
+  }
+
+  /* ---------- Instagram strip ---------- */
+
+  .insta {
+    text-align: center;
+    padding: 2.5rem 0;
+    background: var(--cream);
+  }
+
+  .insta .insta-eyebrow {
+    font-size: 9.5px;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--warm-light);
+    margin-bottom: 0.6rem;
+  }
+
+  .insta a {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 18px;
+    color: var(--warm-dark);
+    text-decoration: none;
+    border-bottom: 1px solid var(--sage);
+    padding-bottom: 2px;
+  }
+
+  /* ---------- Close ---------- */
+
+  .close p {
+    font-size: 14.5px;
+    color: var(--warm-mid);
+    max-width: 42ch;
+    margin-bottom: 1.6rem;
+  }
+
+  .sig {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 13px;
+    color: var(--sage);
+    margin-top: 2.5rem;
+  }
+
+  /* ---------- Motion ---------- */
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+
+  .reveal.in-view {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .reveal {
+      opacity: 1;
+      transform: none;
+      transition: none;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="brand" href="index.html">Blossoms Breeze</a>
+    <nav class="site-nav" id="site-nav">
+      <a class="active" href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="services.html">Services</a>
+      <a href="inquiries.html">Inquiries</a>
+      <a href="faqs.html">FAQs</a>
+      <a href="blog.html">Blog</a>
+    </nav>
+    <a class="nav-contact" href="inquiries.html">Contact</a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+  </div>
+</header>
+
+<div class="page">
+
+  <!-- ================= HERO ================= -->
+  <div class="eyebrow">Blossoms Breeze &nbsp;&middot;&nbsp; Aldie, Northern Virginia</div>
+  <p class="welcome-line">So glad you're here. Come on in, I'd love to hear what you're celebrating.</p>
+  <h1 class="hero-headline">Flowers, styled for your table, your gathering, your moment.</h1>
+  <p class="hero-sub">
+    Full table styling: florals, linens, and candles, composed as one, for dinner parties,
+    milestones, and the gatherings that deserve to feel considered. A small, woman-owned
+    studio taking on a limited number of clients each season, so every one of them gets my
+    full attention.
+  </p>
+  <div class="hero-ctas">
+    <a class="cta-link" href="inquiries.html">Tell me about your event</a>
+    <a class="cta-ghost" href="services.html">See how it works</a>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ================= INTRO ================= -->
+  <div class="intro-copy reveal">
+    <p>
+      I don't follow formulas. I follow what's actually blooming, and what your table is
+      asking for. Every arrangement is composed fresh, by hand, with sustainable mechanics:
+      no floral foam, ever. Just chicken wire, kenzans, and the kind of gathered, unfussy
+      shape that looks like it grew there.
+    </p>
+    <p>
+      You don't have to know yet whether you want flowers or table styling. Most people
+      don't, at first. That's what the conversation is for.
+    </p>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ================= TWO DOORS ================= -->
+  <div class="reveal">
+    <div class="section-title">Where to begin</div>
+    <p class="doors-head">However you found your way here, there's a door that fits.</p>
+
+    <div class="doors">
+      <div class="door">
+        <div class="door-label">If you just want flowers</div>
+        <h3>Florals for the table</h3>
+        <p>
+          Low, open centerpieces that spark conversation instead of blocking it, plus one
+          statement piece for your buffet or dessert table. This is where most Blossoms
+          Breeze clients begin, and it's genuinely enough of a reason to reach out.
         </p>
-        <a
-          class="inline-block bg-surface-container-high text-primary font-label-caps text-label-caps px-8 py-4 hover:bg-primary-container transition-colors"
-          href="services.html"
-        >
-          EXPLORE OFFERINGS
-        </a>
-      </section>
-      <!-- Portfolio Grid (Asymmetric Editorial Layout) -->
-      <section
-        class="py-editorial-gap px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto"
-      >
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
-          <!-- Image 1: Left aligned, spanning 4 cols -->
-          <div class="md:col-span-4 flex flex-col gap-4">
-            <img
-              class="w-full h-[500px] object-cover"
-              data-alt="A lush, untamed floral arrangement on a textured linen table runner outdoors. The color palette features muted greens, soft buttery yellows, and touches of dusty pink. The lighting is natural, soft, and slightly moody, typical of a late afternoon garden party. The style is organic and sophisticated."
-              src="assets/img-c51fc434baf0.jpg"
-            />
-          </div>
-          <!-- Image 2: Center aligned, spanning 4 cols, slightly offset vertically -->
-          <div class="md:col-span-4 mt-10">
-            <img
-              class="w-full h-[600px] object-cover"
-              data-alt="A beautifully set long dining table in a rustic indoor setting. Warm, ambient lighting from woven pendant lamps highlights the rich burgundy and dusty rose floral centerpieces. The mood is intimate, warm, and luxurious. Wooden chairs and natural textures dominate."
-              src="assets/img-95c24b213506.jpg"
-            />
-          </div>
-          <!-- Image 3: Right aligned, spanning 4 cols, offset -->
-          <div class="md:col-span-4 mt-8">
-            <img
-              class="w-full h-[550px] object-cover"
-              data-alt="A bride from behind, walking down a stone path in a lush garden setting. Her veil trails elegantly. The surroundings are abundant with natural, unmanicured greenery and subtle white floral accents. The lighting is bright yet soft, creating a serene and romantic atmosphere."
-              src="assets/img-1b6608102b9b.jpg"
-            />
-          </div>
-        </div>
-        <div
-          class="flex justify-between items-center gap-6 mt-8 border-t border-outline-variant pt-4"
-        >
-          <button
-            class="font-label-caps text-label-caps text-secondary flex items-center gap-2 hover:text-primary transition-colors"
-          >
-            <span class="material-symbols-outlined text-sm"
-              >arrow_left_alt</span
-            >
-            PREVIOUS
-          </button>
-          <button
-            class="font-label-caps text-label-caps text-secondary flex items-center gap-2 hover:text-primary transition-colors"
-          >
-            NEXT
-            <span class="material-symbols-outlined text-sm"
-              >arrow_right_alt</span
-            >
-          </button>
-        </div>
-      </section>
-      <!-- About Section (Layered Editorial) -->
-      <section
-        class="py-editorial-gap px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto relative"
-      >
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
-          <!-- Background decorative block -->
-          <div
-            class="hidden md:block absolute left-0 top-1/4 w-1/3 h-1/2 bg-surface-container-low -z-10"
-          ></div>
-          <div class="md:col-span-6 md:col-start-2 relative z-10">
-            <img
-              class="w-full max-w-md mx-auto object-cover h-[700px]"
-              data-alt="A portrait of a female floral designer in a minimalist, light-filled studio. She is sitting casually on a modern stool, wearing simple, elegant dark clothing. The background is mostly clean white space with subtle architectural details. The mood is professional, confident, and approachable."
-              src="assets/img-93ae89cf5c88.jpg"
-            />
-          </div>
-          <div
-            class="md:col-span-4 bg-surface p-12 -ml-0 md:-ml-24 mt-8 md:mt-0 relative z-20 shadow-none border border-outline-variant"
-          >
-            <p
-              class="font-label-caps text-label-caps text-primary-container text-center mb-4"
-            >
-              MEET THE DESIGNER
-            </p>
-            <h3
-              class="font-headline-lg text-headline-sm min-[1440px]:text-headline-lg whitespace-nowrap text-primary text-center mb-6"
-            >
-              SARAH WAHHAB
-            </h3>
-            <p
-              class="font-body-md text-body-md text-on-surface-variant text-center mb-8"
-            >
-              With over 15 years in the industry, Sarah brings a quietly
-              confident presence to every celebration she touches. Known for her
-              calm energy and intuitive creative process, she leads Mulberry
-              &amp; Moss in crafting floral experiences that feel like golden
-              hour in a garden—soft jazz playing, candles flickering, and that
-              quiet pause when beauty takes over the room. Backed by a skilled
-              team, she transforms spaces across Southern California with
-              florals that shift the mood and stay with you long after the last
-              toast.
-            </p>
-            <div class="text-center">
-              <a
-                class="inline-block bg-primary-container text-on-primary-container font-label-caps text-label-caps px-8 py-4 hover:bg-[#c5a787] transition-colors"
-                href="services.html"
-              >
-                LEARN MORE
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
+      </div>
+      <div class="door">
+        <div class="door-label">If you want the table styled, too</div>
+        <h3>The full table styling</h3>
+        <p>
+          Taper candles, linens, and napkins woven in alongside the florals, so the whole
+          table reads as one composed moment instead of flowers plus décor. Available as an
+          upgrade on either offering below.
+        </p>
+      </div>
     </div>
-    <script>
-      document.addEventListener("DOMContentLoaded", () => {
-        const introOverlay = document.getElementById("intro-overlay");
-        const introTitle = document.getElementById("intro-title");
-        const enterBtn = document.getElementById("enter-btn");
-        const mainContent = document.getElementById("main-content");
 
-        // Fade in intro text
-        setTimeout(() => {
-          introTitle.classList.remove("opacity-0");
-          enterBtn.classList.remove("opacity-0");
-        }, 300);
+    <p class="doors-note">Start with the florals. Add the table styling when it feels right. Nothing has to be decided today.</p>
+  </div>
 
-        // Handle enter click
-        enterBtn.addEventListener("click", () => {
-          introOverlay.classList.add("fade-out");
+  <div class="divider"></div>
 
-          setTimeout(() => {
-            introOverlay.style.display = "none";
-            mainContent.classList.remove("opacity-0");
-            document.body.classList.remove("overflow-hidden");
-          }, 1500); // Wait for fade out
-        });
+  <!-- ================= OFFERINGS ================= -->
+  <div class="reveal">
+    <div class="section-title">What I offer</div>
+    <div class="offer-cards">
+      <div class="offer-card">
+        <div class="offer-eyebrow">Intimate gatherings, 6&ndash;20 guests</div>
+        <h3>The First Bloom</h3>
+        <p>
+          For the dinner party where conversation runs until the candles burn low, or the
+          birthday that calls for something more than balloons.
+        </p>
+        <div class="offer-price">Florals from <span>$400</span> &nbsp;&middot;&nbsp; Full table styling from <span>$525</span></div>
+        <a class="offer-link" href="services.html">See what's included</a>
+      </div>
+      <div class="offer-card">
+        <div class="offer-eyebrow">Celebrations &amp; milestones, up to 80 guests</div>
+        <h3>In Full Bloom</h3>
+        <p>
+          For the anniversary dinner, the bridal shower, the birthday that matters: florals
+          carried through your entire space, entrance to last toast.
+        </p>
+        <div class="offer-price">Florals from <span>$2,000</span> &nbsp;&middot;&nbsp; Full table styling from <span>$3,200</span></div>
+        <a class="offer-link" href="services.html">See what's included</a>
+      </div>
+    </div>
+  </div>
 
-        // Initial state
-        document.body.classList.add("overflow-hidden");
-      });
-    </script>
-  </body>
+  <!-- ================= HIGHLIGHTS ================= -->
+  <div class="highlights reveal" style="margin-top: 3.25rem;">
+    <div class="highlight">
+      <div class="h-head">Foam-free, always</div>
+      <div class="h-body">Chicken wire and kenzans, better for the earth and better for the look.</div>
+    </div>
+    <div class="highlight">
+      <div class="h-head">Seasonal &amp; local</div>
+      <div class="h-body">I work with what's blooming, sourced close to home whenever I can.</div>
+    </div>
+    <div class="highlight">
+      <div class="h-head">Start to finish</div>
+      <div class="h-body">Delivery, setup, and pickup handled, so you get to be a guest, too.</div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ================= PORTFOLIO ================= -->
+  <div class="reveal">
+    <div class="section-title">Recent work</div>
+    <p class="portfolio-body">
+      The portfolio is still growing, one season at a time, but there's enough here to get
+      a real feel for how a table comes together.
+    </p>
+    <div class="portfolio-strip">
+      <a href="portfolio.html"><img src="assets/portfolio/bloom-19.jpg" alt="A blush pastel centerpiece styled on a set table." loading="lazy"></a>
+      <a href="portfolio.html"><img src="assets/portfolio/bloom-06.jpg" alt="A tall arrangement of cherry blossom branches." loading="lazy"></a>
+      <a href="portfolio.html"><img src="assets/portfolio/bloom-24.jpg" alt="An outdoor table styled with a yellow garden arrangement." loading="lazy"></a>
+    </div>
+    <div class="portfolio-ctas">
+      <a class="cta-link" href="portfolio.html">View the portfolio</a>
+      <a class="cta-ghost" href="faqs.html">Questions? Read the FAQ</a>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ================= INSTAGRAM ================= -->
+  <div class="insta reveal">
+    <div class="insta-eyebrow">Follow along</div>
+    <a href="https://instagram.com/blossomsbreezeva" target="_blank" rel="noopener">@blossomsbreezeva</a>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ================= CLOSE ================= -->
+  <div class="close reveal">
+    <p>
+      If you're planning something, big or small, a dinner for six or a party for eighty,
+      I'd love to hear about it.
+    </p>
+    <a class="cta-link" href="inquiries.html">Tell me about your event</a>
+    <div class="sig">Saritha, Blossoms Breeze</div>
+  </div>
+
+</div>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <div class="footer-brand">
+      <div class="footer-name">Blossoms Breeze</div>
+      <p>Foam-free floral and table design for intimate gatherings. Based in Aldie, serving Northern Virginia and beyond.</p>
+    </div>
+    <div class="footer-links">
+      <div class="footer-label">Connect</div>
+      <a href="#">Instagram</a>
+      <a href="#">Pinterest</a>
+    </div>
+    <div class="footer-links">
+      <div class="footer-label">Legal</div>
+      <a href="#">Terms</a>
+      <a href="#">Privacy</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in-view');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  const navToggle = document.getElementById('nav-toggle');
+  const siteNav = document.getElementById('site-nav');
+  navToggle.addEventListener('click', () => {
+    const isOpen = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', isOpen);
+  });
+</script>
+
+</body>
 </html>

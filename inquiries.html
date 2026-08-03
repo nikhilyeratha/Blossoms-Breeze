@@ -190,9 +190,23 @@
   /* ---------- Form page ---------- */
 
   .wrap {
-    max-width: 580px;
+    max-width: 700px;
     margin: 0 auto;
-    padding: 3.5rem 1.5rem 5rem;
+    padding: 3.5rem 1.25rem 5rem;
+  }
+
+  .feature-img {
+    width: 100%;
+    aspect-ratio: 21 / 9;
+    overflow: hidden;
+    margin-bottom: 2rem;
+  }
+
+  .feature-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
   }
 
   .brand-eyebrow {
@@ -440,6 +454,10 @@
   <p class="context-note">
     Fill this in and I'll be in touch within two business days to learn more about your event.
   </p>
+
+  <div class="feature-img">
+    <img src="assets/portfolio/bloom-36.jpg" alt="A bouquet of blue cornflowers and yellow bupleurum." loading="lazy">
+  </div>
 
   <div class="section-title">About you</div>
 

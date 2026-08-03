@@ -192,9 +192,23 @@
   /* ---------- Page ---------- */
 
   .page {
-    max-width: 640px;
+    max-width: 780px;
     margin: 0 auto;
-    padding: 3.5rem 1.5rem 5rem;
+    padding: 3.5rem 1.25rem 5rem;
+  }
+
+  .feature-img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    margin: 2.75rem 0;
+  }
+
+  .feature-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
   }
 
   /* ---------- Hero ---------- */
@@ -628,7 +642,9 @@
     <a class="cta-ghost" href="services.html">See how it works</a>
   </div>
 
-  <div class="divider"></div>
+  <div class="feature-img reveal">
+    <img src="assets/portfolio/bloom-43.jpg" alt="A candlelit dinner table styled with a pink peony centerpiece." loading="lazy">
+  </div>
 
   <!-- ================= INTRO ================= -->
   <div class="intro-copy reveal">
@@ -675,7 +691,9 @@
     <p class="doors-note">Start with the florals. Add the table styling when it feels right. Nothing has to be decided today.</p>
   </div>
 
-  <div class="divider"></div>
+  <div class="feature-img reveal" style="aspect-ratio: 21 / 9;">
+    <img src="assets/portfolio/bloom-30.jpg" alt="A top-down view of a table styled with pink, white, and yellow florals." loading="lazy">
+  </div>
 
   <!-- ================= OFFERINGS ================= -->
   <div class="reveal">

@@ -192,9 +192,9 @@
   /* ---------- Page header ---------- */
 
   .page-header {
-    max-width: 640px;
+    max-width: 780px;
     margin: 0 auto;
-    padding: 3.5rem 1.5rem 2.5rem;
+    padding: 3.5rem 1.25rem 2.5rem;
   }
 
   .eyebrow {
@@ -234,18 +234,22 @@
   /* ---------- Gallery ---------- */
 
   .gallery-wrap {
-    max-width: 1100px;
+    max-width: 1320px;
     margin: 0 auto;
-    padding: 0 1.5rem 5rem;
+    padding: 0 1.25rem 5rem;
   }
 
   .gallery-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     gap: 0.6rem;
   }
 
-  @media (max-width: 700px) {
+  @media (max-width: 900px) {
+    .gallery-grid { grid-template-columns: repeat(3, 1fr); }
+  }
+
+  @media (max-width: 620px) {
     .gallery-grid { grid-template-columns: repeat(2, 1fr); }
   }
 
@@ -269,9 +273,9 @@
   /* ---------- Close / CTA ---------- */
 
   .close-wrap {
-    max-width: 640px;
+    max-width: 780px;
     margin: 0 auto;
-    padding: 0 1.5rem 5rem;
+    padding: 0 1.25rem 5rem;
   }
 
   .close p {

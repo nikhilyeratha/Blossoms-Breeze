@@ -36,17 +36,19 @@
   /* ---------- Site header ---------- */
 
   .site-header {
-    background: var(--bg);
     border-bottom: 1px solid var(--rule);
     position: sticky;
     top: 0;
     z-index: 50;
+    background-image: url('assets/portfolio/bloom-30.jpg');
+    background-size: cover;
+    background-position: center top;
   }
 
   .site-header-inner {
-    max-width: 1100px;
+    max-width: 1300px;
     margin: 0 auto;
-    padding: 1.1rem 1.5rem;
+    padding: 2.25rem 2rem;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -56,84 +58,90 @@
 
   .brand {
     font-family: 'Cormorant Garamond', serif;
-    font-style: italic;
+    font-style: normal;
     font-weight: 500;
-    font-size: 19px;
-    letter-spacing: 0.02em;
+    font-size: 22px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
     color: var(--warm-dark);
     text-decoration: none;
     white-space: nowrap;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  .menu-toggle {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--warm-dark);
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    padding: 0;
+  }
+
+  .menu-toggle .bars {
+    display: inline-flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .menu-toggle .bars span {
+    display: block;
+    width: 20px;
+    height: 1px;
+    background: var(--warm-dark);
+  }
+
+  .menu-label-text { display: none; }
+
+  @media (min-width: 640px) {
+    .menu-label-text { display: inline; }
   }
 
   .site-nav {
-    display: flex;
-    align-items: center;
-    gap: 1.75rem;
-    flex: 1;
-    justify-content: center;
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--bg);
+    border-bottom: 1px solid var(--rule);
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    padding: 0.5rem 2rem 1.25rem;
   }
+
+  .site-nav.open { display: flex; }
 
   .site-nav a {
     font-family: 'Jost', sans-serif;
-    font-size: 11px;
+    font-size: 13px;
     font-weight: 500;
-    letter-spacing: 0.12em;
+    letter-spacing: 0.14em;
     text-transform: uppercase;
-    color: var(--warm-mid);
+    color: var(--warm-dark);
     text-decoration: none;
-    padding-bottom: 3px;
-    border-bottom: 1px solid transparent;
-    transition: color 0.2s ease, border-color 0.2s ease;
-    white-space: nowrap;
+    padding: 0.65rem 0;
+    width: 100%;
+    border-bottom: none;
+    transition: color 0.2s ease;
   }
 
   .site-nav a:hover { color: var(--sage); }
-  .site-nav a.active { color: var(--warm-dark); border-color: var(--dusty-deep); }
+  .site-nav a.active { color: var(--dusty-deep); }
 
-  .nav-contact {
-    font-family: 'Jost', sans-serif;
-    font-size: 11px;
-    font-weight: 500;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--bg);
-    background: var(--warm-dark);
-    padding: 10px 20px;
-    text-decoration: none;
-    white-space: nowrap;
-    transition: background 0.2s ease;
-  }
-
-  .nav-contact:hover { background: var(--sage); }
-
-  .nav-toggle {
-    display: none;
-    background: none;
-    border: none;
-    font-size: 20px;
-    color: var(--warm-dark);
-    cursor: pointer;
-    line-height: 1;
-  }
-
-  @media (max-width: 860px) {
-    .site-nav {
-      display: none;
-      position: absolute;
-      top: 100%;
-      left: 0;
-      right: 0;
-      background: var(--bg);
-      border-bottom: 1px solid var(--rule);
-      flex-direction: column;
-      align-items: flex-start;
-      gap: 0;
-      padding: 0.5rem 1.5rem 1.25rem;
-    }
-    .site-nav.open { display: flex; }
-    .site-nav a { padding: 0.6rem 0; width: 100%; border-bottom: none; }
-    .nav-contact { display: none; }
-    .nav-toggle { display: block; }
+  .site-nav a.nav-contact-inline {
+    color: var(--dusty-deep);
   }
 
   /* ---------- Site footer ---------- */
@@ -610,19 +618,25 @@
 
 <header class="site-header">
   <div class="site-header-inner">
+    <button class="menu-toggle" id="nav-toggle-left" aria-label="Toggle menu" aria-expanded="false">
+      <span class="bars"><span></span><span></span><span></span></span>
+    </button>
     <a class="brand" href="index.html">Blossoms Breeze</a>
-    <nav class="site-nav" id="site-nav">
-      <a class="active" href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="portfolio.html">Portfolio</a>
-      <a href="services.html">Services</a>
-      <a href="inquiries.html">Inquiries</a>
-      <a href="faqs.html">FAQs</a>
-      <a href="blog.html">Blog</a>
-    </nav>
-    <a class="nav-contact" href="inquiries.html">Contact</a>
-    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+    <button class="menu-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span class="menu-label-text">Menu</span>
+      <span class="bars"><span></span><span></span><span></span></span>
+    </button>
   </div>
+  <nav class="site-nav" id="site-nav">
+    <a class="active" href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="services.html">Services</a>
+    <a href="inquiries.html">Inquiries</a>
+    <a href="faqs.html">FAQs</a>
+    <a href="blog.html">Blog</a>
+    <a class="nav-contact-inline" href="inquiries.html">Contact</a>
+  </nav>
 </header>
 
 <div class="page">
@@ -811,11 +825,12 @@
 
   document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
-  const navToggle = document.getElementById('nav-toggle');
   const siteNav = document.getElementById('site-nav');
-  navToggle.addEventListener('click', () => {
-    const isOpen = siteNav.classList.toggle('open');
-    navToggle.setAttribute('aria-expanded', isOpen);
+  document.querySelectorAll('.menu-toggle').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const isOpen = siteNav.classList.toggle('open');
+      document.querySelectorAll('.menu-toggle').forEach(b => b.setAttribute('aria-expanded', isOpen));
+    });
   });
 </script>
 

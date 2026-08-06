@@ -239,25 +239,23 @@
     padding: 0 1.25rem 5rem;
   }
 
+  /* Justified-rows gallery: every photo keeps its own natural
+     proportions (no cropping). Row height is computed in JS so each
+     row's images pack edge to edge and fill the width exactly.
+     Hero/table-scape rows use a taller target height than the
+     detail/arrangement rows, so the collage reads varied, not gridded. */
+
   .gallery-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 0.6rem;
-  }
-
-  @media (max-width: 900px) {
-    .gallery-grid { grid-template-columns: repeat(3, 1fr); }
-  }
-
-  @media (max-width: 620px) {
-    .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
   }
 
   .gallery-grid a {
     display: block;
-    aspect-ratio: 4 / 5;
     overflow: hidden;
     background: var(--cream);
+    flex-grow: 0;
   }
 
   .gallery-grid img {
@@ -265,10 +263,10 @@
     height: 100%;
     object-fit: cover;
     display: block;
-    transition: transform 0.7s ease;
+    transition: transform 0.5s ease;
   }
 
-  .gallery-grid a:hover img { transform: scale(1.05); }
+  .gallery-grid a:hover img { transform: scale(1.03); }
 
   /* ---------- Close / CTA ---------- */
 
@@ -339,50 +337,31 @@
 </div>
 
 <div class="gallery-wrap">
-  <div class="gallery-grid">
-    <a href="assets/portfolio/bloom-01.jpg" target="_blank"><img src="assets/portfolio/bloom-01.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-19.jpg" target="_blank"><img src="assets/portfolio/bloom-19.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-06.jpg" target="_blank"><img src="assets/portfolio/bloom-06.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-24.jpg" target="_blank"><img src="assets/portfolio/bloom-24.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-10.jpg" target="_blank"><img src="assets/portfolio/bloom-10.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-16.jpg" target="_blank"><img src="assets/portfolio/bloom-16.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-40.jpg" target="_blank"><img src="assets/portfolio/bloom-40.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-09.jpg" target="_blank"><img src="assets/portfolio/bloom-09.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-30.jpg" target="_blank"><img src="assets/portfolio/bloom-30.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-38.jpg" target="_blank"><img src="assets/portfolio/bloom-38.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-17.jpg" target="_blank"><img src="assets/portfolio/bloom-17.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-22.jpg" target="_blank"><img src="assets/portfolio/bloom-22.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-35.jpg" target="_blank"><img src="assets/portfolio/bloom-35.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-41.jpg" target="_blank"><img src="assets/portfolio/bloom-41.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-03.jpg" target="_blank"><img src="assets/portfolio/bloom-03.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-14.jpg" target="_blank"><img src="assets/portfolio/bloom-14.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-32.jpg" target="_blank"><img src="assets/portfolio/bloom-32.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-37.jpg" target="_blank"><img src="assets/portfolio/bloom-37.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-21.jpg" target="_blank"><img src="assets/portfolio/bloom-21.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-08.jpg" target="_blank"><img src="assets/portfolio/bloom-08.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-43.jpg" target="_blank"><img src="assets/portfolio/bloom-43.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-12.jpg" target="_blank"><img src="assets/portfolio/bloom-12.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-28.jpg" target="_blank"><img src="assets/portfolio/bloom-28.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-02.jpg" target="_blank"><img src="assets/portfolio/bloom-02.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-42.jpg" target="_blank"><img src="assets/portfolio/bloom-42.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-11.jpg" target="_blank"><img src="assets/portfolio/bloom-11.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-29.jpg" target="_blank"><img src="assets/portfolio/bloom-29.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-36.jpg" target="_blank"><img src="assets/portfolio/bloom-36.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-23.jpg" target="_blank"><img src="assets/portfolio/bloom-23.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-07.jpg" target="_blank"><img src="assets/portfolio/bloom-07.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-33.jpg" target="_blank"><img src="assets/portfolio/bloom-33.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-18.jpg" target="_blank"><img src="assets/portfolio/bloom-18.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-45.jpg" target="_blank"><img src="assets/portfolio/bloom-45.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-25.jpg" target="_blank"><img src="assets/portfolio/bloom-25.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-04.jpg" target="_blank"><img src="assets/portfolio/bloom-04.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-39.jpg" target="_blank"><img src="assets/portfolio/bloom-39.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-20.jpg" target="_blank"><img src="assets/portfolio/bloom-20.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-13.jpg" target="_blank"><img src="assets/portfolio/bloom-13.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-34.jpg" target="_blank"><img src="assets/portfolio/bloom-34.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-05.jpg" target="_blank"><img src="assets/portfolio/bloom-05.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-44.jpg" target="_blank"><img src="assets/portfolio/bloom-44.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-15.jpg" target="_blank"><img src="assets/portfolio/bloom-15.jpg" alt="" loading="lazy"></a>
-    <a href="assets/portfolio/bloom-26.jpg" target="_blank"><img src="assets/portfolio/bloom-26.jpg" alt="" loading="lazy"></a>
+  <div class="gallery-grid" id="gallery-grid">
+    <a data-ratio="1.782" data-h="420" href="assets/portfolio/bloom-42.jpg" target="_blank"><img src="assets/portfolio/bloom-42.jpg" alt="Blue and white vases with coral floral arrangements on an outdoor table." loading="lazy"></a>
+    <a data-ratio="0.626" data-h="420" href="assets/portfolio/bloom-18.jpg" target="_blank"><img src="assets/portfolio/bloom-18.jpg" alt="A blush pastel table setting with candlelight." loading="lazy"></a>
+    <a data-ratio="1.427" data-h="420" href="assets/portfolio/bloom-38.jpg" target="_blank"><img src="assets/portfolio/bloom-38.jpg" alt="A bouquet of blue cornflowers and bupleurum." loading="lazy"></a>
+    <a data-ratio="0.831" data-h="420" href="assets/portfolio/bloom-09.jpg" target="_blank"><img src="assets/portfolio/bloom-09.jpg" alt="A tall purple iris, salvia, and ranunculus arrangement on a marble stand." loading="lazy"></a>
+    <a data-ratio="0.646" data-h="420" href="assets/portfolio/bloom-28.jpg" target="_blank"><img src="assets/portfolio/bloom-28.jpg" alt="A pink, white, and yellow floral table setting." loading="lazy"></a>
+    <a data-ratio="0.788" data-h="420" href="assets/portfolio/bloom-43.jpg" target="_blank"><img src="assets/portfolio/bloom-43.jpg" alt="A pink and purple candlelit table setting." loading="lazy"></a>
+
+    <a data-ratio="1.5" data-h="210" href="assets/portfolio/bloom-02.jpg" target="_blank"><img src="assets/portfolio/bloom-02.jpg" alt="A close-up of a pastel rose and ranunculus arrangement." loading="lazy"></a>
+    <a data-ratio="1.06" data-h="210" href="assets/portfolio/bloom-26.jpg" target="_blank"><img src="assets/portfolio/bloom-26.jpg" alt="A close-up of white daisies and snapdragons." loading="lazy"></a>
+    <a data-ratio="1.25" data-h="210" href="assets/portfolio/bloom-04.jpg" target="_blank"><img src="assets/portfolio/bloom-04.jpg" alt="A red and blue floral arrangement on a windowsill." loading="lazy"></a>
+    <a data-ratio="1.782" data-h="210" href="assets/portfolio/bloom-11.jpg" target="_blank"><img src="assets/portfolio/bloom-11.jpg" alt="A close-up of a purple iris and salvia." loading="lazy"></a>
+    <a data-ratio="0.727" data-h="210" href="assets/portfolio/bloom-50.jpg" target="_blank"><img src="assets/portfolio/bloom-50.jpg" alt="A purple clematis and salvia arrangement in a scalloped bowl." loading="lazy"></a>
+
+    <a data-ratio="0.599" data-h="420" href="assets/portfolio/bloom-32.jpg" target="_blank"><img src="assets/portfolio/bloom-32.jpg" alt="A white, pink, and yellow floral table setting." loading="lazy"></a>
+    <a data-ratio="0.599" data-h="420" href="assets/portfolio/bloom-51.jpg" target="_blank"><img src="assets/portfolio/bloom-51.jpg" alt="A peach and pink rose arrangement." loading="lazy"></a>
+    <a data-ratio="0.561" data-h="420" href="assets/portfolio/bloom-25.jpg" target="_blank"><img src="assets/portfolio/bloom-25.jpg" alt="A white and blush floral arrangement on a table with fresh melon." loading="lazy"></a>
+    <a data-ratio="0.792" data-h="420" href="assets/portfolio/bloom-49.jpg" target="_blank"><img src="assets/portfolio/bloom-49.jpg" alt="A pink peony and lavender bellflower arrangement." loading="lazy"></a>
+    <a data-ratio="0.772" data-h="420" href="assets/portfolio/bloom-23.jpg" target="_blank"><img src="assets/portfolio/bloom-23.jpg" alt="A pink and white floral arrangement styled on a table." loading="lazy"></a>
+    <a data-ratio="0.561" data-h="420" href="assets/portfolio/bloom-29.jpg" target="_blank"><img src="assets/portfolio/bloom-29.jpg" alt="A top-down view of a white and pink floral table setting." loading="lazy"></a>
+
+    <a data-ratio="0.561" data-h="210" href="assets/portfolio/bloom-13.jpg" target="_blank"><img src="assets/portfolio/bloom-13.jpg" alt="A pink peony and purple bellflower arrangement in a bottle vase." loading="lazy"></a>
+    <a data-ratio="1.923" data-h="210" href="assets/portfolio/bloom-34.jpg" target="_blank"><img src="assets/portfolio/bloom-34.jpg" alt="A close-up of white daisies." loading="lazy"></a>
+    <a data-ratio="0.561" data-h="210" href="assets/portfolio/bloom-16.jpg" target="_blank"><img src="assets/portfolio/bloom-16.jpg" alt="A pink peony arrangement in a white urn." loading="lazy"></a>
+    <a data-ratio="0.657" data-h="210" href="assets/portfolio/bloom-52.jpg" target="_blank"><img src="assets/portfolio/bloom-52.jpg" alt="A red ranunculus and white daisy arrangement." loading="lazy"></a>
   </div>
 </div>
 
@@ -423,6 +402,63 @@
     const isOpen = siteNav.classList.toggle('open');
     navToggle.setAttribute('aria-expanded', isOpen);
   });
+
+  // Justified-rows gallery layout: packs images edge-to-edge at each
+  // row's exact computed height, so every photo keeps its native
+  // proportions with zero cropping and zero leftover space.
+  function layoutJustifiedGallery() {
+    const gallery = document.getElementById('gallery-grid');
+    if (!gallery) return;
+    const items = Array.from(gallery.children);
+    const gap = 8;
+    const containerWidth = gallery.clientWidth;
+    if (!containerWidth || !items.length) return;
+
+    let i = 0;
+    while (i < items.length) {
+      const targetH = parseFloat(items[i].dataset.h);
+      const row = [items[i]];
+      let sumRatio = parseFloat(items[i].dataset.ratio);
+      i++;
+
+      // Prefer to keep filling the row from the same section (same
+      // target height) until it reaches full width at that height.
+      while (
+        sumRatio * targetH < containerWidth - gap * (row.length - 1) &&
+        i < items.length &&
+        parseFloat(items[i].dataset.h) === targetH
+      ) {
+        row.push(items[i]);
+        sumRatio += parseFloat(items[i].dataset.ratio);
+        i++;
+      }
+
+      // If that leaves a stray, mostly-empty row at a section
+      // boundary, keep pulling in images (from the next section too)
+      // rather than stretching a lone photo to an odd height.
+      while (
+        sumRatio * targetH < (containerWidth - gap * (row.length - 1)) * 0.85 &&
+        i < items.length
+      ) {
+        row.push(items[i]);
+        sumRatio += parseFloat(items[i].dataset.ratio);
+        i++;
+      }
+
+      const availW = containerWidth - gap * (row.length - 1);
+      let h = availW / sumRatio;
+      h = Math.min(Math.max(h, targetH * 0.5), targetH * 1.8);
+      row.forEach(el => {
+        const w = parseFloat(el.dataset.ratio) * h;
+        el.style.width = w + 'px';
+        el.style.height = h + 'px';
+      });
+    }
+  }
+
+  layoutJustifiedGallery();
+  window.addEventListener('resize', layoutJustifiedGallery);
+  window.addEventListener('load', layoutJustifiedGallery);
 </script>
 
 </body>

@@ -36,7 +36,7 @@
   /* ---------- Site header ---------- */
 
   .site-header {
-    background: var(--bg);
+    background: #e5d4c1;
     border-bottom: 1px solid var(--rule);
     position: sticky;
     top: 0;
@@ -46,7 +46,7 @@
   .site-header-inner {
     max-width: 1100px;
     margin: 0 auto;
-    padding: 1.1rem 1.5rem;
+    padding: 1.65rem 1.5rem;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -56,10 +56,11 @@
 
   .brand {
     font-family: 'Cormorant Garamond', serif;
-    font-style: italic;
+    font-style: normal;
     font-weight: 500;
-    font-size: 19px;
+    font-size: 38px;
     letter-spacing: 0.02em;
+    text-transform: uppercase;
     color: var(--warm-dark);
     text-decoration: none;
     white-space: nowrap;
@@ -195,6 +196,7 @@
     max-width: 780px;
     margin: 0 auto;
     padding: 3.5rem 1.25rem 5rem;
+    text-align: center;
   }
 
   .feature-img {
@@ -209,6 +211,23 @@
     height: 100%;
     object-fit: cover;
     display: block;
+  }
+
+  .hero-photo {
+    width: 100%;
+    aspect-ratio: 16 / 7;
+    overflow: hidden;
+  }
+
+  .hero-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  @media (max-width: 700px) {
+    .hero-photo { aspect-ratio: 4 / 5; }
   }
 
   /* ---------- Hero ---------- */
@@ -237,14 +256,12 @@
     font-size: clamp(30px, 7vw, 42px);
     line-height: 1.3;
     color: var(--warm-dark);
-    max-width: 16ch;
     margin-bottom: 1.4rem;
   }
 
   .hero-sub {
     font-size: 14.5px;
     color: var(--warm-mid);
-    max-width: 44ch;
     line-height: 1.85;
     margin-bottom: 2.25rem;
   }
@@ -265,6 +282,7 @@
   .hero-ctas {
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 1.75rem;
     flex-wrap: wrap;
   }
@@ -276,7 +294,7 @@
     letter-spacing: 0.14em;
     text-transform: uppercase;
     color: var(--bg);
-    background: var(--warm-dark);
+    background: #C5A787;
     padding: 13px 26px;
     text-decoration: none;
     transition: background 0.2s ease;
@@ -312,7 +330,6 @@
   .intro-copy p {
     font-size: 14.5px;
     color: var(--warm-mid);
-    max-width: 46ch;
   }
 
   .intro-copy p + p { margin-top: 0.9rem; }
@@ -325,9 +342,9 @@
     font-weight: 400;
     font-size: 19px;
     color: var(--warm-dark);
-    max-width: 30ch;
     line-height: 1.5;
-    margin-bottom: 2rem;
+    margin-top: 2.75rem;
+    margin-bottom: 2.75rem;
   }
 
   .doors {
@@ -386,13 +403,10 @@
   .doors-note {
     font-family: 'Cormorant Garamond', serif;
     font-style: italic;
-    font-size: 13.5px;
+    font-size: 19px;
     color: var(--warm-mid);
     text-align: center;
     margin-top: 2rem;
-    max-width: 40ch;
-    margin-left: auto;
-    margin-right: auto;
   }
 
   @media (max-width: 480px) {
@@ -436,7 +450,6 @@
   .offer-card p {
     font-size: 13.5px;
     color: var(--warm-mid);
-    max-width: 44ch;
     margin-bottom: 1rem;
   }
 
@@ -506,7 +519,6 @@
   .portfolio-body {
     font-size: 14.5px;
     color: var(--warm-mid);
-    max-width: 46ch;
     margin-bottom: 1.5rem;
   }
 
@@ -536,6 +548,7 @@
   .portfolio-ctas {
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 1.75rem;
     flex-wrap: wrap;
   }
@@ -572,7 +585,6 @@
   .close p {
     font-size: 14.5px;
     color: var(--warm-mid);
-    max-width: 42ch;
     margin-bottom: 1.6rem;
   }
 
@@ -620,10 +632,13 @@
       <a href="faqs.html">FAQs</a>
       <a href="blog.html">Blog</a>
     </nav>
-    <a class="nav-contact" href="inquiries.html">Contact</a>
     <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
   </div>
 </header>
+
+<div class="hero-photo">
+  <img src="assets/portfolio/bloom-30.jpg" alt="A table styled with a blush and cream floral arrangement, flanked by two smaller vases." loading="eager">
+</div>
 
 <div class="page">
 
@@ -642,29 +657,8 @@
     <a class="cta-ghost" href="services.html">See how it works</a>
   </div>
 
-  <div class="feature-img reveal">
-    <img src="assets/portfolio/bloom-27.jpg" alt="A long candlelit table styled with pink peony, astilbe, and white rose arrangements." loading="lazy">
-  </div>
-
-  <!-- ================= INTRO ================= -->
-  <div class="intro-copy reveal">
-    <p>
-      I don't follow formulas. I follow what's actually blooming, and what your table is
-      asking for. Every arrangement is composed fresh, by hand, with sustainable mechanics:
-      no floral foam, ever. Just chicken wire, kenzans, and the kind of gathered, unfussy
-      shape that looks like it grew there.
-    </p>
-    <p>
-      You don't have to know yet whether you want flowers or table styling. Most people
-      don't, at first. That's what the conversation is for.
-    </p>
-  </div>
-
-  <div class="divider"></div>
-
   <!-- ================= TWO DOORS ================= -->
   <div class="reveal">
-    <div class="section-title">Where to begin</div>
     <p class="doors-head">However you found your way here, there's a door that fits.</p>
 
     <div class="doors">
@@ -683,7 +677,7 @@
         <p>
           Taper candles, linens, and napkins woven in alongside the florals, so the whole
           table reads as one composed moment instead of flowers plus décor. Available as an
-          upgrade on either offering below.
+          upgrade whenever you're ready for it.
         </p>
       </div>
     </div>
@@ -692,34 +686,7 @@
   </div>
 
   <div class="feature-img reveal" style="aspect-ratio: 21 / 9;">
-    <img src="assets/portfolio/bloom-30.jpg" alt="A top-down view of a table styled with pink, white, and yellow florals." loading="lazy">
-  </div>
-
-  <!-- ================= OFFERINGS ================= -->
-  <div class="reveal">
-    <div class="section-title">What I offer</div>
-    <div class="offer-cards">
-      <div class="offer-card">
-        <div class="offer-eyebrow">Intimate gatherings, 6&ndash;20 guests</div>
-        <h3>The First Bloom</h3>
-        <p>
-          For the dinner party where conversation runs until the candles burn low, or the
-          birthday that calls for something more than balloons.
-        </p>
-        <div class="offer-price">Florals from <span>$400</span> &nbsp;&middot;&nbsp; Full table styling from <span>$525</span></div>
-        <a class="offer-link" href="services.html">See what's included</a>
-      </div>
-      <div class="offer-card">
-        <div class="offer-eyebrow">Celebrations &amp; milestones, up to 80 guests</div>
-        <h3>In Full Bloom</h3>
-        <p>
-          For the anniversary dinner, the bridal shower, the birthday that matters: florals
-          carried through your entire space, entrance to last toast.
-        </p>
-        <div class="offer-price">Florals from <span>$2,000</span> &nbsp;&middot;&nbsp; Full table styling from <span>$3,200</span></div>
-        <a class="offer-link" href="services.html">See what's included</a>
-      </div>
-    </div>
+    <img src="assets/portfolio/bloom-27.jpg" alt="A long candlelit table styled with pink peony, astilbe, and white rose arrangements." loading="lazy">
   </div>
 
   <!-- ================= HIGHLIGHTS ================= -->
@@ -745,12 +712,12 @@
     <div class="section-title">Recent work</div>
     <p class="portfolio-body">
       The portfolio is still growing, one season at a time, but there's enough here to get
-      a real feel for how a table comes together.
+      a real feel for how I work.
     </p>
     <div class="portfolio-strip">
-      <a href="portfolio.html"><img src="assets/portfolio/bloom-19.jpg" alt="A blush pastel centerpiece styled on a set table." loading="lazy"></a>
-      <a href="portfolio.html"><img src="assets/portfolio/bloom-06.jpg" alt="A tall arrangement of cherry blossom branches." loading="lazy"></a>
-      <a href="portfolio.html"><img src="assets/portfolio/bloom-24.jpg" alt="An outdoor table styled with a yellow garden arrangement." loading="lazy"></a>
+      <a href="portfolio.html"><img src="assets/portfolio/bloom-25.jpg" alt="A white and blush floral arrangement on a table with fresh melon." loading="lazy"></a>
+      <a href="portfolio.html"><img src="assets/portfolio/bloom-09.jpg" alt="A tall purple iris, salvia, and ranunculus arrangement on a marble stand." loading="lazy"></a>
+      <a href="portfolio.html"><img src="assets/portfolio/bloom-46.jpg" alt="A pink rose, ranunculus, and blue muscari arrangement in a ribbed white vase." loading="lazy"></a>
     </div>
     <div class="portfolio-ctas">
       <a class="cta-link" href="portfolio.html">View the portfolio</a>

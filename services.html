@@ -36,7 +36,7 @@
   /* ---------- Site header ---------- */
 
   .site-header {
-    background: var(--bg);
+    background: #e5d4c1;
     border-bottom: 1px solid var(--rule);
     position: sticky;
     top: 0;
@@ -46,7 +46,7 @@
   .site-header-inner {
     max-width: 1100px;
     margin: 0 auto;
-    padding: 1.1rem 1.5rem;
+    padding: 1.65rem 1.5rem;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -56,10 +56,11 @@
 
   .brand {
     font-family: 'Cormorant Garamond', serif;
-    font-style: italic;
+    font-style: normal;
     font-weight: 500;
-    font-size: 19px;
+    font-size: 38px;
     letter-spacing: 0.02em;
+    text-transform: uppercase;
     color: var(--warm-dark);
     text-decoration: none;
     white-space: nowrap;
@@ -195,6 +196,7 @@
     max-width: 780px;
     margin: 0 auto;
     padding: 3.5rem 1.25rem 5rem;
+    text-align: center;
   }
 
   .offering-img {
@@ -229,7 +231,6 @@
     font-size: clamp(28px, 6vw, 38px);
     line-height: 1.35;
     color: var(--warm-dark);
-    max-width: 17ch;
     margin-bottom: 1rem;
   }
 
@@ -244,7 +245,6 @@
   .intro p {
     font-size: 14.5px;
     color: var(--warm-mid);
-    max-width: 46ch;
   }
 
   .intro p + p { margin-top: 1rem; }
@@ -296,7 +296,6 @@
   .offering-intro {
     font-size: 14.5px;
     color: var(--warm-mid);
-    max-width: 46ch;
     margin-bottom: 2rem;
   }
 
@@ -386,7 +385,6 @@
   .rung-body {
     font-size: 13.5px;
     color: var(--warm-mid);
-    max-width: 44ch;
     line-height: 1.75;
   }
 
@@ -401,7 +399,6 @@
     font-size: 14px;
     color: var(--warm-mid);
     margin-bottom: 1.75rem;
-    max-width: 46ch;
   }
 
   /* ---------- Good to know ---------- */
@@ -423,7 +420,6 @@
   .good-to-know p {
     font-size: 13px;
     color: var(--warm-mid);
-    max-width: 46ch;
     line-height: 1.75;
   }
 
@@ -432,7 +428,6 @@
   .close p {
     font-size: 14.5px;
     color: var(--warm-mid);
-    max-width: 44ch;
   }
 
   .close p + p { margin-top: 1rem; }
@@ -444,7 +439,7 @@
     letter-spacing: 0.14em;
     text-transform: uppercase;
     color: var(--bg);
-    background: var(--warm-dark);
+    background: #C5A787;
     padding: 13px 26px;
     text-decoration: none;
     margin-top: 1.75rem;
@@ -497,7 +492,6 @@
       <a href="faqs.html">FAQs</a>
       <a href="blog.html">Blog</a>
     </nav>
-    <a class="nav-contact" href="inquiries.html">Contact</a>
     <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
   </div>
 </header>

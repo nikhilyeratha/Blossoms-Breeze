@@ -244,8 +244,46 @@
     width: 44px;
     height: 1px;
     background: var(--sage);
-    margin: 1.75rem 0 2.5rem;
+    margin: 1.75rem auto 2.5rem;
   }
+
+  /* ---------- Story split (chapters left, image right) ---------- */
+
+  .story-split {
+    display: flex;
+    align-items: flex-start;
+    gap: 2.5rem;
+    text-align: left;
+    margin-top: 3rem;
+  }
+
+  .story-text { flex: 1; min-width: 0; }
+
+  .story-image {
+    flex: 1;
+    overflow: hidden;
+  }
+
+  .story-image img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+  }
+
+  @media (max-width: 700px) {
+    .story-split { flex-direction: column; }
+    .story-image { width: 100%; }
+  }
+
+  /* ---------- Intro chapter (full width, centered) ---------- */
+
+  .chapter-intro {
+    text-align: center;
+    margin-top: 3rem;
+  }
+
+  .chapter-intro::before { display: none; }
 
   /* ---------- Thread (signature element) ---------- */
 
@@ -447,51 +485,54 @@
   <div class="eyebrow">About Blossoms Breeze</div>
   <h1 class="hero-headline">I didn't start this business. I came back to it.</h1>
   <div class="rule-sage"></div>
-  <p class="hero-sub">
-    Blossoms Breeze designs florals for your gathering, and the full table experience,
-    linens and candles included, for those who want it. Here's the short version of how it came to be.
-  </p>
 
   <div class="feature-img">
-    <img src="assets/portfolio/bloom-05.jpg" alt="A soft pastel table setting with candles." loading="lazy">
+    <img src="assets/portfolio/bloom-47.jpg" alt="Cherry blossom and redbud branches with white lilies, outdoors." loading="lazy">
   </div>
 
-  <div class="thread" style="margin-top: 3rem;">
+  <div class="chapter chapter-intro reveal">
+    <div class="chapter-label">Where it started</div>
+    <h2>A valley, a pair of snippers, and a common room with flowers</h2>
+    <p>
+      I grew up at a boarding school in India called Rishi Valley, around 350 acres,
+      surrounded by mountains. Sometime around seventh grade, a teacher ran a workshop on
+      Ikebana, the Japanese art of arranging flowers with intention instead of volume. I
+      started walking the campus with
+      a pair of snippers, gathering whatever was blooming, and placing the flowers in the
+      common room so everyone could enjoy them. Something clicked that never unclicked.
+    </p>
+  </div>
 
-    <div class="chapter">
-      <div class="chapter-label">Where it started</div>
-      <h2>A valley, a pair of snippers, and a common room with flowers</h2>
-      <p>
-        I grew up at a boarding school in India called Rishi Valley, around 350 acres,
-        surrounded by mountains. Sometime around seventh grade, a teacher ran a workshop on
-        Ikebana, the Japanese art of arranging flowers with intention instead of volume. I
-        started walking the campus with
-        a pair of snippers, gathering whatever was blooming, and placing the flowers in the
-        common room so everyone could enjoy them. Something clicked that never unclicked.
-      </p>
+  <div class="story-split">
+    <div class="story-text">
+      <div class="thread">
+
+        <div class="chapter">
+          <div class="chapter-label">The long way around</div>
+          <h2>It stayed in the back of my mind</h2>
+          <p>
+            There was a long stretch where flowers stayed a side project, something I did for my
+            own home, for friends' birthdays, in whatever spare hour I could find. The idea of
+            doing it for real was always in the back of my head.
+          </p>
+        </div>
+
+        <div class="chapter">
+          <div class="chapter-label">What changed</div>
+          <h2>I'd waited long enough</h2>
+          <p>
+            It's been a busy stretch, juggling work and family. But at some point I felt like
+            I'd waited long enough, and that I needed to let this creative side of me actually
+            express itself, and start sharing the beauty flowers have always brought me with
+            other people, too.
+          </p>
+        </div>
+
+      </div>
     </div>
-
-    <div class="chapter">
-      <div class="chapter-label">The long way around</div>
-      <h2>It stayed in the back of my mind</h2>
-      <p>
-        There was a long stretch where flowers stayed a side project, something I did for my
-        own home, for friends' birthdays, in whatever spare hour I could find. The idea of
-        doing it for real was always in the back of my head.
-      </p>
+    <div class="story-image">
+      <img src="assets/portfolio/bloom-08.jpg" alt="An ikebana-style arrangement of dogwood, tulips, and berries." loading="lazy">
     </div>
-
-    <div class="chapter">
-      <div class="chapter-label">What changed</div>
-      <h2>I'd waited long enough</h2>
-      <p>
-        It's been a busy stretch, juggling work and family. But at some point I felt like
-        I'd waited long enough, and that I needed to let this creative side of me actually
-        express itself, and start sharing the beauty flowers have always brought me with
-        other people, too.
-      </p>
-    </div>
-
   </div>
 
   <div class="pull-quote">
@@ -519,7 +560,7 @@
   </div>
 
   <div class="feature-img" style="aspect-ratio: 21 / 9;">
-    <img src="assets/portfolio/bloom-40.jpg" alt="A blue and white china table setting with coral flowers, outdoors." loading="lazy">
+    <img src="assets/portfolio/bloom-22.jpg" alt="A peach peony centerpiece styled on a table set for four." loading="lazy">
   </div>
 
   <div class="values">

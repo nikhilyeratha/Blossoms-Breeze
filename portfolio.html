@@ -58,7 +58,7 @@
     font-family: 'Cormorant Garamond', serif;
     font-style: normal;
     font-weight: 500;
-    font-size: 38px;
+    font-size: clamp(20px, 6.5vw, 38px);
     letter-spacing: 0.02em;
     text-transform: uppercase;
     color: var(--warm-dark);
@@ -268,6 +268,12 @@
 
   .gallery-grid a:hover img { transform: scale(1.03); }
 
+  @media (max-width: 640px) {
+    .gallery-grid { flex-direction: column; gap: 12px; }
+    .gallery-grid a { width: 100% !important; height: auto !important; }
+    .gallery-grid img { height: auto; }
+  }
+
   /* ---------- Close / CTA ---------- */
 
   .close-wrap {
@@ -412,6 +418,17 @@
     const gap = 8;
     const containerWidth = gallery.clientWidth;
     if (!containerWidth || !items.length) return;
+
+    // Below this width, rows can't reach the target row height without
+    // overflowing the container, so fall back to a simple single-column
+    // stack (handled by CSS) instead of packing rows.
+    if (containerWidth < 640) {
+      items.forEach(el => {
+        el.style.width = '';
+        el.style.height = '';
+      });
+      return;
+    }
 
     let i = 0;
     while (i < items.length) {

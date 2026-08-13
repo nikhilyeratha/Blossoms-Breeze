@@ -633,15 +633,68 @@
 </footer>
 
 <script>
-function handleSubmit() {
+// Public Web3Forms access key — safe to expose client-side. Recipient
+// email is controlled in the Web3Forms dashboard (Settings tab), not here.
+const WEB3FORMS_ACCESS_KEY = '438f16d9-490b-4894-bd1a-a7b94c0f92e8';
+
+async function handleSubmit() {
   const fname = document.getElementById('fname').value.trim();
+  const lname = document.getElementById('lname').value.trim();
   const email = document.getElementById('email').value.trim();
   if (!fname || !email) {
     alert('Please add your name and email address before submitting.');
     return;
   }
-  document.querySelector('.submit-area').style.display = 'none';
-  document.getElementById('confirm').style.display = 'block';
+
+  const getRadio = (name) => {
+    const el = document.querySelector(`input[name="${name}"]:checked`);
+    return el ? el.parentElement.querySelector('span').textContent.trim() : '';
+  };
+  const floralElements = Array.from(document.querySelectorAll('.check-item input[type="checkbox"]:checked'))
+    .map(cb => cb.parentElement.querySelector('span').textContent.trim())
+    .join('; ');
+
+  const payload = {
+    access_key: WEB3FORMS_ACCESS_KEY,
+    subject: `New inquiry from ${fname} ${lname}`.trim(),
+    from_name: `${fname} ${lname}`.trim(),
+    email,
+    botcheck: '',
+    'First name': fname,
+    'Last name': lname,
+    'Phone': document.getElementById('phone').value.trim(),
+    'Celebrating': document.getElementById('celebrating').value.trim(),
+    'Event date': document.getElementById('evdate').value,
+    'Guest count': document.getElementById('guests').value,
+    'Location': document.getElementById('location').value.trim(),
+    'Indoor / outdoor': getRadio('setting'),
+    'Vision for the space': document.getElementById('vision').value.trim(),
+    'Floral elements': floralElements,
+    'Florals only or full table experience': getRadio('offering'),
+    'Budget range': getRadio('budget'),
+    'Anything else': document.getElementById('other').value.trim(),
+    'How they found Blossoms Breeze': document.getElementById('referral').value,
+  };
+
+  const btn = document.querySelector('.submit-btn');
+  btn.disabled = true;
+  btn.textContent = 'Sending…';
+
+  try {
+    const res = await fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify(payload),
+    });
+    const result = await res.json();
+    if (!result.success) throw new Error(result.message || 'Submission failed');
+    document.querySelector('.submit-area').style.display = 'none';
+    document.getElementById('confirm').style.display = 'block';
+  } catch (err) {
+    alert('Something went wrong sending your inquiry. Please try again, or email info@blossomsbreeze.com directly.');
+    btn.disabled = false;
+    btn.textContent = 'Send my inquiry';
+  }
 }
 
 const navToggle = document.getElementById('nav-toggle');

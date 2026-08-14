@@ -247,53 +247,6 @@
     margin-bottom: 2.25rem;
   }
 
-  .subscribe-form {
-    display: flex;
-    gap: 0;
-    border-bottom: 1px solid var(--rule);
-    padding-bottom: 2px;
-    margin-bottom: 0.75rem;
-    transition: border-color 0.2s ease;
-  }
-
-  .subscribe-form:focus-within { border-color: var(--sage); }
-
-  .subscribe-form input {
-    flex: 1;
-    font-family: 'Jost', sans-serif;
-    font-size: 13px;
-    letter-spacing: 0.04em;
-    color: var(--warm-dark);
-    background: transparent;
-    border: none;
-    outline: none;
-    padding: 10px 4px;
-  }
-
-  .subscribe-form input::placeholder { color: var(--warm-light); }
-
-  .subscribe-form button {
-    font-family: 'Jost', sans-serif;
-    font-size: 11px;
-    font-weight: 500;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--warm-dark);
-    background: none;
-    border: none;
-    cursor: pointer;
-    padding: 10px 4px;
-    transition: color 0.2s ease;
-  }
-
-  .subscribe-form button:hover { color: var(--sage); }
-
-  .subscribe-note {
-    font-family: 'Cormorant Garamond', serif;
-    font-style: italic;
-    font-size: 13px;
-    color: var(--warm-light);
-  }
 </style>
 </head>
 <body>
@@ -323,13 +276,8 @@
     <h1 class="coming-headline">The blog is coming soon.</h1>
     <p class="coming-sub">
       A curated collection of botanical inspiration, design notes, and quiet moments from
-      the studio. Leave your email and I'll let you know when it's live.
+      the studio.
     </p>
-    <form class="subscribe-form" onsubmit="return false;">
-      <input type="email" placeholder="Enter your email" required>
-      <button type="submit">Subscribe</button>
-    </form>
-    <p class="subscribe-note">No spam, just flowers.</p>
   </div>
 </main>
 

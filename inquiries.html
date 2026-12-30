@@ -439,6 +439,8 @@
     margin-top: 1.2rem;
   }
 </style>
+<script>document.documentElement.className += ' js';</script>
+<link rel="stylesheet" href="assets/fade.css">
 </head>
 <body>
 
@@ -472,49 +474,49 @@
     Share what you know, and I'll be in touch within two business days.
   </p>
 
-  <div class="feature-img">
+  <div class="feature-img fade-up">
     <img src="assets/portfolio/bloom-01.jpg" alt="A close-up of a ranunculus and a rose." loading="lazy">
   </div>
 
-  <div class="section-title">About you</div>
+  <div class="section-title fade-up">About you</div>
 
   <div class="row">
-    <div class="field">
+    <div class="field fade-up">
       <label for="fname">First name</label>
       <input type="text" id="fname" name="fname" placeholder="Your first name">
     </div>
-    <div class="field">
+    <div class="field fade-up">
       <label for="lname">Last name</label>
       <input type="text" id="lname" name="lname" placeholder="Your last name">
     </div>
   </div>
 
-  <div class="field">
+  <div class="field fade-up">
     <label for="email">Email address</label>
     <input type="email" id="email" name="email" placeholder="you@email.com">
   </div>
 
-  <div class="field">
+  <div class="field fade-up">
     <label for="phone">Phone <span style="font-weight:300;color:var(--warm-light)">(optional)</span></label>
     <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000">
   </div>
 
   <div class="divider"></div>
 
-  <div class="section-title">About your event</div>
+  <div class="section-title fade-up">About your event</div>
 
-  <div class="field">
+  <div class="field fade-up">
     <label for="celebrating">What are you celebrating?</label>
     <input type="text" id="celebrating" name="celebrating" placeholder="e.g. a birthday dinner, a baby shower">
   </div>
 
   <div class="row">
-    <div class="field">
+    <div class="field fade-up">
       <label for="evdate">Event date</label>
       <input type="date" id="evdate" name="evdate">
       <div class="hint" style="margin-top:6px;margin-bottom:0;">I like 1 to 2 weeks' notice for smaller gatherings, and 3 to 4 weeks for larger celebrations. If yours is sooner, ask me anyway.</div>
     </div>
-    <div class="field">
+    <div class="field fade-up">
       <label for="guests">About how many guests?</label>
       <select id="guests" name="guests">
         <option value="">Select a range</option>
@@ -528,7 +530,7 @@
     </div>
   </div>
 
-  <div class="field">
+  <div class="field fade-up">
     <label>Where are you celebrating?</label>
     <div class="radio-group">
       <label class="radio-item"><input type="radio" name="place" value="At home"><span>&nbsp;&nbsp;At home, indoors or in the backyard</span></label>
@@ -537,16 +539,16 @@
     </div>
   </div>
 
-  <div class="field">
+  <div class="field fade-up">
     <label for="location">City or town</label>
     <input type="text" id="location" name="location" placeholder="e.g. Aldie, VA">
   </div>
 
   <div class="divider"></div>
 
-  <div class="section-title">Your flowers</div>
+  <div class="section-title fade-up">Your flowers</div>
 
-  <div class="field">
+  <div class="field fade-up">
     <label>What's your budget for the flowers?</label>
     <div class="hint">Delivery and setup are an added cost, and I'll include them in your quote.</div>
     <div class="radio-group">
@@ -558,7 +560,7 @@
     </div>
   </div>
 
-  <div class="field">
+  <div class="field fade-up">
     <label>Would you like to add table styling?</label>
     <div class="radio-group">
       <label class="radio-item"><input type="radio" name="styling" value="Just the flowers"><span>&nbsp;&nbsp;Just the flowers, please</span></label>
@@ -568,13 +570,13 @@
     </div>
   </div>
 
-  <div class="field">
+  <div class="field fade-up">
     <label for="other">Anything else you'd like me to know?</label>
     <div class="hint">Colors you love, a flower you've always wanted, ideas you've been saving, or any questions for me.</div>
     <textarea id="other" name="other"></textarea>
   </div>
 
-  <div class="field">
+  <div class="field fade-up">
     <label for="referral">How did you find Blossoms Breeze?</label>
     <select id="referral" name="referral">
       <option value="">Select one</option>
@@ -588,7 +590,7 @@
     </select>
   </div>
 
-  <div class="submit-area">
+  <div class="submit-area fade-up">
     <button class="submit-btn" onclick="handleSubmit()">Send my inquiry</button>
     <p class="submit-note">
       By submitting this form you agree to be contacted about your event.
@@ -607,7 +609,7 @@
 
 </div>
 
-<footer class="site-footer">
+<footer class="site-footer fade-up">
   <div class="site-footer-inner">
     <div class="footer-brand">
       <div class="footer-name">Blossoms Breeze</div>
@@ -693,6 +695,8 @@ navToggle.addEventListener('click', () => {
   navToggle.setAttribute('aria-expanded', isOpen);
 });
 </script>
+
+<script src="assets/fade.js"></script>
 
 </body>
 </html>

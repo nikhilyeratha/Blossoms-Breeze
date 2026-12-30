@@ -1,0 +1,44 @@
+/* Soft fades that tie the whole site together. */
+
+html { scroll-behavior: smooth; }
+
+/* Page fades in on load, and out when you click to another page */
+body {
+  animation: pageFadeIn 0.6s ease backwards;
+  transition: opacity 0.22s ease;
+}
+
+body.is-leaving { opacity: 0; }
+
+@keyframes pageFadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* Sections fade up gently as they scroll into view (only when JS is on) */
+.js .fade-up {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.js .fade-up.in-view {
+  opacity: 1;
+  transform: none;
+}
+
+/* Mobile menu eases open */
+@keyframes navDrop {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: none; }
+}
+
+.site-nav.open { animation: navDrop 0.25s ease; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  body { animation: none; transition: none; }
+  body.is-leaving { opacity: 1; }
+  .js .fade-up { opacity: 1; transform: none; transition: none; }
+  .site-nav.open { animation: none; }
+}

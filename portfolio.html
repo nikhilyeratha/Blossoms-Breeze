@@ -93,13 +93,13 @@
 
   .nav-contact {
     font-family: 'Jost', sans-serif;
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 500;
-    letter-spacing: 0.12em;
+    letter-spacing: 0.14em;
     text-transform: uppercase;
     color: var(--bg);
     background: var(--warm-dark);
-    padding: 10px 20px;
+    padding: 12px 26px;
     text-decoration: none;
     white-space: nowrap;
     transition: background 0.2s ease;
@@ -135,6 +135,20 @@
     .site-nav a { padding: 0.6rem 0; width: 100%; border-bottom: none; }
     .nav-contact { display: none; }
     .nav-toggle { display: block; }
+  }
+
+  .nav-inquire { display: none; }
+
+  @media (max-width: 860px) {
+    .site-nav a.nav-inquire {
+      display: block;
+      width: auto;
+      margin-top: 0.85rem;
+      padding: 12px 28px;
+      background: var(--warm-dark);
+      color: var(--bg);
+      text-align: center;
+    }
   }
 
   /* ---------- Site footer ---------- */
@@ -304,6 +318,8 @@
 
   .cta-link:hover { background: var(--sage); }
 
+  .cta-top { margin-top: 1.75rem; }
+
   .sig {
     font-family: 'Cormorant Garamond', serif;
     font-style: italic;
@@ -320,25 +336,26 @@
     <a class="brand" href="index.html">Blossoms Breeze</a>
     <nav class="site-nav" id="site-nav">
       <a href="index.html">Home</a>
-      <a href="about.html">About</a>
       <a class="active" href="portfolio.html">Portfolio</a>
+      <a href="about.html">About</a>
       <a href="services.html">Services</a>
-      <a href="inquiries.html">Inquiries</a>
       <a href="faqs.html">FAQs</a>
-      <a href="blog.html">Blog</a>
+      <a class="nav-inquire" href="inquiries.html">Inquire</a>
     </nav>
+    <a class="nav-contact" href="inquiries.html">Inquire</a>
     <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
   </div>
 </header>
 
 <div class="page-header">
-  <h1 class="eyebrow">Portfolio</h1>
+  <h1 class="eyebrow">Floral Portfolio &nbsp;&middot;&nbsp; Northern Virginia</h1>
   <p class="page-sub">
     Foam-free, seasonal florals and full table styling for dinner parties, milestones, and
     intimate gatherings across Northern Virginia. The portfolio is still growing, one season
     at a time.
   </p>
   <div class="rule-sage"></div>
+  <a class="cta-link cta-top" href="inquiries.html">Tell me about your event</a>
 </div>
 
 <div class="gallery-wrap">
@@ -369,6 +386,8 @@
     <a data-ratio="0.657" data-h="210" href="assets/portfolio/bloom-52.jpg" target="_blank"><img src="assets/portfolio/bloom-52.jpg" alt="A red ranunculus and white daisy arrangement." loading="lazy"></a>
   </div>
 </div>
+
+<!-- TESTIMONIALS: add a real client quote here when you have one. -->
 
 <div class="close-wrap">
   <div class="close">

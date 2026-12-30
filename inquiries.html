@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Inquiries | Blossoms Breeze</title>
-<meta name="description" content="Tell Blossoms Breeze about your gathering — florals and full table styling for dinner parties, milestones, and intimate gatherings in Northern Virginia.">
+<meta name="description" content="Tell Blossoms Breeze about your celebration. Florals for dinner parties, birthdays, showers, and events at home or at a venue in Northern Virginia.">
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Jost:wght@300;400;500&display=swap');
 
@@ -91,13 +91,13 @@
 
   .nav-contact {
     font-family: 'Jost', sans-serif;
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 500;
-    letter-spacing: 0.12em;
+    letter-spacing: 0.14em;
     text-transform: uppercase;
     color: var(--bg);
     background: var(--warm-dark);
-    padding: 10px 20px;
+    padding: 12px 26px;
     text-decoration: none;
     white-space: nowrap;
     transition: background 0.2s ease;
@@ -133,6 +133,20 @@
     .site-nav a { padding: 0.6rem 0; width: 100%; border-bottom: none; }
     .nav-contact { display: none; }
     .nav-toggle { display: block; }
+  }
+
+  .nav-inquire { display: none; }
+
+  @media (max-width: 860px) {
+    .site-nav a.nav-inquire {
+      display: block;
+      width: auto;
+      margin-top: 0.85rem;
+      padding: 12px 28px;
+      background: var(--warm-dark);
+      color: var(--bg);
+      text-align: center;
+    }
   }
 
   /* ---------- Site footer ---------- */
@@ -433,13 +447,13 @@
     <a class="brand" href="index.html">Blossoms Breeze</a>
     <nav class="site-nav" id="site-nav">
       <a href="index.html">Home</a>
-      <a href="about.html">About</a>
       <a href="portfolio.html">Portfolio</a>
+      <a href="about.html">About</a>
       <a href="services.html">Services</a>
-      <a class="active" href="inquiries.html">Inquiries</a>
       <a href="faqs.html">FAQs</a>
-      <a href="blog.html">Blog</a>
+      <a class="nav-inquire" href="inquiries.html">Inquire</a>
     </nav>
+    <a class="nav-contact" href="inquiries.html">Inquire</a>
     <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
   </div>
 </header>
@@ -447,15 +461,15 @@
 <div class="wrap">
 
   <div class="brand-eyebrow">Blossoms Breeze</div>
-  <h1 class="headline">Tell me about your gathering.</h1>
+  <h1 class="headline">Tell me about your celebration.</h1>
   <div class="rule-sage"></div>
 
   <p class="subhead">
-    Blossoms Breeze designs full table experiences &mdash; florals, candles, linens, and vases &mdash;
-    for dinner parties, milestone celebrations, and intimate gatherings in Northern Virginia.
+    I design flowers for intimate gatherings and celebrations, at home or at a venue, in
+    Northern Virginia. It's fine if you don't have all the answers yet.
   </p>
   <p class="context-note">
-    Fill this in and I'll be in touch within two business days to learn more about your event.
+    Share what you know, and I'll be in touch within two business days.
   </p>
 
   <div class="feature-img">
@@ -467,22 +481,22 @@
   <div class="row">
     <div class="field">
       <label for="fname">First name</label>
-      <input type="text" id="fname" placeholder="Your first name">
+      <input type="text" id="fname" name="fname" placeholder="Your first name">
     </div>
     <div class="field">
       <label for="lname">Last name</label>
-      <input type="text" id="lname" placeholder="Your last name">
+      <input type="text" id="lname" name="lname" placeholder="Your last name">
     </div>
   </div>
 
   <div class="field">
     <label for="email">Email address</label>
-    <input type="email" id="email" placeholder="you@email.com">
+    <input type="email" id="email" name="email" placeholder="you@email.com">
   </div>
 
   <div class="field">
     <label for="phone">Phone <span style="font-weight:300;color:var(--warm-light)">(optional)</span></label>
-    <input type="tel" id="phone" placeholder="(555) 000-0000">
+    <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000">
   </div>
 
   <div class="divider"></div>
@@ -491,103 +505,84 @@
 
   <div class="field">
     <label for="celebrating">What are you celebrating?</label>
-    <input type="text" id="celebrating" placeholder="e.g. dinner party, birthday, anniversary, baby or bridal shower, graduation — or something else entirely">
+    <input type="text" id="celebrating" name="celebrating" placeholder="e.g. a birthday dinner, a baby shower">
   </div>
 
   <div class="row">
     <div class="field">
       <label for="evdate">Event date</label>
-      <input type="date" id="evdate">
-      <div class="hint" style="margin-top:6px;margin-bottom:0;">I like 1&ndash;2 weeks' notice for intimate gatherings, and 3&ndash;4 weeks for larger celebrations, so I have time to source and design thoughtfully.</div>
+      <input type="date" id="evdate" name="evdate">
+      <div class="hint" style="margin-top:6px;margin-bottom:0;">I like 1 to 2 weeks' notice for smaller gatherings, and 3 to 4 weeks for larger celebrations. If yours is sooner, ask me anyway.</div>
     </div>
     <div class="field">
-      <label for="guests">Approximate guest count</label>
-      <select id="guests">
+      <label for="guests">About how many guests?</label>
+      <select id="guests" name="guests">
         <option value="">Select a range</option>
         <option>Under 20</option>
-        <option>20 &ndash; 40</option>
-        <option>40 &ndash; 75</option>
-        <option>75 &ndash; 150</option>
-        <option>150+</option>
+        <option>20 to 40</option>
+        <option>41 to 75</option>
+        <option>76 to 100</option>
+        <option>100+</option>
+        <option>Not sure yet</option>
       </select>
     </div>
   </div>
 
   <div class="field">
-    <label for="location">Where is the event taking place?</label>
-    <div class="hint">City or town, and whether it is at home, a backyard, or a venue.</div>
-    <input type="text" id="location" placeholder="e.g. Aldie, VA at home">
+    <label>Where are you celebrating?</label>
+    <div class="radio-group">
+      <label class="radio-item"><input type="radio" name="place" value="At home"><span>&nbsp;&nbsp;At home, indoors or in the backyard</span></label>
+      <label class="radio-item"><input type="radio" name="place" value="At a venue"><span>&nbsp;&nbsp;At a venue, like a restaurant or party hall</span></label>
+      <label class="radio-item"><input type="radio" name="place" value="Still deciding"><span>&nbsp;&nbsp;Still deciding</span></label>
+    </div>
   </div>
 
   <div class="field">
-    <label>Indoor or outdoor?</label>
-    <div class="radio-group">
-      <label class="radio-item"><input type="radio" name="setting"><span>&nbsp;&nbsp;Indoor</span></label>
-      <label class="radio-item"><input type="radio" name="setting"><span>&nbsp;&nbsp;Outdoor</span></label>
-      <label class="radio-item"><input type="radio" name="setting"><span>&nbsp;&nbsp;Both, or still deciding</span></label>
-    </div>
+    <label for="location">City or town</label>
+    <input type="text" id="location" name="location" placeholder="e.g. Aldie, VA">
   </div>
 
   <div class="divider"></div>
 
-  <div class="section-title">Your vision</div>
+  <div class="section-title">Your flowers</div>
 
   <div class="field">
-    <label for="vision">How do you want the space to feel?</label>
-    <div class="hint">A mood, a colour palette, a word, a season. Anything that gives me a sense of what you are imagining.</div>
-    <textarea id="vision" placeholder="e.g. Warm and lush, like a late summer garden. Soft greens, cream, terracotta. Relaxed but beautiful, nothing stiff."></textarea>
-  </div>
-
-  <div class="field">
-    <label>What floral elements are you thinking about?</label>
-    <div class="hint">Select all that feel right. We will refine this together.</div>
-    <div class="check-group">
-      <label class="check-item"><input type="checkbox"><span>&nbsp;&nbsp;Dining table centrepiece(s)</span></label>
-      <label class="check-item"><input type="checkbox"><span>&nbsp;&nbsp;Welcome arrangement or statement focal piece</span></label>
-      <label class="check-item"><input type="checkbox"><span>&nbsp;&nbsp;Cake or dessert table design</span></label>
-      <label class="check-item"><input type="checkbox"><span>&nbsp;&nbsp;I would love your guidance on what would work best</span></label>
-    </div>
-  </div>
-
-  <div class="field">
-    <label>Florals only, or the full table experience?</label>
-    <div class="hint">Florals only means beautiful arrangements for your table. The full table experience adds linens, napkins, and candles, so the whole table is designed as one.</div>
+    <label>What's your budget for the flowers?</label>
+    <div class="hint">Delivery and setup are an added cost, and I'll include them in your quote.</div>
     <div class="radio-group">
-      <label class="radio-item"><input type="radio" name="offering"><span>&nbsp;&nbsp;Florals for the table</span></label>
-      <label class="radio-item"><input type="radio" name="offering"><span>&nbsp;&nbsp;The full table experience &mdash; linens, napkins, and candles</span></label>
-      <label class="radio-item"><input type="radio" name="offering"><span>&nbsp;&nbsp;Not sure yet. I am open to guidance.</span></label>
+      <label class="radio-item"><input type="radio" name="budget" value="$400 to $800"><span>&nbsp;&nbsp;$400 to $800</span></label>
+      <label class="radio-item"><input type="radio" name="budget" value="$800 to $2,000"><span>&nbsp;&nbsp;$800 to $2,000</span></label>
+      <label class="radio-item"><input type="radio" name="budget" value="$2,000 to $6,000"><span>&nbsp;&nbsp;$2,000 to $6,000</span></label>
+      <label class="radio-item"><input type="radio" name="budget" value="$6,000+"><span>&nbsp;&nbsp;$6,000+</span></label>
+      <label class="radio-item"><input type="radio" name="budget" value="Not sure yet"><span>&nbsp;&nbsp;Not sure yet, I'd love some guidance</span></label>
     </div>
   </div>
 
-  <div class="divider"></div>
-
-  <div class="section-title">Investment</div>
-
   <div class="field">
-    <label>Do you have a budget range in mind?</label>
-    <div class="hint">This helps me design something beautiful within your range and have an honest conversation if we need to.</div>
+    <label>Would you like to add table styling?</label>
     <div class="radio-group">
-      <label class="radio-item"><input type="radio" name="budget"><span>&nbsp;&nbsp;$400 &ndash; $800</span></label>
-      <label class="radio-item"><input type="radio" name="budget"><span>&nbsp;&nbsp;$800 &ndash; $2,500</span></label>
-      <label class="radio-item"><input type="radio" name="budget"><span>&nbsp;&nbsp;$2,500+</span></label>
-      <label class="radio-item"><input type="radio" name="budget"><span>&nbsp;&nbsp;Not sure yet. I am open to guidance.</span></label>
+      <label class="radio-item"><input type="radio" name="styling" value="Just the flowers"><span>&nbsp;&nbsp;Just the flowers, please</span></label>
+      <label class="radio-item"><input type="radio" name="styling" value="Candles, lamps, and napkins"><span>&nbsp;&nbsp;Candles, mini lamps, and napkins</span></label>
+      <label class="radio-item"><input type="radio" name="styling" value="Full table setup"><span>&nbsp;&nbsp;The full table setup, with linens and tableware</span></label>
+      <label class="radio-item"><input type="radio" name="styling" value="Not sure yet"><span>&nbsp;&nbsp;Not sure yet</span></label>
     </div>
   </div>
 
-  <div class="divider"></div>
-
   <div class="field">
-    <label for="other">Anything else I should know?</label>
-    <textarea id="other" placeholder="Any other details, questions, or things that matter to you about this event..." style="min-height:70px;"></textarea>
+    <label for="other">Anything else you'd like me to know?</label>
+    <div class="hint">Colors you love, a flower you've always wanted, ideas you've been saving, or any questions for me.</div>
+    <textarea id="other" name="other"></textarea>
   </div>
 
   <div class="field">
     <label for="referral">How did you find Blossoms Breeze?</label>
-    <select id="referral">
+    <select id="referral" name="referral">
       <option value="">Select one</option>
       <option>Instagram</option>
-      <option>A friend or family referral</option>
+      <option>Pinterest</option>
+      <option>Facebook</option>
       <option>Google search</option>
+      <option>A friend or family member</option>
       <option>I've worked with you before</option>
       <option>Other</option>
     </select>
@@ -602,12 +597,12 @@
   </div>
 
   <div class="confirm-box" id="confirm">
-    <div class="conf-head">Thank you. I cannot wait to hear more.</div>
+    <div class="conf-head">Thank you. I can't wait to hear more.</div>
     <p>
-      Your inquiry has arrived safely. I will be in touch within two business days
-      to learn more about your event and talk through next steps.
+      I'll be in touch within two business days to learn more about your event and talk
+      through next steps.
     </p>
-    <p class="sig">&mdash; Blossoms Breeze</p>
+    <p class="sig">Saritha, Blossoms Breeze</p>
   </div>
 
 </div>
@@ -649,9 +644,6 @@ async function handleSubmit() {
     const el = document.querySelector(`input[name="${name}"]:checked`);
     return el ? el.parentElement.querySelector('span').textContent.trim() : '';
   };
-  const floralElements = Array.from(document.querySelectorAll('.check-item input[type="checkbox"]:checked'))
-    .map(cb => cb.parentElement.querySelector('span').textContent.trim())
-    .join('; ');
 
   const payload = {
     access_key: WEB3FORMS_ACCESS_KEY,
@@ -665,12 +657,10 @@ async function handleSubmit() {
     'Celebrating': document.getElementById('celebrating').value.trim(),
     'Event date': document.getElementById('evdate').value,
     'Guest count': document.getElementById('guests').value,
-    'Location': document.getElementById('location').value.trim(),
-    'Indoor / outdoor': getRadio('setting'),
-    'Vision for the space': document.getElementById('vision').value.trim(),
-    'Floral elements': floralElements,
-    'Florals only or full table experience': getRadio('offering'),
-    'Budget range': getRadio('budget'),
+    'At home or at a venue': getRadio('place'),
+    'City or town': document.getElementById('location').value.trim(),
+    'Budget for the flowers': getRadio('budget'),
+    'Table styling': getRadio('styling'),
     'Anything else': document.getElementById('other').value.trim(),
     'How they found Blossoms Breeze': document.getElementById('referral').value,
   };

@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Blossoms Breeze · Floral &amp; Table Design, Northern Virginia</title>
-<meta name="description" content="Foam-free, seasonal floral and full table design for dinner parties, milestones, and intimate gatherings in Aldie and Northern Virginia.">
+<title>Blossoms Breeze · Florals for Intimate Gatherings, Northern Virginia</title>
+<meta name="description" content="Fresh, seasonal flowers for dinner parties, birthdays, showers, and celebrations at home or at a venue in Northern Virginia. Floral designs from $400.">
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap');
 
@@ -93,13 +93,13 @@
 
   .nav-contact {
     font-family: 'Jost', sans-serif;
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 500;
-    letter-spacing: 0.12em;
+    letter-spacing: 0.14em;
     text-transform: uppercase;
     color: var(--bg);
     background: var(--warm-dark);
-    padding: 10px 20px;
+    padding: 12px 26px;
     text-decoration: none;
     white-space: nowrap;
     transition: background 0.2s ease;
@@ -135,6 +135,20 @@
     .site-nav a { padding: 0.6rem 0; width: 100%; border-bottom: none; }
     .nav-contact { display: none; }
     .nav-toggle { display: block; }
+  }
+
+  .nav-inquire { display: none; }
+
+  @media (max-width: 860px) {
+    .site-nav a.nav-inquire {
+      display: block;
+      width: auto;
+      margin-top: 0.85rem;
+      padding: 12px 28px;
+      background: var(--warm-dark);
+      color: var(--bg);
+      text-align: center;
+    }
   }
 
   /* ---------- Site footer ---------- */
@@ -213,21 +227,69 @@
     display: block;
   }
 
-  .hero-photo {
-    width: 100%;
-    aspect-ratio: 16 / 7;
+  /* ---------- Full-bleed hero ---------- */
+
+  .hero {
+    position: relative;
     overflow: hidden;
+    background: var(--bg);
   }
 
-  .hero-photo img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
+  .hero-img {
     display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: 50% 45%;
   }
 
-  @media (max-width: 700px) {
-    .hero-photo { aspect-ratio: 4 / 5; }
+  .hero-copy {
+    padding: 2.5rem 1.5rem 2rem;
+    text-align: center;
+  }
+
+  .hero-copy .hero-headline { margin-bottom: 1.5rem; }
+
+  .cta-lg {
+    font-size: 13px;
+    padding: 16px 34px;
+  }
+
+  @media (min-width: 701px) {
+    .hero {
+      height: clamp(520px, calc(100svh - 100px), 860px);
+    }
+
+    .hero-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      aspect-ratio: auto;
+      object-position: 50% 18%;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background: linear-gradient(90deg, rgba(222, 217, 209, 0.8) 0%, rgba(222, 217, 209, 0) 46%);
+      pointer-events: none;
+    }
+
+    .hero-copy {
+      position: relative;
+      z-index: 2;
+      max-width: min(480px, 40%);
+      padding: clamp(2rem, 4vw, 3.5rem) clamp(1.5rem, 5vw, 4rem);
+      text-align: left;
+    }
+
+    .hero-copy .hero-headline {
+      font-size: clamp(28px, 3vw, 42px);
+    }
   }
 
   /* ---------- Hero ---------- */
@@ -383,6 +445,7 @@
     margin-bottom: 0.6rem;
   }
 
+  .door h2.door-title,
   .door h3 {
     font-family: 'Cormorant Garamond', serif;
     font-weight: 500;
@@ -625,83 +688,135 @@
     <a class="brand" href="index.html">Blossoms Breeze</a>
     <nav class="site-nav" id="site-nav">
       <a class="active" href="index.html">Home</a>
-      <a href="about.html">About</a>
       <a href="portfolio.html">Portfolio</a>
+      <a href="about.html">About</a>
       <a href="services.html">Services</a>
-      <a href="inquiries.html">Inquiries</a>
       <a href="faqs.html">FAQs</a>
-      <a href="blog.html">Blog</a>
+      <a class="nav-inquire" href="inquiries.html">Inquire</a>
     </nav>
+    <a class="nav-contact" href="inquiries.html">Inquire</a>
     <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
   </div>
 </header>
 
-<div class="hero-photo">
-  <img src="assets/portfolio/bloom-30.jpg" alt="A table styled with a blush and cream floral arrangement, flanked by two smaller vases." loading="eager">
-</div>
+<section class="hero">
+  <div class="hero-copy">
+    <div class="eyebrow">Blossoms Breeze &nbsp;&middot;&nbsp; Aldie, Northern Virginia</div>
+    <h1 class="hero-headline">Flowers for your intimate gatherings and celebrations in Northern Virginia.</h1>
+    <a class="cta-link cta-lg" href="inquiries.html">Tell me about your event</a>
+  </div>
+  <img class="hero-img" src="assets/portfolio/bloom-33.jpg" alt="A pastel floral centerpiece of white roses, blush ranunculus, and carnations on a table set with butter-yellow napkins." loading="eager" fetchpriority="high">
+</section>
 
 <div class="page">
 
-  <!-- ================= HERO ================= -->
-  <div class="eyebrow">Blossoms Breeze &nbsp;&middot;&nbsp; Aldie, Northern Virginia</div>
+  <!-- ================= WELCOME ================= -->
   <p class="welcome-line">So glad you're here. Come on in, I'd love to hear what you're celebrating.</p>
-  <h1 class="hero-headline">Flowers, styled for your table, your gathering, your moment.</h1>
   <p class="hero-sub">
-    Full table styling: florals, linens, and candles, composed as one, for dinner parties,
-    milestones, and the gatherings that deserve to feel considered. A small, woman-owned
-    studio taking on a limited number of clients each season, so every one of them gets my
-    full attention.
+    You've been saving ideas for this one. Maybe it's a birthday dinner at home with your
+    favorite people, or a celebration you've looked forward to all year. You want it to feel
+    special from the minute everyone arrives. That's where I come in. I'll design the
+    flowers, bring them to you, and set them up. You'll have plenty to do that day, but the
+    flowers won't be one of them, and I want you to be as wowed as your guests.
   </p>
   <div class="hero-ctas">
     <a class="cta-link" href="inquiries.html">Tell me about your event</a>
-    <a class="cta-ghost" href="services.html">See how it works</a>
+    <a class="cta-ghost" href="services.html">See services and pricing</a>
   </div>
 
-  <!-- ================= TWO DOORS ================= -->
-  <div class="reveal">
-    <p class="doors-head">However you found your way here, there's a door that fits.</p>
+  <div class="divider"></div>
+
+  <!-- ================= INTRO ================= -->
+  <div class="intro-copy reveal">
+    <div class="section-title">How I design</div>
+    <p>
+      I start with one statement arrangement. It might sit on your welcome table, your
+      buffet, or your grazing table, and it's the piece people notice first. Smaller
+      arrangements then carry the same flowers and colors out to the tables where your
+      guests are sitting.
+    </p>
+    <p>
+      You don't need to know flower names or have a plan. Tell me what you're celebrating
+      and where, and we'll work out the rest together.
+    </p>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ================= TWO DOORS: HOME OR VENUE ================= -->
+  <div id="pricing" class="reveal">
+    <div class="section-title">Where to begin</div>
+    <p class="doors-head" style="margin-top: 0;">Where are you celebrating?</p>
 
     <div class="doors">
       <div class="door">
-        <div class="door-label">If you just want flowers</div>
-        <h3>Florals for the table</h3>
+        <div class="door-label">At home</div>
+        <h2 class="door-title">First Bloom</h2>
         <p>
-          Low, open centerpieces that spark conversation instead of blocking it, plus one
-          statement piece for your buffet or dessert table. This is where most Blossoms
-          Breeze clients begin, and it's genuinely enough of a reason to reach out.
+          For a dinner party, a birthday, a shower, or a bigger party in the backyard. It
+          starts with one statement arrangement and two or three smaller ones, and we can add
+          more if you have more areas to cover. You enjoy the flowers for 5 to 7 days, then
+          I come back for the vases.
         </p>
+        <div class="offer-price">Floral design from <span>$400</span></div>
+        <p>Delivery and setup are additional, starting at $35 within 15 miles of Aldie.</p>
+        <a class="offer-link" href="services.html#first-bloom">See what's included</a>
       </div>
       <div class="door">
-        <div class="door-label">If you want the table styled, too</div>
-        <h3>The full table styling</h3>
+        <div class="door-label">At a venue</div>
+        <h2 class="door-title">In Full Bloom</h2>
         <p>
-          Taper candles, linens, and napkins woven in alongside the florals, so the whole
-          table reads as one composed moment instead of flowers plus décor. Available as an
-          upgrade whenever you're ready for it.
+          For a restaurant, a party hall, or anywhere you're going just to celebrate. You'll
+          have several statement pieces, like the entryway, cake table, or bar, plus a mix of
+          centerpieces and bud vases on the guest tables. Afterward, gently used flowers are
+          donated to local senior centers.
         </p>
+        <div class="offer-price">Floral design from <span>$2,000</span></div>
+        <p>Delivery, setup, and takedown are additional, quoted together based on location and size.</p>
+        <a class="offer-link" href="services.html#in-full-bloom">See what's included</a>
       </div>
     </div>
 
-    <p class="doors-note">Start with the florals. Add the table styling when it feels right. Nothing has to be decided today.</p>
+    <p class="doors-note">Not sure which one fits? Tell me about your event and I'll help you decide.</p>
   </div>
 
   <div class="feature-img reveal" style="aspect-ratio: 21 / 9;">
     <img src="assets/portfolio/bloom-27.jpg" alt="A long candlelit table styled with pink peony, astilbe, and white rose arrangements." loading="lazy">
   </div>
 
+  <!-- ================= TABLE STYLING ADD-ON ================= -->
+  <div class="reveal">
+    <div class="section-title">If you'd like to add more</div>
+    <div class="offer-cards">
+      <div class="offer-card">
+        <div class="offer-eyebrow">Available at home or at a venue</div>
+        <h3>Table styling</h3>
+        <p>
+          Flowers on their own are plenty. If you'd like more, I can add candles, mini table
+          lamps, and cotton or linen napkins in colors that go with your flowers. I can also
+          arrange a full table setup, with linens and tableware from my vendor partners.
+        </p>
+        <div class="offer-price">Priced per table and per guest in your quote</div>
+        <a class="offer-link" href="services.html#table-styling">See table styling</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
   <!-- ================= HIGHLIGHTS ================= -->
-  <div class="highlights reveal" style="margin-top: 3.25rem;">
+  <div class="highlights reveal">
     <div class="highlight">
       <div class="h-head">Foam-free, always</div>
-      <div class="h-body">Chicken wire and kenzans, better for the earth and better for the look.</div>
+      <div class="h-body">I use chicken wire and kenzans to hold the stems. It's better for the earth, and the flowers look more natural.</div>
     </div>
     <div class="highlight">
       <div class="h-head">Seasonal &amp; local</div>
       <div class="h-body">I work with what's blooming, sourced close to home whenever I can.</div>
     </div>
     <div class="highlight">
-      <div class="h-head">Start to finish</div>
-      <div class="h-body">Delivery, setup, and pickup handled, so you get to be a guest, too.</div>
+      <div class="h-head">A small studio</div>
+      <div class="h-body">Woman-owned, with a limited number of clients each season, so you get my full attention.</div>
     </div>
   </div>
 
@@ -712,7 +827,7 @@
     <div class="section-title">Recent work</div>
     <p class="portfolio-body">
       The portfolio is still growing, one season at a time, but there's enough here to get
-      a real feel for how I work.
+      a real feel for my work.
     </p>
     <div class="portfolio-strip">
       <a href="portfolio.html"><img src="assets/portfolio/bloom-25.jpg" alt="A white and blush floral arrangement on a table with fresh melon." loading="lazy"></a>
@@ -720,10 +835,19 @@
       <a href="portfolio.html"><img src="assets/portfolio/bloom-46.jpg" alt="A pink rose, ranunculus, and blue muscari arrangement in a ribbed white vase." loading="lazy"></a>
     </div>
     <div class="portfolio-ctas">
-      <a class="cta-link" href="portfolio.html">View the portfolio</a>
+      <a class="cta-link" href="portfolio.html">See more images like these</a>
       <a class="cta-ghost" href="faqs.html">Questions? Read the FAQ</a>
     </div>
   </div>
+
+  <!-- TESTIMONIALS: add a real client quote here when you have one, e.g.
+  <div class="divider"></div>
+  <div class="reveal">
+    <div class="section-title">Kind words</div>
+    <p class="testimonial">"Quote from a client."</p>
+    <div class="testimonial-by">First name, event</div>
+  </div>
+  -->
 
   <div class="divider"></div>
 
@@ -738,8 +862,8 @@
   <!-- ================= CLOSE ================= -->
   <div class="close reveal">
     <p>
-      If you're planning something, big or small, a dinner for six or a party for eighty,
-      I'd love to hear about it.
+      Whether it's a quiet dinner at home or a party for 100 or more, I'd love to hear
+      about it.
     </p>
     <a class="cta-link" href="inquiries.html">Tell me about your event</a>
     <div class="sig">Saritha, Blossoms Breeze</div>

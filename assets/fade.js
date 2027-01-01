@@ -12,14 +12,7 @@
         }
       });
     }, { threshold: 0.12 });
-    els.forEach(function (el) {
-      // stagger gallery photos slightly so they ripple in
-      if (el.parentElement && el.parentElement.id === 'gallery-grid') {
-        var idx = Array.prototype.indexOf.call(el.parentElement.children, el);
-        el.style.transitionDelay = ((idx % 4) * 70) + 'ms';
-      }
-      io.observe(el);
-    });
+    els.forEach(function (el) { io.observe(el); });
   } else {
     els.forEach(function (el) { el.classList.add('in-view'); });
   }

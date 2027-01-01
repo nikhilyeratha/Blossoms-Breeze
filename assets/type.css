@@ -1,0 +1,152 @@
+/* One type scale for the whole site. Change a size here and it changes
+   on every page. Loaded after each page's own styles. */
+
+:root {
+  --t-label: clamp(13px, 10px + 0.25vw, 16px);                    /* small uppercase labels */
+  --t-ui:    clamp(14px, 10px + 0.35vw, 18px);                    /* menu and buttons */
+  --t-small: clamp(15px, 11px + 0.35vw, 19px);                    /* hints, notes, footer */
+  --t-body:  clamp(17px, 12.5px + 0.45vw, 22px);                    /* paragraphs and form fields */
+  --t-accent: clamp(21px, 15px + 0.45vw, 26px);                    /* italic serif lines */
+  --t-h3:    clamp(24px, 18px + 0.45vw, 30px);
+  --t-h2:    clamp(32px, 24px + 0.6vw, 40px);
+  --t-h1:    clamp(34px, 24px + 1.7vw, 60px);
+
+  /* darker grays so pale text is easier to read */
+  --warm-mid:   #534E49;
+  --warm-light: #746E67;
+}
+
+body { font-weight: 400; line-height: 1.7; }
+
+/* ---------- Headings ---------- */
+
+h1.hero-headline,
+h1.headline,
+h1.page-headline,
+h1.eyebrow {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-weight: 500;
+  font-size: var(--t-h1);
+  line-height: 1.25;
+  letter-spacing: normal;
+  text-transform: none;
+  color: var(--warm-dark);
+}
+
+.offering h2,
+.faq > h2,
+.chapter h2,
+.confirm-box .conf-head { font-size: var(--t-h2); line-height: 1.3; }
+
+.door h2.door-title,
+.door h3,
+.rung-price .price-value,
+.footer-name { font-size: var(--t-h3); }
+
+/* ---------- Body text ---------- */
+
+.hero-sub,
+.intro p,
+.intro-copy p,
+.page-sub,
+.chapter p,
+.door p,
+.offering-intro,
+.rung-body,
+.rung-title,
+.highlight .h-body,
+.value-item .value-body,
+.good-to-know p,
+.faq details p,
+.close p,
+.confirm-box p,
+.check-item span,
+.radio-item span,
+.field label,
+.field input[type="text"],
+.field input[type="email"],
+.field input[type="tel"],
+.field input[type="date"],
+.field select,
+.field textarea {
+  font-size: var(--t-body);
+  font-weight: 400;
+}
+
+.highlight .h-head,
+.value-item .value-head { font-size: 19px; font-weight: 500; }
+
+/* ---------- Italic serif accents ---------- */
+
+.welcome-line,
+.doors-head,
+.doors-note,
+.offering-sub,
+.range-note,
+.subhead,
+.pull-quote p,
+.insta a,
+.faq summary,
+.sig,
+.confirm-box .sig,
+.page-sig { font-size: var(--t-accent); }
+
+/* ---------- Small text ---------- */
+
+.context-note,
+.field .hint,
+.submit-note,
+.offer-price,
+.rung-price .price-tag,
+.footer-brand p,
+.footer-links a { font-size: var(--t-small); }
+
+.offer-price span { font-size: var(--t-accent); }
+
+.eyebrow,
+.brand-eyebrow,
+.section-title,
+.door-label,
+.offering-eyebrow,
+.rung-label,
+.chapter-label,
+.good-to-know .label,
+.insta .insta-eyebrow,
+.footer-label {
+  font-size: var(--t-label);
+  letter-spacing: 0.16em;
+}
+
+/* ---------- Menu and buttons ---------- */
+
+.site-nav a,
+.nav-contact,
+.cta-link,
+.cta-ghost,
+.cta-lg,
+.offer-link,
+.submit-btn { font-size: var(--t-ui); }
+
+/* ---------- Home hero: sized to stay on the empty part of the photo ---------- */
+
+.hero-copy h1.hero-headline { font-size: clamp(32px, 3vw, 44px); }
+
+/* ---------- Layout adjustments for the larger text ---------- */
+
+@media (min-width: 861px) and (max-width: 1100px) {
+  .brand { font-size: 28px; }
+  .site-nav { gap: 1.25rem; }
+  .site-nav a { letter-spacing: 0.08em; }
+  .nav-contact { padding: 11px 18px; }
+}
+
+@media (max-width: 640px) {
+  .highlights { grid-template-columns: 1fr; }
+  .highlight { border-left: none; border-top: 1px solid var(--rule); }
+  .highlight:first-child { border-top: none; }
+}
+
+/* keep the hero label and button on one line each */
+.hero-copy .eyebrow { letter-spacing: 0.08em; }
+.hero-copy .cta-lg { letter-spacing: 0.08em; padding: 15px 22px; }

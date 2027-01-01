@@ -248,28 +248,27 @@
   /* ---------- Gallery ---------- */
 
   .gallery-wrap {
-    max-width: 1320px;
+    max-width: 1000px;
     margin: 0 auto;
     padding: 0 1.25rem 5rem;
   }
 
-  /* Justified-rows gallery: every photo keeps its own natural
-     proportions (no cropping). Row height is computed in JS so each
-     row's images pack edge to edge and fill the width exactly.
-     Hero/table-scape rows use a taller target height than the
-     detail/arrangement rows, so the collage reads varied, not gridded. */
+  /* One large photo per row. --r is each photo's width / height; tall
+     photos are narrowed so they still fit on screen. */
 
   .gallery-grid {
     display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
+    flex-direction: column;
+    align-items: center;
+    gap: 2.5rem;
   }
 
   .gallery-grid a {
     display: block;
     overflow: hidden;
     background: var(--cream);
-    flex-grow: 0;
+    width: min(100%, calc(90vh * var(--r)));
+    aspect-ratio: var(--r);
   }
 
   .gallery-grid img {
@@ -283,9 +282,7 @@
   .gallery-grid a:hover img { transform: scale(1.03); }
 
   @media (max-width: 640px) {
-    .gallery-grid { flex-direction: column; gap: 12px; }
-    .gallery-grid a { width: 100% !important; height: auto !important; }
-    .gallery-grid img { height: auto; }
+    .gallery-grid { gap: 1rem; }
   }
 
   /* ---------- Close / CTA ---------- */
@@ -318,8 +315,6 @@
 
   .cta-link:hover { background: var(--sage); }
 
-  .cta-top { margin-top: 1.75rem; }
-
   .sig {
     font-family: 'Cormorant Garamond', serif;
     font-style: italic;
@@ -328,6 +323,7 @@
     margin-top: 2rem;
   }
 </style>
+<link rel="stylesheet" href="assets/type.css">
 <script>document.documentElement.className += ' js';</script>
 <link rel="stylesheet" href="assets/fade.css">
 </head>
@@ -341,7 +337,6 @@
       <a class="active" href="portfolio.html">Portfolio</a>
       <a href="about.html">About</a>
       <a href="services.html">Services</a>
-      <a href="faqs.html">FAQs</a>
       <a class="nav-inquire" href="inquiries.html">Inquire</a>
     </nav>
     <a class="nav-contact" href="inquiries.html">Inquire</a>
@@ -357,35 +352,34 @@
     at a time.
   </p>
   <div class="rule-sage"></div>
-  <a class="cta-link cta-top" href="inquiries.html">Tell me about your event</a>
 </div>
 
 <div class="gallery-wrap">
   <div class="gallery-grid" id="gallery-grid">
-    <a class="fade-up" data-ratio="1.782" data-h="420" href="assets/portfolio/bloom-42.jpg" target="_blank"><img src="assets/portfolio/bloom-42.jpg" alt="Blue and white vases with coral floral arrangements on an outdoor table." loading="lazy"></a>
-    <a class="fade-up" data-ratio="0.626" data-h="420" href="assets/portfolio/bloom-18.jpg" target="_blank"><img src="assets/portfolio/bloom-18.jpg" alt="A blush pastel table setting with candlelight." loading="lazy"></a>
-    <a class="fade-up" data-ratio="1.427" data-h="420" href="assets/portfolio/bloom-38.jpg" target="_blank"><img src="assets/portfolio/bloom-38.jpg" alt="A bouquet of blue cornflowers and bupleurum." loading="lazy"></a>
-    <a class="fade-up" data-ratio="0.831" data-h="420" href="assets/portfolio/bloom-09.jpg" target="_blank"><img src="assets/portfolio/bloom-09.jpg" alt="A tall purple iris, salvia, and ranunculus arrangement on a marble stand." loading="lazy"></a>
-    <a class="fade-up" data-ratio="0.646" data-h="420" href="assets/portfolio/bloom-28.jpg" target="_blank"><img src="assets/portfolio/bloom-28.jpg" alt="A pink, white, and yellow floral table setting." loading="lazy"></a>
-    <a class="fade-up" data-ratio="0.788" data-h="420" href="assets/portfolio/bloom-43.jpg" target="_blank"><img src="assets/portfolio/bloom-43.jpg" alt="A pink and purple candlelit table setting." loading="lazy"></a>
+    <a class="fade-up" style="--r: 1.782" href="assets/portfolio/bloom-42.jpg" target="_blank"><img src="assets/portfolio/bloom-42.jpg" alt="Blue and white vases with coral floral arrangements on an outdoor table." loading="lazy"></a>
+    <a class="fade-up" style="--r: 0.626" href="assets/portfolio/bloom-18.jpg" target="_blank"><img src="assets/portfolio/bloom-18.jpg" alt="A blush pastel table setting with candlelight." loading="lazy"></a>
+    <a class="fade-up" style="--r: 1.427" href="assets/portfolio/bloom-38.jpg" target="_blank"><img src="assets/portfolio/bloom-38.jpg" alt="A bouquet of blue cornflowers and bupleurum." loading="lazy"></a>
+    <a class="fade-up" style="--r: 0.831" href="assets/portfolio/bloom-09.jpg" target="_blank"><img src="assets/portfolio/bloom-09.jpg" alt="A tall purple iris, salvia, and ranunculus arrangement on a marble stand." loading="lazy"></a>
+    <a class="fade-up" style="--r: 0.646" href="assets/portfolio/bloom-28.jpg" target="_blank"><img src="assets/portfolio/bloom-28.jpg" alt="A pink, white, and yellow floral table setting." loading="lazy"></a>
+    <a class="fade-up" style="--r: 0.788" href="assets/portfolio/bloom-43.jpg" target="_blank"><img src="assets/portfolio/bloom-43.jpg" alt="A pink and purple candlelit table setting." loading="lazy"></a>
 
-    <a class="fade-up" data-ratio="1.5" data-h="210" href="assets/portfolio/bloom-02.jpg" target="_blank"><img src="assets/portfolio/bloom-02.jpg" alt="A close-up of a pastel rose and ranunculus arrangement." loading="lazy"></a>
-    <a class="fade-up" data-ratio="1.06" data-h="210" href="assets/portfolio/bloom-26.jpg" target="_blank"><img src="assets/portfolio/bloom-26.jpg" alt="A close-up of white daisies and snapdragons." loading="lazy"></a>
-    <a class="fade-up" data-ratio="1.25" data-h="210" href="assets/portfolio/bloom-04.jpg" target="_blank"><img src="assets/portfolio/bloom-04.jpg" alt="A red and blue floral arrangement on a windowsill." loading="lazy"></a>
-    <a class="fade-up" data-ratio="1.782" data-h="210" href="assets/portfolio/bloom-11.jpg" target="_blank"><img src="assets/portfolio/bloom-11.jpg" alt="A close-up of a purple iris and salvia." loading="lazy"></a>
-    <a class="fade-up" data-ratio="0.727" data-h="210" href="assets/portfolio/bloom-50.jpg" target="_blank"><img src="assets/portfolio/bloom-50.jpg" alt="A purple clematis and salvia arrangement in a scalloped bowl." loading="lazy"></a>
+    <a class="fade-up" style="--r: 1.5" href="assets/portfolio/bloom-02.jpg" target="_blank"><img src="assets/portfolio/bloom-02.jpg" alt="A close-up of a pastel rose and ranunculus arrangement." loading="lazy"></a>
+    <a class="fade-up" style="--r: 1.06" href="assets/portfolio/bloom-26.jpg" target="_blank"><img src="assets/portfolio/bloom-26.jpg" alt="A close-up of white daisies and snapdragons." loading="lazy"></a>
+    <a class="fade-up" style="--r: 1.25" href="assets/portfolio/bloom-04.jpg" target="_blank"><img src="assets/portfolio/bloom-04.jpg" alt="A red and blue floral arrangement on a windowsill." loading="lazy"></a>
+    <a class="fade-up" style="--r: 1.782" href="assets/portfolio/bloom-11.jpg" target="_blank"><img src="assets/portfolio/bloom-11.jpg" alt="A close-up of a purple iris and salvia." loading="lazy"></a>
+    <a class="fade-up" style="--r: 0.727" href="assets/portfolio/bloom-50.jpg" target="_blank"><img src="assets/portfolio/bloom-50.jpg" alt="A purple clematis and salvia arrangement in a scalloped bowl." loading="lazy"></a>
 
-    <a class="fade-up" data-ratio="0.599" data-h="420" href="assets/portfolio/bloom-32.jpg" target="_blank"><img src="assets/portfolio/bloom-32.jpg" alt="A white, pink, and yellow floral table setting." loading="lazy"></a>
-    <a class="fade-up" data-ratio="0.599" data-h="420" href="assets/portfolio/bloom-51.jpg" target="_blank"><img src="assets/portfolio/bloom-51.jpg" alt="A peach and pink rose arrangement." loading="lazy"></a>
-    <a class="fade-up" data-ratio="0.561" data-h="420" href="assets/portfolio/bloom-25.jpg" target="_blank"><img src="assets/portfolio/bloom-25.jpg" alt="A white and blush floral arrangement on a table with fresh melon." loading="lazy"></a>
-    <a class="fade-up" data-ratio="0.792" data-h="420" href="assets/portfolio/bloom-49.jpg" target="_blank"><img src="assets/portfolio/bloom-49.jpg" alt="A pink peony and lavender bellflower arrangement." loading="lazy"></a>
-    <a class="fade-up" data-ratio="0.772" data-h="420" href="assets/portfolio/bloom-23.jpg" target="_blank"><img src="assets/portfolio/bloom-23.jpg" alt="A pink and white floral arrangement styled on a table." loading="lazy"></a>
-    <a class="fade-up" data-ratio="0.561" data-h="420" href="assets/portfolio/bloom-29.jpg" target="_blank"><img src="assets/portfolio/bloom-29.jpg" alt="A top-down view of a white and pink floral table setting." loading="lazy"></a>
+    <a class="fade-up" style="--r: 0.599" href="assets/portfolio/bloom-32.jpg" target="_blank"><img src="assets/portfolio/bloom-32.jpg" alt="A white, pink, and yellow floral table setting." loading="lazy"></a>
+    <a class="fade-up" style="--r: 0.599" href="assets/portfolio/bloom-51.jpg" target="_blank"><img src="assets/portfolio/bloom-51.jpg" alt="A peach and pink rose arrangement." loading="lazy"></a>
+    <a class="fade-up" style="--r: 0.561" href="assets/portfolio/bloom-25.jpg" target="_blank"><img src="assets/portfolio/bloom-25.jpg" alt="A white and blush floral arrangement on a table with fresh melon." loading="lazy"></a>
+    <a class="fade-up" style="--r: 0.792" href="assets/portfolio/bloom-49.jpg" target="_blank"><img src="assets/portfolio/bloom-49.jpg" alt="A pink peony and lavender bellflower arrangement." loading="lazy"></a>
+    <a class="fade-up" style="--r: 0.772" href="assets/portfolio/bloom-23.jpg" target="_blank"><img src="assets/portfolio/bloom-23.jpg" alt="A pink and white floral arrangement styled on a table." loading="lazy"></a>
+    <a class="fade-up" style="--r: 0.561" href="assets/portfolio/bloom-29.jpg" target="_blank"><img src="assets/portfolio/bloom-29.jpg" alt="A top-down view of a white and pink floral table setting." loading="lazy"></a>
 
-    <a class="fade-up" data-ratio="0.561" data-h="210" href="assets/portfolio/bloom-13.jpg" target="_blank"><img src="assets/portfolio/bloom-13.jpg" alt="A pink peony and purple bellflower arrangement in a bottle vase." loading="lazy"></a>
-    <a class="fade-up" data-ratio="1.923" data-h="210" href="assets/portfolio/bloom-34.jpg" target="_blank"><img src="assets/portfolio/bloom-34.jpg" alt="A close-up of white daisies." loading="lazy"></a>
-    <a class="fade-up" data-ratio="0.561" data-h="210" href="assets/portfolio/bloom-16.jpg" target="_blank"><img src="assets/portfolio/bloom-16.jpg" alt="A pink peony arrangement in a white urn." loading="lazy"></a>
-    <a class="fade-up" data-ratio="0.657" data-h="210" href="assets/portfolio/bloom-52.jpg" target="_blank"><img src="assets/portfolio/bloom-52.jpg" alt="A red ranunculus and white daisy arrangement." loading="lazy"></a>
+    <a class="fade-up" style="--r: 0.561" href="assets/portfolio/bloom-13.jpg" target="_blank"><img src="assets/portfolio/bloom-13.jpg" alt="A pink peony and purple bellflower arrangement in a bottle vase." loading="lazy"></a>
+    <a class="fade-up" style="--r: 1.923" href="assets/portfolio/bloom-34.jpg" target="_blank"><img src="assets/portfolio/bloom-34.jpg" alt="A close-up of white daisies." loading="lazy"></a>
+    <a class="fade-up" style="--r: 0.561" href="assets/portfolio/bloom-16.jpg" target="_blank"><img src="assets/portfolio/bloom-16.jpg" alt="A pink peony arrangement in a white urn." loading="lazy"></a>
+    <a class="fade-up" style="--r: 0.657" href="assets/portfolio/bloom-52.jpg" target="_blank"><img src="assets/portfolio/bloom-52.jpg" alt="A red ranunculus and white daisy arrangement." loading="lazy"></a>
   </div>
 </div>
 
@@ -394,11 +388,11 @@
 <div class="close-wrap fade-up">
   <div class="close">
     <p>
-      If you're planning something, big or small, a dinner for six or a party for eighty,
-      I'd love to hear about it.
+      Whether it's a quiet dinner at home or a party for 100 or more, I'd love to hear
+      about it.
     </p>
     <a class="cta-link" href="inquiries.html">Tell me about your event</a>
-    <div class="sig">Blossoms Breeze</div>
+    <div class="sig">Saritha, Blossoms Breeze</div>
   </div>
 </div>
 
@@ -406,12 +400,12 @@
   <div class="site-footer-inner">
     <div class="footer-brand">
       <div class="footer-name">Blossoms Breeze</div>
-      <p>Foam-free floral and table design for intimate gatherings. Based in Aldie, serving Northern Virginia and beyond.</p>
+      <p>Flowers for your intimate gatherings and celebrations in Northern Virginia.</p>
     </div>
     <div class="footer-links">
       <div class="footer-label">Connect</div>
       <a href="https://instagram.com/blossomsbreezeva" target="_blank" rel="noopener">Instagram</a>
-      <a href="#">Pinterest</a>
+      <a href="https://www.pinterest.com/blossomsbreezeva/" target="_blank" rel="noopener">Pinterest</a>
     </div>
     <div class="footer-links">
       <div class="footer-label">Legal</div>
@@ -428,74 +422,6 @@
     const isOpen = siteNav.classList.toggle('open');
     navToggle.setAttribute('aria-expanded', isOpen);
   });
-
-  // Justified-rows gallery layout: packs images edge-to-edge at each
-  // row's exact computed height, so every photo keeps its native
-  // proportions with zero cropping and zero leftover space.
-  function layoutJustifiedGallery() {
-    const gallery = document.getElementById('gallery-grid');
-    if (!gallery) return;
-    const items = Array.from(gallery.children);
-    const gap = 8;
-    const containerWidth = gallery.clientWidth;
-    if (!containerWidth || !items.length) return;
-
-    // Below this width, rows can't reach the target row height without
-    // overflowing the container, so fall back to a simple single-column
-    // stack (handled by CSS) instead of packing rows.
-    if (containerWidth < 640) {
-      items.forEach(el => {
-        el.style.width = '';
-        el.style.height = '';
-      });
-      return;
-    }
-
-    let i = 0;
-    while (i < items.length) {
-      const targetH = parseFloat(items[i].dataset.h);
-      const row = [items[i]];
-      let sumRatio = parseFloat(items[i].dataset.ratio);
-      i++;
-
-      // Prefer to keep filling the row from the same section (same
-      // target height) until it reaches full width at that height.
-      while (
-        sumRatio * targetH < containerWidth - gap * (row.length - 1) &&
-        i < items.length &&
-        parseFloat(items[i].dataset.h) === targetH
-      ) {
-        row.push(items[i]);
-        sumRatio += parseFloat(items[i].dataset.ratio);
-        i++;
-      }
-
-      // If that leaves a stray, mostly-empty row at a section
-      // boundary, keep pulling in images (from the next section too)
-      // rather than stretching a lone photo to an odd height.
-      while (
-        sumRatio * targetH < (containerWidth - gap * (row.length - 1)) * 0.85 &&
-        i < items.length
-      ) {
-        row.push(items[i]);
-        sumRatio += parseFloat(items[i].dataset.ratio);
-        i++;
-      }
-
-      const availW = containerWidth - gap * (row.length - 1);
-      let h = availW / sumRatio;
-      h = Math.min(Math.max(h, targetH * 0.5), targetH * 1.8);
-      row.forEach(el => {
-        const w = parseFloat(el.dataset.ratio) * h;
-        el.style.width = w + 'px';
-        el.style.height = h + 'px';
-      });
-    }
-  }
-
-  layoutJustifiedGallery();
-  window.addEventListener('resize', layoutJustifiedGallery);
-  window.addEventListener('load', layoutJustifiedGallery);
 </script>
 
 <script src="assets/fade.js"></script>

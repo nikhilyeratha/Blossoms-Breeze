@@ -425,7 +425,7 @@
 
   .values-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(3, 1fr);
     gap: 1.75rem 1.5rem;
   }
 
@@ -500,10 +500,22 @@
     }
   }
 
-  @media (max-width: 480px) {
+  @media (max-width: 600px) {
     .values-grid { grid-template-columns: 1fr; }
   }
+
+  .portrait {
+    max-width: 460px;
+    margin: 2.75rem auto;
+  }
+
+  .portrait img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
 </style>
+<link rel="stylesheet" href="assets/type.css">
 <script>document.documentElement.className += ' js';</script>
 <link rel="stylesheet" href="assets/fade.css">
 </head>
@@ -517,7 +529,6 @@
       <a href="portfolio.html">Portfolio</a>
       <a class="active" href="about.html">About</a>
       <a href="services.html">Services</a>
-      <a href="faqs.html">FAQs</a>
       <a class="nav-inquire" href="inquiries.html">Inquire</a>
     </nav>
     <a class="nav-contact" href="inquiries.html">Inquire</a>
@@ -535,8 +546,8 @@
     the short version of how I got here.
   </p>
 
-  <div class="feature-img">
-    <img src="assets/portfolio/bloom-47.jpg" alt="Cherry blossom and redbud branches with white lilies, outdoors." loading="lazy">
+  <div class="portrait">
+    <img src="assets/saritha.jpg" width="1176" height="1700" alt="Saritha beside a tall arrangement of snapdragons, carnations, and hydrangea on a white pedestal.">
   </div>
 
   <div class="chapter chapter-intro reveal">
@@ -544,10 +555,10 @@
     <h2>I learned to arrange flowers when I was twelve</h2>
     <p>
       I spent my childhood at a boarding school in India called
-      <a href="https://www.rishivalley.org" target="_blank" rel="noopener">Rishi Valley</a>,
+      Rishi Valley,
       and it's one of the most treasured parts of my life. The campus is about 350 acres,
       surrounded by mountains. When I was twelve, there was a workshop on
-      <a href="https://en.wikipedia.org/wiki/Ikebana" target="_blank" rel="noopener">ikebana</a>,
+      ikebana,
       the Japanese art of arranging flowers, and I loved it.
     </p>
     <p>
@@ -594,7 +605,7 @@
   </div>
 
   <div class="chapter" style="padding-left: 0;">
-    <h2 style="font-size: 19px;">Blossoms Breeze today</h2>
+    <h2>Blossoms Breeze today</h2>
     <p>
       These days I design flowers for dinner parties, birthdays, showers, and backyard
       celebrations, at home or at a venue. I start with one statement arrangement, then add
@@ -630,10 +641,6 @@
         <div class="value-head">Designed for you</div>
         <div class="value-body">Every design starts with your space, the season, and what you're celebrating. I make it fresh, by hand, each time.</div>
       </div>
-      <div class="value-item">
-        <div class="value-head">One thing off your list</div>
-        <div class="value-body">I bring the flowers, set them up, and come back afterward. You'll have plenty to do that day, but the flowers won't be one of them.</div>
-      </div>
     </div>
   </div>
 
@@ -641,12 +648,10 @@
 
   <div class="close">
     <p>
-      Whether it's a quiet dinner at home or a big celebration, I'd love to hear about it.
+      Whether it's a quiet dinner at home or a party for 100 or more, I'd love to hear
+      about it.
     </p>
-    <div class="close-ctas">
-      <a class="cta-link" href="inquiries.html">Tell me about your event</a>
-      <a class="cta-ghost" href="portfolio.html">See my recent work</a>
-    </div>
+    <a class="cta-link" href="inquiries.html">Tell me about your event</a>
     <div class="sig">Saritha, Blossoms Breeze</div>
   </div>
 
@@ -656,12 +661,12 @@
   <div class="site-footer-inner">
     <div class="footer-brand">
       <div class="footer-name">Blossoms Breeze</div>
-      <p>Foam-free floral and table design for intimate gatherings. Based in Aldie, serving Northern Virginia and beyond.</p>
+      <p>Flowers for your intimate gatherings and celebrations in Northern Virginia.</p>
     </div>
     <div class="footer-links">
       <div class="footer-label">Connect</div>
       <a href="https://instagram.com/blossomsbreezeva" target="_blank" rel="noopener">Instagram</a>
-      <a href="#">Pinterest</a>
+      <a href="https://www.pinterest.com/blossomsbreezeva/" target="_blank" rel="noopener">Pinterest</a>
     </div>
     <div class="footer-links">
       <div class="footer-label">Legal</div>

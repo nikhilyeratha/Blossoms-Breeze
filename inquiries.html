@@ -438,7 +438,17 @@
     color: var(--sage);
     margin-top: 1.2rem;
   }
+
+  .page-sig {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 13px;
+    color: var(--sage);
+    text-align: center;
+    margin-top: 2.5rem;
+  }
 </style>
+<link rel="stylesheet" href="assets/type.css">
 <script>document.documentElement.className += ' js';</script>
 <link rel="stylesheet" href="assets/fade.css">
 </head>
@@ -452,7 +462,6 @@
       <a href="portfolio.html">Portfolio</a>
       <a href="about.html">About</a>
       <a href="services.html">Services</a>
-      <a href="faqs.html">FAQs</a>
       <a class="nav-inquire" href="inquiries.html">Inquire</a>
     </nav>
     <a class="nav-contact" href="inquiries.html">Inquire</a>
@@ -561,22 +570,6 @@
   </div>
 
   <div class="field fade-up">
-    <label>Would you like to add table styling?</label>
-    <div class="radio-group">
-      <label class="radio-item"><input type="radio" name="styling" value="Just the flowers"><span>&nbsp;&nbsp;Just the flowers, please</span></label>
-      <label class="radio-item"><input type="radio" name="styling" value="Candles, lamps, and napkins"><span>&nbsp;&nbsp;Candles, mini lamps, and napkins</span></label>
-      <label class="radio-item"><input type="radio" name="styling" value="Full table setup"><span>&nbsp;&nbsp;The full table setup, with linens and tableware</span></label>
-      <label class="radio-item"><input type="radio" name="styling" value="Not sure yet"><span>&nbsp;&nbsp;Not sure yet</span></label>
-    </div>
-  </div>
-
-  <div class="field fade-up">
-    <label for="other">Anything else you'd like me to know?</label>
-    <div class="hint">Colors you love, a flower you've always wanted, ideas you've been saving, or any questions for me.</div>
-    <textarea id="other" name="other"></textarea>
-  </div>
-
-  <div class="field fade-up">
     <label for="referral">How did you find Blossoms Breeze?</label>
     <select id="referral" name="referral">
       <option value="">Select one</option>
@@ -604,8 +597,9 @@
       I'll be in touch within two business days to learn more about your event and talk
       through next steps.
     </p>
-    <p class="sig">Saritha, Blossoms Breeze</p>
   </div>
+
+  <div class="page-sig">Saritha, Blossoms Breeze</div>
 
 </div>
 
@@ -613,12 +607,12 @@
   <div class="site-footer-inner">
     <div class="footer-brand">
       <div class="footer-name">Blossoms Breeze</div>
-      <p>Foam-free floral and table design for intimate gatherings. Based in Aldie, serving Northern Virginia and beyond.</p>
+      <p>Flowers for your intimate gatherings and celebrations in Northern Virginia.</p>
     </div>
     <div class="footer-links">
       <div class="footer-label">Connect</div>
       <a href="https://instagram.com/blossomsbreezeva" target="_blank" rel="noopener">Instagram</a>
-      <a href="#">Pinterest</a>
+      <a href="https://www.pinterest.com/blossomsbreezeva/" target="_blank" rel="noopener">Pinterest</a>
     </div>
     <div class="footer-links">
       <div class="footer-label">Legal</div>
@@ -662,8 +656,6 @@ async function handleSubmit() {
     'At home or at a venue': getRadio('place'),
     'City or town': document.getElementById('location').value.trim(),
     'Budget for the flowers': getRadio('budget'),
-    'Table styling': getRadio('styling'),
-    'Anything else': document.getElementById('other').value.trim(),
     'How they found Blossoms Breeze': document.getElementById('referral').value,
   };
 

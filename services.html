@@ -368,7 +368,6 @@
     margin-bottom: 0.35rem;
   }
 
-  .rung.upgrade .rung-label { color: var(--dusty-deep); }
 
   .rung-title {
     font-size: 15px;
@@ -407,6 +406,15 @@
     .rung-price { text-align: left; }
   }
 
+  /* price list: text lines up on the left, prices on the right */
+  .ladder { text-align: left; }
+  .rung-head { flex-wrap: nowrap; align-items: flex-start; gap: 1.5rem; }
+
+  @media (max-width: 600px) {
+    .rung-head { flex-direction: column; gap: 0.4rem; }
+    .rung-price { text-align: left; }
+  }
+
   .range-note {
     font-family: 'Cormorant Garamond', serif;
     font-style: italic;
@@ -440,6 +448,67 @@
   .good-to-know p + p { margin-top: 0.75rem; }
   .good-to-know strong { font-weight: 500; color: var(--warm-dark); }
   .rung-title + .rung-body { margin-top: 0.5rem; }
+
+  /* ---------- FAQ dropdowns ---------- */
+
+  .faq { scroll-margin-top: 7rem; }
+
+  .faq > h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    font-size: 28px;
+    line-height: 1.3;
+    color: var(--warm-dark);
+    margin-bottom: 1.5rem;
+  }
+
+  .faq details {
+    border-top: 1px solid var(--rule);
+    text-align: left;
+  }
+
+  .faq details:last-of-type { border-bottom: 1px solid var(--rule); }
+
+  .faq summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.15rem 0;
+    cursor: pointer;
+    list-style: none;
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 1.4;
+    color: var(--warm-dark);
+  }
+
+  .faq summary::-webkit-details-marker { display: none; }
+
+  .faq summary::after {
+    content: "+";
+    font-family: 'Jost', sans-serif;
+    font-weight: 300;
+    font-size: 22px;
+    color: var(--sage);
+  }
+
+  .faq details[open] summary::after { content: "\2212"; }
+
+  .faq details p {
+    font-size: 13.5px;
+    color: var(--warm-mid);
+    line-height: 1.8;
+    padding-bottom: 1.25rem;
+  }
+
+  .faq details[open] p { animation: faqOpen 0.3s ease; }
+
+  @keyframes faqOpen {
+    from { opacity: 0; transform: translateY(-4px); }
+    to   { opacity: 1; transform: none; }
+  }
 
   /* ---------- Close / CTA ---------- */
 
@@ -495,6 +564,7 @@
     }
   }
 </style>
+<link rel="stylesheet" href="assets/type.css">
 <script>document.documentElement.className += ' js';</script>
 <link rel="stylesheet" href="assets/fade.css">
 </head>
@@ -508,7 +578,6 @@
       <a href="portfolio.html">Portfolio</a>
       <a href="about.html">About</a>
       <a class="active" href="services.html">Services</a>
-      <a href="faqs.html">FAQs</a>
       <a class="nav-inquire" href="inquiries.html">Inquire</a>
     </nav>
     <a class="nav-contact" href="inquiries.html">Inquire</a>
@@ -519,7 +588,7 @@
 <div class="page">
 
   <div class="eyebrow">Services and Pricing</div>
-  <h1 class="hero-headline">What you get, and what it costs.</h1>
+  <h1 class="hero-headline">Choose your bloom.</h1>
   <p class="hero-sub">Florals for intimate gatherings and celebrations &nbsp;&middot;&nbsp; Northern Virginia</p>
 
   <div class="rule-sage"></div>
@@ -592,7 +661,7 @@
     <div class="good-to-know">
       <div class="label">Good to know</div>
       <p><strong>Delivery and setup:</strong> an added cost, starting at $35 within 15 miles of Aldie. It depends on your location and the size of your event.</p>
-      <p><strong>After the party:</strong> the flowers stay with you for 5 to 7 days, then I come back for the vases.</p>
+      <p><strong>After the party:</strong> the flowers stay with you for 5 to 7 days, then my team and I come back for the vases.</p>
       <p><strong>Keeping the vases:</strong> you can, for a fee per vase. Just let me know before the event, so I can design with the right ones.</p>
     </div>
   </div>
@@ -654,7 +723,7 @@
     <div class="good-to-know">
       <div class="label">Good to know</div>
       <p><strong>Delivery, setup, and takedown:</strong> an added cost, quoted together as one price. It depends on your venue's location and the size of your event.</p>
-      <p><strong>After the party:</strong> I come back to take everything down. Gently used flowers are donated to local senior centers.</p>
+      <p><strong>After the party:</strong> my team and I come back to take everything down. Gently used flowers are donated to local senior centers.</p>
     </div>
   </div>
 
@@ -695,14 +764,82 @@
 
   <!-- TESTIMONIALS: add a real client quote here when you have one. -->
 
-  <div class="close">
+  <div class="intro">
     <p>
       Not sure which one fits, or how much you'll need? Tell me what you're celebrating and
       where, and I'll help you figure it out. And if all you want is beautiful flowers for
-      your table, that's more than enough of a reason to reach out.
+      your event, that's more than enough of a reason to reach out.
     </p>
     <p>
       I take a limited number of clients each season, so every event gets my full attention.
+    </p>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- ================= FAQ ================= -->
+  <div class="faq" id="faq">
+    <h2>If you have any more questions</h2>
+    <details>
+      <summary>Do you do single arrangements or bouquets?</summary>
+      <p>I design flowers for gatherings and celebrations, like dinner parties, birthdays, showers, and backyard parties. I don't offer bouquets or single arrangements outside of an event.</p>
+    </details>
+    <details>
+      <summary>What's the difference between First Bloom and In Full Bloom?</summary>
+      <p>It comes down to where you're celebrating. First Bloom is for celebrations at home, indoors or in the backyard. In Full Bloom is for celebrations at a venue, like a restaurant or party hall. Not sure which one fits? Tell me about your event and I'll help you decide.</p>
+    </details>
+    <details>
+      <summary>How much does it cost?</summary>
+      <p>First Bloom floral designs start at $400 and go up to $2,000. In Full Bloom starts at $2,000 and could go up to $6,000+, depending on the size of the venue and how many flowers you'd like. Delivery and setup are an added cost for both. You can see what's included above.</p>
+    </details>
+    <details>
+      <summary>I have a budget but I'm not sure it's enough. Should I still reach out?</summary>
+      <p>Yes, always. Tell me your budget and what you're picturing, and I'll tell you what's possible. If I'm not the right fit, I'll let you know early so you have time to find someone who is.</p>
+    </details>
+    <details>
+      <summary>Do you handle delivery and setup?</summary>
+      <p>Yes, I do both, as an added cost on top of the floral design. For First Bloom, delivery and setup start at $35 within 15 miles of Aldie. For In Full Bloom, delivery, setup, and takedown are quoted together as one price. Both depend on your location and the size of your event.</p>
+    </details>
+    <details>
+      <summary>How far in advance do I need to book?</summary>
+      <p>I take a limited number of clients each season, so earlier is better. I like one to two weeks' notice for smaller gatherings, and three to four weeks for larger celebrations. If your date is sooner, reach out anyway and I'll let you know if I can do it.</p>
+    </details>
+    <details>
+      <summary>Do you require a deposit?</summary>
+      <p>Yes. A signed agreement and a non-refundable retainer hold your date. The remaining balance is due before your event.</p>
+    </details>
+    <details>
+      <summary>Can I choose specific flowers, or do you decide?</summary>
+      <p>We'll figure it out together. If you have favorite flowers or colors, tell me. If you'd rather leave it to me, that's fine, too. I use seasonal, local flowers when I can, so what's available changes through the year.</p>
+    </details>
+    <details>
+      <summary>Do you use floral foam?</summary>
+      <p>Never. It's bad for the earth. I use chicken wire, kenzans, and hairpin frogs to hold the stems instead, and the flowers look more natural that way.</p>
+    </details>
+    <details>
+      <summary>What happens to the flowers after the event?</summary>
+      <p>With First Bloom, the flowers stay with you for 5 to 7 days, then my team and I come back for the vases. With In Full Bloom, my team and I come back after your event to take everything down, and gently used flowers are donated to local senior centers.</p>
+    </details>
+    <details>
+      <summary>Can I keep the vases?</summary>
+      <p>With First Bloom, yes, for a fee per vase. Just let me know before the event, so I can design with the right ones.</p>
+    </details>
+    <details>
+      <summary>Do you provide candles, linens, and tableware?</summary>
+      <p>Yes, as an add-on to either one. I can add candles, mini table lamps, and cotton or linen napkins in colors that go with your flowers. If you'd like the full table setup, I arrange linens and tableware through my vendor partners. It's priced per table and per guest in your quote.</p>
+    </details>
+    <details>
+      <summary>What does working with you look like, start to finish?</summary>
+      <p>It starts with the inquiry form. I'll get back to you within two business days to learn more about your event. If you're celebrating at a venue, I'll also ask about setup times and any rules they have. Then I'll send you a proposal and quote. Once you say yes, I take care of the flowers from start to finish, so that's one thing you don't have to worry about.</p>
+    </details>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="close">
+    <p>
+      Whether it's a quiet dinner at home or a party for 100 or more, I'd love to hear
+      about it.
     </p>
     <a class="cta-link" href="inquiries.html">Tell me about your event</a>
     <div class="sig">Saritha, Blossoms Breeze</div>
@@ -714,12 +851,12 @@
   <div class="site-footer-inner">
     <div class="footer-brand">
       <div class="footer-name">Blossoms Breeze</div>
-      <p>Foam-free floral and table design for intimate gatherings. Based in Aldie, serving Northern Virginia and beyond.</p>
+      <p>Flowers for your intimate gatherings and celebrations in Northern Virginia.</p>
     </div>
     <div class="footer-links">
       <div class="footer-label">Connect</div>
       <a href="https://instagram.com/blossomsbreezeva" target="_blank" rel="noopener">Instagram</a>
-      <a href="#">Pinterest</a>
+      <a href="https://www.pinterest.com/blossomsbreezeva/" target="_blank" rel="noopener">Pinterest</a>
     </div>
     <div class="footer-links">
       <div class="footer-label">Legal</div>

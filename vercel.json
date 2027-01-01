@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/faqs.html", "destination": "/services.html#faq", "permanent": true },
+    { "source": "/faqs", "destination": "/services.html#faq", "permanent": true }
+  ]
+}
